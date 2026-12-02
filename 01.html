@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس الأول: مدخل إلى علم الوضع، وخُطبة الكتاب، والمقدمة، وتعريف الوضع وعلم الوضع | شرح الخلاصة الوضعية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-paper: #FAF7F0;
+            --bg-card: #FFFFFF;
+            --bg-soft: #FCFBF7;
+            --bg-callout-navy: #EFF3F8;
+            --bg-callout-gold: #F6F0E3;
+            --bg-callout-sheikh: #EEF6F5;
+            --navy-deep: #1B365D;
+            --navy-medium: #2C4C7E;
+            --gold-muted: #B89342;
+            --gold-light: #DFC994;
+            --teal-sheikh: #1F5E5B;
+            --border-sheikh: #BBD8D5;
+            --green-quran: #184A35;
+            --bg-quran: #F2F7F4;
+            --border-quran: #D5E6DC;
+            --brown-ex: #7D4E1D;
+            --bg-ex: #FDF8EE;
+            --border-ex: #EDE0C4;
+            --red-bad: #8E2828;
+            --bg-bad: #FDF3F3;
+            --border-bad: #ECCACA;
+            --bg-matn: #F8F5EC;
+            --bg-sharh: #F4F7FB;
+            --border-sharh: #CFDCEB;
+            --text-main: #2A2A2A;
+            --text-muted: #5A5A5A;
+            --border-subtle: #E2D9C5;
+            --bg-footer: #F4EFE4;
+            --shadow-soft: 0 4px 20px rgba(27, 54, 93, 0.06);
+            --font-size-base: 19px;
+        }
+
+        [data-theme="dark"] {
+            --bg-paper: #12151C;
+            --bg-card: #1A1F29;
+            --bg-soft: #212734;
+            --bg-callout-navy: #1E2838;
+            --bg-callout-gold: #2A251B;
+            --bg-callout-sheikh: #192A2A;
+            --navy-deep: #90B4E8;
+            --navy-medium: #7EA5DC;
+            --gold-muted: #D4AE5C;
+            --gold-light: #6E592C;
+            --teal-sheikh: #66C2BD;
+            --border-sheikh: #2C4A49;
+            --green-quran: #7BD9AC;
+            --bg-quran: #172B23;
+            --border-quran: #284C3D;
+            --brown-ex: #F0BC7B;
+            --bg-ex: #2B241A;
+            --border-ex: #4E402B;
+            --red-bad: #F28B8B;
+            --bg-bad: #2E1D1E;
+            --border-bad: #573133;
+            --bg-matn: #242119;
+            --bg-sharh: #1D2532;
+            --border-sharh: #2E3D54;
+            --text-main: #E5E2DA;
+            --text-muted: #A4A9B4;
+            --border-subtle: #2F3746;
+            --bg-footer: #151922;
+            --shadow-soft: 0 6px 24px rgba(0, 0, 0, 0.45);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--text-main);
+            font-family: 'Noto Naskh Arabic', 'Traditional Arabic', 'Geeza Pro', 'Arial', serif;
+            font-size: var(--font-size-base);
+            line-height: 1.9;
+            padding: 2rem 1rem;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        .progress-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: transparent;
+            z-index: 1000;
+        }
+
+        .progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(to left, var(--gold-muted), #E5C77B);
+            transition: width 0.1s ease-out;
+        }
+
+        .container {
+            max-width: 940px;
+            margin: 0 auto;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            box-shadow: var(--shadow-soft);
+            overflow: hidden;
+        }
+
+        header.lesson-header {
+            background: linear-gradient(135deg, #1B365D 0%, #10213A 100%);
+            color: #FFFFFF;
+            padding: 2.5rem 2.5rem 2rem;
+            text-align: center;
+            border-bottom: 4px solid var(--gold-muted);
+        }
+
+        .series-badge {
+            display: inline-block;
+            background-color: rgba(184, 147, 66, 0.2);
+            border: 1px solid var(--gold-muted);
+            color: #DFC994;
+            padding: 0.25rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+        }
+
+        header.lesson-header h1 {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 2.1rem;
+            font-weight: 700;
+            line-height: 1.45;
+            margin-bottom: 0.75rem;
+            color: #FFFFFF;
+        }
+
+        .lesson-meta {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+            font-size: 0.96rem;
+            color: #E0E6ED;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .lesson-meta span strong {
+            color: #DFC994;
+            font-weight: 600;
+        }
+
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem 2.5rem;
+            background-color: var(--bg-soft);
+            border-bottom: 1px solid var(--border-subtle);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        .toolbar-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .btn {
+            background-color: var(--bg-card);
+            color: var(--navy-deep);
+            border: 1px solid var(--border-subtle);
+            padding: 0.32rem 0.85rem;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 0.86rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .btn:hover, .btn.active {
+            background-color: #1B365D;
+            color: #FFFFFF;
+            border-color: #1B365D;
+        }
+
+        [data-theme="dark"] .btn:hover,
+        [data-theme="dark"] .btn.active {
+            background-color: var(--gold-muted);
+            color: #12151C;
+            border-color: var(--gold-muted);
+        }
+
+        body.core-only-mode .sheikh-layer {
+            display: none;
+        }
+
+        main {
+            padding: 2.5rem;
+        }
+
+        nav.toc {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-right: 4px solid var(--navy-deep);
+            border-radius: 8px;
+            padding: 1.5rem 2rem;
+            margin-bottom: 2.5rem;
+        }
+
+        nav.toc h2 {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            color: var(--navy-deep);
+            font-size: 1.45rem;
+            margin-bottom: 0.85rem;
+            border-bottom: 1px solid var(--border-subtle);
+            padding-bottom: 0.5rem;
+        }
+
+        nav.toc ul {
+            list-style: none;
+            margin: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 0.5rem 1.5rem;
+        }
+
+        nav.toc li {
+            font-size: 0.96rem;
+        }
+
+        nav.toc a {
+            color: var(--navy-medium);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        nav.toc a:hover {
+            color: var(--gold-muted);
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 2.6rem;
+            scroll-margin-top: 68px;
+        }
+
+        h2.section-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.65rem;
+            color: var(--navy-deep);
+            border-bottom: 2px solid var(--gold-light);
+            padding-bottom: 0.45rem;
+            margin-bottom: 1.25rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        h3.subsection-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.32rem;
+            color: var(--navy-medium);
+            margin: 1.5rem 0 0.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .time-badge {
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            padding: 0.08rem 0.55rem;
+            border-radius: 12px;
+            direction: ltr;
+            display: inline-block;
+        }
+
+        p {
+            margin-bottom: 1.05rem;
+            text-align: justify;
+        }
+
+        ul.content-list, ol.content-list {
+            margin: 0.65rem 1.8rem 1.25rem 0;
+        }
+
+        ul.content-list li, ol.content-list li {
+            margin-bottom: 0.65rem;
+        }
+
+        ul.content-list ul, ol.content-list ul {
+            margin: 0.5rem 1.5rem 0.5rem 0;
+        }
+
+        .quran {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18em;
+            color: var(--green-quran);
+            font-weight: 700;
+            background-color: var(--bg-quran);
+            padding: 0.05rem 0.45rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-quran);
+        }
+
+        .quran-ref {
+            font-size: 0.85em;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .verse {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.12em;
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+
+        .term {
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+
+        .example {
+            color: var(--brown-ex);
+            font-weight: 600;
+            background-color: var(--bg-ex);
+            padding: 0.04rem 0.38rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-ex);
+        }
+
+        .example-bad {
+            color: var(--red-bad);
+            font-weight: 600;
+            background-color: var(--bg-bad);
+            padding: 0.04rem 0.38rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-bad);
+        }
+
+        blockquote.quote-matn,
+        blockquote.quote-sharh {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.16em;
+            font-weight: 700;
+            padding: 0.85rem 1.25rem;
+            margin: 1rem 0 1.25rem;
+            border-radius: 6px;
+        }
+
+        blockquote.quote-matn {
+            color: var(--navy-deep);
+            background-color: var(--bg-matn);
+            border: 1px solid var(--gold-light);
+            border-right: 4px solid var(--gold-muted);
+        }
+
+        blockquote.quote-sharh {
+            color: var(--navy-deep);
+            background-color: var(--bg-sharh);
+            border: 1px solid var(--border-sharh);
+            border-right: 4px solid var(--navy-deep);
+        }
+
+        .quote-label {
+            display: inline-block;
+            font-size: 0.78em;
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            padding: 0.05rem 0.55rem;
+            border-radius: 4px;
+            margin-left: 0.5rem;
+            vertical-align: middle;
+        }
+
+        blockquote.quote-matn .quote-label {
+            background-color: var(--gold-muted);
+            color: #FFFFFF;
+        }
+
+        blockquote.quote-sharh .quote-label {
+            background-color: #1B365D;
+            color: #FFFFFF;
+        }
+
+        .callout {
+            border-radius: 8px;
+            padding: 1.25rem 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .callout-navy {
+            background-color: var(--bg-callout-navy);
+            border: 1px solid var(--border-sharh);
+            border-right: 5px solid var(--navy-deep);
+        }
+
+        .callout-gold {
+            background-color: var(--bg-callout-gold);
+            border: 1px solid var(--gold-light);
+            border-right: 5px solid var(--gold-muted);
+        }
+
+        .callout-sheikh {
+            background-color: var(--bg-callout-sheikh);
+            border: 1px solid var(--border-sheikh);
+            border-right: 5px solid var(--teal-sheikh);
+        }
+
+        .callout-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.22rem;
+            font-weight: 700;
+            margin-bottom: 0.55rem;
+            display: block;
+        }
+
+        .callout-navy .callout-title { color: var(--navy-deep); }
+        .callout-gold .callout-title { color: var(--brown-ex); }
+        .callout-sheikh .callout-title { color: var(--teal-sheikh); }
+
+        .paradigm-group-label {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin: 1rem 0 0.5rem;
+        }
+
+        .paradigm-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+            gap: 0.75rem;
+            margin: 0.65rem 0 1.25rem;
+        }
+
+        .paradigm-card {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 6px;
+            padding: 0.75rem 0.9rem;
+            text-align: center;
+        }
+
+        .paradigm-card .word {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.28rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            display: block;
+            margin-bottom: 0.15rem;
+        }
+
+        .paradigm-card .desc {
+            font-size: 0.86rem;
+            color: var(--text-muted);
+        }
+
+        .derivation-box {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 1.15rem 1.25rem;
+            margin: 1.1rem 0 1.45rem;
+        }
+
+        .derivation-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 0.85rem;
+            font-size: 1.16rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .derivation-chain {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.6rem 0.45rem;
+        }
+
+        .step-node {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 6px;
+            padding: 0.45rem 0.8rem;
+            text-align: center;
+            min-width: 112px;
+        }
+
+        .step-node.final-node {
+            border-color: var(--gold-muted);
+            background-color: var(--bg-ex);
+        }
+
+        .step-word {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.26rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            display: block;
+            line-height: 1.4;
+        }
+
+        .step-note {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            display: block;
+            line-height: 1.38;
+        }
+
+        .step-arrow {
+            color: var(--gold-muted);
+            font-weight: 700;
+            font-size: 1.2rem;
+            padding: 0 0.15rem;
+        }
+
+        .derivation-comment {
+            font-size: 0.9rem;
+            color: var(--text-main);
+            margin-top: 0.85rem;
+            padding-top: 0.75rem;
+            border-top: 1px dashed var(--border-subtle);
+        }
+
+        .hl-drop {
+            color: var(--red-bad);
+            text-decoration: underline wavy;
+        }
+
+        .hl-keep {
+            color: var(--green-quran);
+        }
+
+        .flowchart-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1.25rem 0;
+        }
+
+        .flow-branch {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-top: 4px solid var(--navy-deep);
+            border-radius: 8px;
+            padding: 1rem 1.15rem;
+        }
+
+        .flow-branch.branch-gold { border-top-color: var(--gold-muted); }
+        .flow-branch.branch-teal { border-top-color: var(--teal-sheikh); }
+
+        .flow-head {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.15rem;
+            color: var(--navy-deep);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        details.quiz-item {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 0.85rem 1.25rem;
+            margin-bottom: 0.85rem;
+        }
+
+        details.quiz-item summary {
+            cursor: pointer;
+            font-weight: 700;
+            color: var(--navy-deep);
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        details.quiz-item summary::after {
+            content: "عرض الإجابة ▾";
+            font-size: 0.82rem;
+            color: var(--gold-muted);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        details.quiz-item[open] summary::after {
+            content: "إخفاء الإجابة ▴";
+        }
+
+        .quiz-answer {
+            margin-top: 0.8rem;
+            padding-top: 0.8rem;
+            border-top: 1px dashed var(--border-subtle);
+            font-size: 0.95rem;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            border-radius: 8px;
+            border: 1px solid var(--border-subtle);
+        }
+
+        table.summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: right;
+            font-size: 0.94rem;
+        }
+
+        table.summary-table thead {
+            background-color: #1B365D;
+            color: #FFFFFF;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.1rem;
+        }
+
+        table.summary-table th,
+        table.summary-table td {
+            padding: 0.9rem 1rem;
+            border-bottom: 1px solid var(--border-subtle);
+            vertical-align: top;
+            line-height: 1.8;
+        }
+
+        table.summary-table tbody tr:nth-child(even) {
+            background-color: var(--bg-soft);
+        }
+
+        .closing-box {
+            background: linear-gradient(to bottom, var(--bg-soft), var(--bg-callout-gold));
+            border: 1px solid var(--gold-muted);
+            border-radius: 8px;
+            padding: 1.75rem 2rem;
+            text-align: center;
+            margin-top: 1.5rem;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.22rem;
+            color: var(--navy-deep);
+        }
+
+        .closing-box p { text-align: center; margin-bottom: 0.6rem; }
+        .closing-box p:last-child { margin-bottom: 0; }
+
+        .lesson-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        .lesson-nav a {
+            text-decoration: none;
+            color: var(--navy-deep);
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            padding: 0.5rem 1.1rem;
+            border-radius: 6px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .lesson-nav a:hover {
+            border-color: var(--gold-muted);
+            background-color: var(--bg-ex);
+        }
+
+        footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.25rem 2.5rem;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            background-color: var(--bg-footer);
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 0.75rem 0.5rem; }
+            header.lesson-header { padding: 1.75rem 1.25rem; }
+            header.lesson-header h1 { font-size: 1.6rem; }
+            .toolbar { padding: 0.65rem 1.25rem; position: static; }
+            main { padding: 1.5rem 1.25rem; }
+            nav.toc { padding: 1.25rem; }
+            footer { padding: 1rem 1.25rem; justify-content: center; text-align: center; }
+        }
+
+        @media print {
+            body, [data-theme="dark"] {
+                background-color: #FFFFFF !important;
+                color: #000000 !important;
+                padding: 0;
+                font-size: 12pt;
+                line-height: 1.6;
+            }
+            .container { box-shadow: none; border: none; max-width: 100%; }
+            .toolbar, .progress-container, .no-print, .lesson-nav { display: none !important; }
+            header.lesson-header {
+                background: #FFFFFF !important;
+                color: #000000 !important;
+                border-bottom: 2px solid #000000;
+                padding: 1rem 0;
+            }
+            header.lesson-header h1, .lesson-meta, .lesson-meta span strong, .series-badge {
+                color: #000000 !important;
+                border-color: #000000 !important;
+            }
+            body.core-only-mode .sheikh-layer { display: block; }
+            .callout, blockquote, .closing-box, .table-wrapper, .derivation-box, .flowchart-grid {
+                break-inside: avoid;
+            }
+            a { text-decoration: none; color: #000000; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="progress-container no-print"><div class="progress-bar" id="progressBar"></div></div>
+
+<div class="container" id="top">
+    <header class="lesson-header">
+        <div class="series-badge">دروس شرح كتاب «الخلاصة الوضعية» • علم الوضع</div>
+        <h1>الدرس الأول: مدخل إلى علم الوضع، وخُطبة الكتاب، والمقدمة، وتعريف الوضع وعلم الوضع</h1>
+        <div class="lesson-meta">
+            <span><strong>الكتاب:</strong> الخلاصة الوضعية للعلامة يوسف الدجوي</span>
+            <span><strong>الدرس:</strong> الأول (افتتاح الكتاب وتعريف الوضع والعلم)</span>
+        </div>
+    </header>
+
+    <div class="toolbar no-print">
+        <div class="toolbar-group">
+            <button type="button" class="btn" id="btnFilter" onclick="toggleCoreMode()" title="إبقاء المتن والشرح العلمي فقط وإخفاء الاستطرادات المنهجية">المتن والشرح فقط</button>
+            <button type="button" class="btn" id="btnTheme" onclick="toggleTheme()">الوضع الليلي ☾</button>
+        </div>
+        <div class="toolbar-group">
+            <button type="button" class="btn" onclick="changeFontSize(-1)" title="تصغير الخط">A-</button>
+            <button type="button" class="btn" onclick="changeFontSize(1)" title="تكبير الخط">A+</button>
+            <button type="button" class="btn" onclick="window.print()">طباعة / PDF</button>
+        </div>
+    </div>
+
+    <main>
+        <nav class="toc" aria-label="فهرس المحتويات">
+            <h2>فهرس محتويات الدرس</h2>
+            <ul>
+                <li><a href="#sec-1">أولاً: مقدمة وتمهيد في أهمية علم الوضع وصلته بعلوم العربية</a></li>
+                <li><a href="#sec-2">ثانياً: خُطبة الكتاب وقصد المصنف ومنهجه في التأليف</a></li>
+                <li><a href="#sec-3">ثالثاً: «مقدمةٌ» — الفرق بين مقدمة العلم ومقدمة الكتاب وحكمتهما</a></li>
+                <li><a href="#sec-4">رابعاً: تعريف الوضع لغةً واصطلاحاً وتحليل أركانه وقضاياه</a></li>
+                <li><a href="#sec-5">خامساً: تعريف علم الوضع، وموضوعه، ونسبته، وحدوده</a></li>
+                <li><a href="#sec-6">سادساً: الجدول التلخيصي الشامل</a></li>
+                <li><a href="#sec-7">سابعاً: اختبر فهمك (تدريبات مراجعة مجابة)</a></li>
+                <li><a href="#sec-8">ثامناً: خاتمة الدرس والدعاء</a></li>
+            </ul>
+        </nav>
+
+        <!-- أولاً -->
+        <section id="sec-1">
+            <h2 class="section-title">
+                <span>أولاً: مقدمة وتمهيد في أهمية علم الوضع وصلته بعلوم العربية</span>
+                <span class="time-badge">00:28</span>
+            </h2>
+            <p>بسم الله الرحمن الرحيم، بسم الله خير الأسماء، بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم، الحمد لله رب العالمين، وأفضل الصلاة وأتم التسليم على سيدنا ومولانا محمد وعلى آله وأصحابه أجمعين. اللهم علّمنا ما ينفعنا وانفعنا بما علّمتنا وزدنا اللهم علماً نافعاً.</p>
+            <p>هذا هو الدرس الأول من دروس شرح كتاب <span class="term">الخلاصة الوضعية</span> للعلامة <span class="term">يوسف الدجوي</span> رحمه الله تعالى رحمة واسعة.</p>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">سُلّم التدرّج في دراسة علم الوضع <span class="time-badge">01:10</span></span>
+                <p>قبل البدء بتناول هذا الكتاب بالشرح والتوضيح والتعليق والتحقيق لبعض المسائل، نُذكّر بأننا تناولنا سابقاً رسالةً مجملةً وصغيرةً في علم الوضع ألّفها العلامة الشيخ <span class="term">عبد العزيز سالم السامرائي</span> رحمه الله تعالى رحمة واسعة؛ فذاك كان <span class="term">المستوى الأول</span> والمدخل لمباحث علم الوضع. وهذا الكتاب يمثل مرحلة أكثر عمقاً وأكثر تحقيقاً وأكثر إيراداً للأقوال في هذا العلم، وبعد ذلك نصل بإذن الله تعالى إلى مستوى شرح <span class="term">الرسالة الوضعية</span> لمولانا <span class="term">عضد الدين الإيجي</span> التي شرحها مولانا <span class="term">القوشجي</span>.</p>
+            </div>
+
+            <h3 class="subsection-title">١. صلة علم الوضع بسائر علوم العربية <span class="time-badge">02:10</span></h3>
+            <p>علم الوضع من العلوم المهمة في علوم اللغة العربية؛ لأنه ما من علمٍ من علوم العربية إلا ويدخل علم الوضع فيها باعتبار أن اللغة موضوعة. فهل يُعقل أننا ندرس اللغة نحواً وصرفاً وبلاغةً — أي معانيَ وبياناً وبديعاً — وندرس الدلالات اللغوية ودلالات الألفاظ القرآنية والحديثية والشعر العربي، وكل كلمة فيه وكل تركيب فيه قد وُضعا ليؤدّيا وظيفةً معينة، بمعزل عن الوضع؟</p>
+            <p>وخاصةً أن <span class="term">الواضع</span> — سواء كان الواضع هو الله تعالى كما ذهب إليه الشيخ <span class="term">أبو الحسن الأشعري</span> وجمهور المتكلمين من أهل السنة، أو أن الواضع هو الإنسان كما ذهب إليه كثير من المعتزلة — فسواء قلنا بهذا أو بذاك، هل من المعقول أن نستطيع فهم المعنى من اللفظ باعتبار أن هذا اللفظ يدل على هذا المعنى من دون أن نعلم أن الواضع لأي شيء خصّ هذا اللفظ بإزاء تلك الدلالات أو تلك المعاني؟</p>
+            <p>ولهذا لا يوجد علم — وقد درسنا <span class="term">شرح القطر</span> ودرسنا شرح مولانا <span class="term">التفتازاني على تصريف العزّي</span> — إلا ونجد فيه كثيراً ما يقول: «وأصل وضعه»، «وقد وضع لكذا»، «وهو إنما هو موضوع لكذا»، «وصيغة فاعل موضوعة للدلالة على ذات صدر منها حدث»، «وصيغة المفعول موضوعة لكذا»... بل إنه يتداخل حتى مع مباحث أصول الفقه؛ فما من علم من علوم اللغة إلا ونجد المباحث الوضعية فيه ظاهرة.</p>
+
+            <h3 class="subsection-title">٢. أثر المستوى الوضعي في التعاريف والعلامات <span class="time-badge">04:20</span></h3>
+            <p>بل لو جئنا إلى <span class="term">التعاريف</span> — وكل علوم العربية فيها مبحث التعريف: تعريف الفاعل، تعريف المفعول به، تعريف التمييز، تعريف الحال، تعريف الإعلال والإبدال والإدغام — فأي مستوى يراعي المعرّف؟ هل يراعي مستوى الاستعمال أم يراعي مستوى الوضع؟ بلا شك يراعي <span class="term">مستوى الوضع</span>؛ لأنه يمثل الحالة الأصلية، يمثل الحالة النظامية، يمثل الحالة الأصلية للكلام، ثم بعد ذلك يتعرض هذا المبحث أو هذا اللفظ إلى نوع من التغير نتيجة استعمالات المستعملين؛ فنعتمد في التعريف المستوى الوضعي ثم نشير إلى الاستعمالات.</p>
+            <p>وأيضاً إذا جئنا إلى مبحث <span class="term">علامات الأشياء</span> — علامة الماضي، علامة المضارع، علامة الاسم، علامة المنصوبات، علامة المرفوعات — فإنهم يعتمدون في تحديد العلامة على <span class="term">الأصل الوضعي</span> لتلك العلامة، ثم بعد ذلك ما يحدث لهذه العلامة من تغيرات نتيجة حدوث بعض الأمور الطارئة. فمثلاً أصول الإعراب أربعة: كأن <span class="example">الضمة</span> و<span class="example">الفتحة</span> و<span class="example">الكسرة</span> و<span class="example">السكون</span> هي الأصل، هو الوضع الأصلي، ثم رُفع بالألف لأنه مثنى، ورُفع بالواو لأنه جمع مذكر سالم.</p>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">حجم التدوين في علم الوضع وفلسفة اللغة <span class="time-badge">06:03</span></span>
+                <p>قد يُسأل: إذا كانت القضية بهذا الحجم الهائل، فلماذا لم يكتب علماؤنا علم الوضع في مجلد كبير؟ الجواب أن هذا العلم لا يزال يتناول <span class="term">الأُطر العامة</span> والأسس العامة والقواعد العامة للمباحث الوضعية، وأما إذا طوّح الباحث النظر وألقى النظر إلى الكتب اللغوية (صرفية ونحوية ومعاني وبيان ودلالات الألفاظ في التفسير والحديث وأصول الفقه) لوجد المباحث الوضعية مبثوثة فيها. وقد حاولنا منذ أكثر من عشر سنين إبراز هذا العلم، وكتبتُ فيه بعض الكتابات، وأشرفتُ على طالبٍ أيضاً كتب فيه أطروحة دكتوراه، ولا يزال الموضوع بكراً قابلاً للتنشيط والتثوير بدراسة المباحث الوضعية في علم الصرف وفي الكتب النحوية.</p>
+                <p>بل إني أقول في بعض تصوراتي عن هذا العلم: إنه يمثل <span class="term">«فلسفة اللغة»</span>، وكأنه يمثل القواعد المشتركة لا للغة العربية فقط بل حتى لكل اللغات؛ لأنه لا يتكلم عما يخص اللغة العربية فقط؛ فكأنه حين يقول: «إن الأسماء وُضعت لكي تدل على معانٍ مستقلة بالمفهومية»، فبلا شك كل الأسماء في كل اللغات تعطي نفس الدلالة، سواء سمينا هذا بالعربية <span class="example">قلم</span> أو بالإنجليزية <span class="example">pencil</span>، فكله يدل على ذات مستقلة بالمفهومية صالحة لأن يُحكم عليها ويُحكم بها. غير أن هذا لا يظهر عند القراءة الأولى، وإنما بعد قراءات ومطالعات ورؤية عميقة للمباحث.</p>
+            </div>
+        </section>
+
+        <!-- ثانياً -->
+        <section id="sec-2">
+            <h2 class="section-title">
+                <span>ثانياً: خُطبة الكتاب وقصد المصنف ومنهجه في التأليف</span>
+                <span class="time-badge">08:52</span>
+            </h2>
+            <p>ألّف العلامة يوسف الدجوي هذه الرسالة — أو ما سماها بـ<span class="term">«الخلاصة الوضعية»</span> — لطلبة المعاهد الدينية في مرحلة العشرينيات أو الثلاثينيات من القرن الماضي، وحاول أن ييسر عرض هذه المادة مع الحفاظ على رصانة العبارة العلمية وقوتها وجزالتها بحيث تحتاج إلى توضيح وإلى دراسة؛ لأن التيسير قد يصل أحياناً إلى درجة لا نعطي معها للعبارة قيمتها، لكنه رحمه الله قدّم العلم بطريقة ميسّرة مع الحفاظ على الرصانة، فجاء الكتاب نافعاً للتلميذ ومذكّراً للأستاذ.</p>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «بسم الله الرحمن الرحيم. الحمد لله، والصلاة والسلام على رسول الله وآله وأصحابه.»</blockquote>
+
+            <p>هذا هو النظام الجاري في تأليف الكتب؛ إذ <span class="term">«كل أمر ذي بال لا يُبدأ فيه ببسم الله وبالحمد لله فهو أبتر — أو أجذم — أو أقطع»</span>؛ فمن ثم جرت عادة العلماء على أن يصدّروا كتبهم بالبسملة والحمدلة اقتداءً بالقرآن العظيم أيضاً، وهو أن الله سبحانه وتعالى بدأ كتابه بالبسملة والحمدلة.</p>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «وبعد: فهذا ملخصٌ في علم الوضع لطلبة المعاهد الدينية، عنيتُ فيه بكثرة الإيضاح والتحقيق، حُبّاً في أن يعرف الطالب أسرار المسائل وروح القواعد، فيصبح وقد عرف مبناها فلا تذهب من نفسه طول حياته.»</blockquote>
+
+            <ul class="content-list">
+                <li><strong>«ملخصٌ»:</strong> لا بد أن نعلم أن هذا الكتاب ملخص؛ فليست كل مباحث علم الوضع وكل التحقيقات سنجدها فيه، وإنما يعطي قواعد أساسية وأفكاراً رئيسية، ولهذا سُمّي الكتاب بالخلاصة.</li>
+                <li><strong>«عنيتُ فيه بكثرة الإيضاح والتحقيق»:</strong> أي انشغلتُ واهتممتُ؛ فهو يقدم العلم بطريقة أكثر وضوحاً مع تحقيق الآراء؛ ولذا نراه مرةً يرجح، ومرةً يؤيد، ومرةً يسدد، ومرةً يضعف، ويعطي رؤيته الخاصة في العلم.</li>
+                <li><strong>«روح القواعد ومبناها»:</strong> أحياناً قد يردد الطالب: «هذا موضوع بالوضع الشخصي، هذا موضوع بالوضع النوعي، هذا من قبيل العام لعام، هذا من قبيل العام لخاص»، لكنه لا يفقه <span class="term">روح المسألة</span>، ولا يصل إلى مدياتها وأعماقها وثمراتها وغاياتها. والفرق كبير: فمن حفظ المسألة من دون فهمٍ من أجل أن يمتحن فيها ليأخذ درجة عالية ينساها بمجرد الامتحان لأن العقل البشري ينسى بتقادم المعلومات وتزاحم الصور، لكن من فهم مرجعية المسألة وتأصيلها، ولماذا قامت هذه القضية وعلى أي شيء بُنيت، فإنه لا يستطيع أن ينساها طول حياته لأنه فهم الفكرة القائمة عليها.</li>
+            </ul>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «ولم أُقيّده بعبارة مخصوصة، تعليماً له أن يستمدّ من المعنى المفهوم لا من العبارات المحفوظة، مراعياً في ذلك ما قالوه، بميزان عادل، مع شرح بديع في كثير من المواضع.»</blockquote>
+
+            <p>أي أنه عبّر عن المسألة الواحدة بأكثر من طريقة وأكثر من عبارة؛ لأن الطالب قد يحفظ العبارة ولكنه لا يفقه دلالاتها، فإذا عبّر عن الفكرة بأكثر من طريق استطاع الطالب أن يفهم الموضوع ولا يلتزم مجرد ترداد العبارات من دون فقه لمدلولها. ومع ذلك، فإنه لم يخرج بهذا التيسير والتوضيح ومراعاة طالب المعهد الديني عن كلام العلماء السابقين، بل راعى ما قالوه بميزان عادل.</p>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">عبارات المتقدمين وأثر الحواشي في تربية الدقة العلمية <span class="time-badge">16:35</span></span>
+                <p>العبارات التراثية القديمة عباراتٌ منخولة نخلاً؛ ولذا فإن تيسير العبارة القديمة من الأعمال الشاقة. فلا نستطيع أحياناً أن نوضح عبارة <span class="term">مولانا التفتازاني</span> أو <span class="term">ابن هشام</span> في سطرٍ إلا بأن نكتب ورقة كاملة؛ لكونه قد سبكها سبكاً ونسجها بإحكام وإتقان، فكل كلمة يحترز بها عن قضية، ويقيد مسألة، ويخصص عاماً، ويقيد مطلقاً، ويرمز إلى فكرة. وكما في <span class="term">حواشي مولانا البنجويني على آداب الكلنبوي</span>، فقد تطول الحاشية الواحدة نصف ساعة! وليست الغاية منها التصعيب، بل تعلّمك هذه الحواشي الدقة في فهم الخطاب، وكيف تنقّح الخطاب، وكيف إذا كتبت موضوعاً ثم عاودت قراءته تصل إلى خطاب متين علمي دقيق محكم.</p>
+            </div>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «جعلته تبصرة للمتعلم وذكرى للمعلم، ينظر فيه من شاء ليكون مؤلفاً نافعاً لجميع الطلبة على اختلاف طبقاتهم إن شاء الله، وقد سرتُ فيه على منهاج الدراسة بالمعاهد الدينية، والله ولي الهداية والتوفيق. كتبه يوسف نصر الدجوي.»</blockquote>
+
+            <p>فبالنسبة للمتعلم هو <span class="term">تبصرة</span> يبصر به الأشياء ويتعلمها، وبالنسبة للمدرس والمعلم فهو <span class="term">ذكرى</span> يذكره ما قد درسه في ماضي حياته عندما بدأ يدرس هذه العلوم وربما ضاع عليه قسم منها. ولم يعتمد المصنف في ترتيبه على منهج العلماء المتقدمين في ترتيب الكتب الوضعية، وإنما سار على المنهاج المعتاد في المعاهد الدينية من حيث تقسيم المادة وتبويبها وترتيبها بحيث يكون مأنوساً للطالب.</p>
+        </section>
+
+        <!-- ثالثاً -->
+        <section id="sec-3">
+            <h2 class="section-title">
+                <span>ثالثاً: «مقدمةٌ» — الفرق بين مقدمة العلم ومقدمة الكتاب وحكمتهما</span>
+                <span class="time-badge">20:00</span>
+            </h2>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «مقدمةٌ»</blockquote>
+
+            <p>لماذا نكّر المصنف فقال <span class="example">مقدمةٌ</span> (أي: هذه مقدمةٌ) ولم يقل <span class="example-bad">المقدمة</span> كما شاع اليوم؟ هذا أبلغ؛ لأن «أل» الأصل فيها أن تشير إلى معهود سابق، ولم يتقدم هنا معهود سابق، فالأصل فيها التنكير. وهذه المقدمة هي من قبيل <span class="term">مقدمة العلم</span>.</p>
+
+            <h3 class="subsection-title">١. المقدمتان عند مولانا التفتازاني <span class="time-badge">20:45</span></h3>
+            <blockquote class="quote-sharh"><span class="quote-label">تقرير التفتازاني</span> ذكر <span class="term">مولانا التفتازاني</span> في <span class="term">المطوّل</span> وكذلك في <span class="term">المختصر</span> أن هنالك مقدمتين: <span class="term">مقدمة علم</span> و<span class="term">مقدمة كتاب</span>.</blockquote>
+
+            <div class="flowchart-grid">
+                <div class="flow-branch">
+                    <span class="flow-head">مقدمة العلم</span>
+                    <ul class="content-list">
+                        <li>تشتمل بعبارة ملخصة على ثلاثة أمور أساسية: <strong>تعريف العلم</strong>، وبيان <strong>موضوع العلم</strong>، و<strong>غاية العلم</strong>.</li>
+                        <li>أوصلها المتأخرون إلى <strong>المسائل العشر</strong> (أو الرؤوس الثمانية أو العشر): نسبة العلم، وفضله، واستمداده، وحكمه (فرض كفاية أو واجب عيني) إلى آخره.</li>
+                        <li>مقدمة «الخلاصة الوضعية» هذه من مقدمة العلم؛ لأنها تتوقف عند تعريف الوضع وعلم الوضع وموضوعه وغايته ونسبته.</li>
+                    </ul>
+                </div>
+                <div class="flow-branch branch-gold">
+                    <span class="flow-head">مقدمة الكتاب</span>
+                    <ul class="content-list">
+                        <li>هي طائفة من الألفاظ قُدّمت أمام المقصود لارتباطٍ لها به ونفعها فيه.</li>
+                        <li>أشبه ما تكون في زماننا بـ«التمهيد»؛ كمن يريد دراسة التفكير الصرفي للتفتازاني في شرحه على العزي فيقدم تمهيداً في المقصود بالسماع والقياس والإجماع واستصحاب الحال لتعين القارئ على فهم المقصود الأعظم.</li>
+                        <li>لا علاقة لها ببيان تعريف العلم وموضوعه وغايته.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="subsection-title">٢. حكمة تصدير العلوم بهذه المقدمة (تحقيق الفناري) <span class="time-badge">24:25</span></h3>
+            <blockquote class="quote-sharh"><span class="quote-label">تحقيق الفناري</span> يتكلم <span class="term">مولانا الفناري</span> في شرحه على <span class="term">الرسالة الأثيرية</span> لأثير الدين الأبهري عن سبب بدء العلماء بتعريف العلم وموضوعه وغايته، فيقول: لما كان لكل علمٍ مسائل متكثرة (كالطب والنحو والبلاغة)، لو تأملنا فيها لوجدنا أنه تضبطها <span class="term">جهة واحدة</span> تعود إليها كل تلك المسائل؛ وباعتبارها تُعدّ مسائل هذا العلم علماً واحداً.</blockquote>
+
+            <p>فمسائل الطب مثلاً قد تبلغ مليون مسألة، لكنها كلها تناقش قضية واحدة هي <span class="term">البدن الإنساني</span> تشخيصاً ومرضاً وعلاجاً؛ فكأنها صارت باعتبار تلك الجهة مسألة واحدة؛ ولهذا نقول <span class="example">علم الطب</span> ولا نقول <span class="example-bad">علوم الطب</span> (مع أنه يفترض أن كل مسألة علم). وإنما نقدم معرفة التعريف والموضوع والغاية لتحقيق فائدتين:</p>
+            <ol class="content-list">
+                <li><strong>الأمن عن الفوات والخلط:</strong> حتى يأمن الطالب عن فوات شيء مما يعنيه، وعن صرف الهمة إلى ما لا يعنيه؛ إذ متى عرفتَ أن موضوع الطب هو البدن الإنساني عرفتَ بسهولة ما يدخل في الفن وما لا يدخل فيه.</li>
+                <li><strong>ازدياد الجد والنشاط:</strong> بمعرفة غاية العلم يزداد الطالب جداً ونشاطاً ورغبةً ولا يكون سعيه عبثاً وضلالاً؛ بخلاف من يدرس علماً دون معرفة تعريفه وموضوعه وغايته، فقد يكتشف في وسط الطريق أنه لا ينسجم مع قصده واهتماماته فيكون قد قضى ردحاً من وقته في غير ما ينشده.</li>
+            </ol>
+
+            <p>ولهذا جرت عادة العلماء — كما يقول الفناري — على تقديم الشعور بتعريف العلوم بإحدى جهتين: إما باعتبار الموضوع، وإما باعتبار الغاية؛ كما نحفظ في تعريف <span class="term">النحو</span> تعريفين:</p>
+
+            <div class="paradigm-grid">
+                <div class="paradigm-card">
+                    <span class="word">باعتبار الموضوع <span class="time-badge">28:25</span></span>
+                    <span class="desc">«علمٌ بأصولٍ تُعرف به أحوال أواخر الكلم من حيث الإعراب والبناء»</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">باعتبار الغاية</span>
+                    <span class="desc">«علمٌ يعصم اللسان عن الخطأ في الكلام»</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- رابعاً -->
+        <section id="sec-4">
+            <h2 class="section-title">
+                <span>رابعاً: تعريف الوضع لغةً واصطلاحاً وتحليل أركانه وقضاياه</span>
+                <span class="time-badge">36:08</span>
+            </h2>
+            <p>أول ما بدأ به المصنف لم يعرّف علم الوضع، وإنما بدأ بتعريف <span class="term">الوضع</span>؛ باعتبار أن الوضع هو عملية قيام الواضع بتخصيص هذا اللفظ بإزاء المعنى الذي يدل عليه، وأما <span class="term">علم الوضع</span> فهو العلم الذي تأسس لدراسة هذا الوضع — أشبه ما يكون بالقراءات وعلم القراءات (فالقارئ يقرأ، ثم تأسس علم القراءات ليدرس هذه القراءات)، بخلاف النحو حيث ليس عندنا نحوٌ وعلم نحوٍ.</p>
+
+            <h3 class="subsection-title">١. الوضع في اللغة <span class="time-badge">37:28</span></h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «الوضع في اللغة: مصدر وضع الشيء في كذا، أي جعل كذا حيّزاً له، ويُطلق على معانٍ أخرى، كوضعت المرأة وضعاً، ووضع الدين عن غريمه وضعاً، إلى غير ذلك من المعاني. [وفي الهامش]: كوضع الحديث وضعاً إذا اختلقه من عند نفسه.»</blockquote>
+
+            <ul class="content-list">
+                <li><strong>المعنى الأصلي:</strong> كلمة <span class="term">الوضع</span> من حيث صيغتها الصرفية مصدر للفعل «وضع»، ومعناه: جعلُ شيءٍ ما <span class="term">حيّزاً</span> (أي مكاناً ووعاءً) لشيء آخر؛ مثل: <span class="example">وضعتُ الكتاب في الرفّ</span>، و<span class="example">وضعتُ الملح في الطعام</span>؛ بمعنى أن الرف صار حيّزاً ووعاءً للكتاب، والطعام صار حيّزاً للملح.</li>
+                <li><strong>معانٍ لغوية أخرى:</strong> نحو <span class="example">وضعت المرأة وضعاً</span> بمعنى ولدت وأنجبت، و<span class="example">وضع الدين عن غريمه وضعاً</span> بمعنى أسقط الدين وحطّه عنه.</li>
+                <li><strong>تنبيه على عبارة الهامش:</strong> ذكر في الهامش: «كوضع الحديث وضعاً إذا اختلقه من عند نفسه»؛ ولا يقصد هنا المصطلح الاصطلاحي عند المحدثين (الحديث الموضوع)؛ إذ نحن الآن نفسر المعنى اللغوي لا الاصطلاحي، وإنما أراد بـ«الحديث» أي حديثٍ وكلام؛ كشخص يختلق كلاماً فيقول: «قال امرؤ القيس» أو «قال صديقي» وهو لم يقل شيئاً.</li>
+            </ul>
+
+            <h3 class="subsection-title">٢. الوضع في الاصطلاح <span class="time-badge">39:36</span></h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «وفي الاصطلاح: تعيين اللفظ بإزاء المعنى بحيث يُفهم منه هذا المعنى عند العلم بذلك التعيين.»</blockquote>
+
+            <p>فالوضع ليس هو اللفظ وليس هو المعنى، وإنما هو <span class="term">التعيين</span> والتخصيص: وضعتُ هذا اللفظ بإزاء هذا المعنى، كأنني جعلتُ اللفظ مثل المكان الذي يُوضع فيه المعنى (وهذا يتقارب مع المعنى اللغوي الأول)، وقلتُ: يا معناه أنتَ في هذا اللفظ! ولهذا نقول: <span class="term">«الألفاظ قوالب المعاني»</span> باعتبار أن الدلالة موجودة ضمن اللفظ، كما سُمّي هذا المرتفع الشاهق من الأرض بلفظ <span class="example">جبل</span>.</p>
+
+            <div class="paradigm-group-label">أركان العملية الوضعية المستخلصة من التعريف <span class="time-badge">40:59</span>:</div>
+            <div class="paradigm-grid">
+                <div class="paradigm-card">
+                    <span class="word">١. الوَضْع</span>
+                    <span class="desc">عملية التعيين والتخصيص نفسها</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">٢. الواضِع</span>
+                    <span class="desc">مستلزَم من المصدر (لا فعل بلا فاعل كالحركة والمتحرك)</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">٣. الموضوع</span>
+                    <span class="desc">اللفظ المعيَّن (ويُخرج غير اللفظي كإشارات المرور)</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">٤. الموضوع له</span>
+                    <span class="desc">المعنى الذي عُيّن اللفظ بإزائه</span>
+                </div>
+            </div>
+
+            <h3 class="subsection-title">٣. هل الوضع بإزاء الموجود الخارجي أم الصورة الذهنية؟ <span class="time-badge">43:31</span></h3>
+            <p>نقف هنا على مسألة دقيقة: هل نضع اللفظ بإزاء الموجود الخارجي (خاصة الأشياء الحسية مثل الجبل والنهر والوادي والكتاب والورقة والقلم) مباشرةً، أم بعد أخذ صورة ذهنية لهذا الموجود الخارجي ثم نضع اللفظ بإزاء تلك الصورة الذهنية؟</p>
+            <p>مذهب المحققين — وهو مذهب <span class="term">السيد الشريف الجرجاني</span> (سيد سند) — أننا نضع اللفظ بإزاء <span class="term">الصورة الذهنية</span> (الموجود الذهني)، لا بإزاء الموجود الخارجي؛ فالواضع ينظر إلى الجبل فينتزع منه صورةً تستقر في الذهن، ثم يأتي اللفظ ليسمي تلك الصورة الذهنية. ويدلّ على ذلك أمران:</p>
+            <ul class="content-list">
+                <li><strong>دليل الشبح البعيد:</strong> أن الإنسان عندما ينظر إلى شبحٍ من بعيد يراه أول مرة فيحسبه حجراً فيقول: هذا <span class="example">حجر</span>، ثم يقترب أكثر فيقول: هذه <span class="example">امرأة</span>، ثم يقترب أكثر فإذا به <span class="example">رجل</span>. فانظر إلى التسميات كيف اختلفت! ولو كان اللفظ بإزاء الموجود الخارجي لما اختلف، لكنه أخذ من الشبح البعيد صورةَ الحجر، ثم صورةَ المرأة، ثم صورةَ الرجل.</li>
+                <li><strong>الألفاظ الاعتبارية والعدمية:</strong> هناك ألفاظ معنوية واعتبارية وعدمية ليست لها موجودات خارجية أصلاً — مثل <span class="example">الإمكان</span>، و<span class="example">الوجود</span>، و<span class="example">الامتناع</span>، و<span class="example">اجتماع النقيضين</span> (سواء كان لها ثبوت في نفس الأمر أم ليس لها ثبوت في نفس الأمر) — ومع ذلك نضع لفظاً بإزائها؛ لأن لها صورةً ذهنية (وتتعدد تسميات هذه الصورة باعتبارات مختلفة فتسمى: علماً، وتصوراً، وصورة ذهنية، ومعنى، ومفهوماً، ومدلولاً، وماهية؛ فالجاهل بالكرسي مثلاً لا صورة ذهنية للكرسي عنده).</li>
+            </ul>
+
+            <div class="derivation-box">
+                <div class="derivation-title">
+                    <span>فلسفة الوضع الذهني عند السيد الشريف الجرجاني</span>
+                    <span class="time-badge">44:45</span>
+                </div>
+                <div class="derivation-chain">
+                    <div class="step-node"><span class="step-word">الموجود الخارجي</span><span class="step-note">شبح واحد من بعيد</span></div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node"><span class="step-word">الصورة الذهنية</span><span class="step-note">حجر ← امرأة ← رجل</span></div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node final-node"><span class="step-word">اللفظ الموضوع</span><span class="step-note">يتبع الصورة المنتزعة</span></div>
+                </div>
+                <div class="derivation-comment">
+                    تغيّر التسمية مع وحدة الذات الخارجية يثبت أن اللفظ موضوع بإزاء الصورة الذهنية الحاضرة في النفس.
+                </div>
+            </div>
+
+            <h3 class="subsection-title">٤. دلالة لفظ «التعيين» على القصدية ونقد العشوائية <span class="time-badge">47:24</span></h3>
+            <p>كلمة <span class="term">تعيين</span> و<span class="term">تخصيص</span> و<span class="term">وضع</span> تدلّ على وجود عملية واعية؛ فالمعيّن كان قاصداً لهذا الشيء، ولم تكن الألفاظ وليدة صدفة أو عشوائية كما تقول بعض النظريات الحديثة التي تزعم أن اللغات بدأت بالإنسان البدائي والإنسان القرد ثم تطورت؛ فإن بعضها نظريات يحتاج إلى إثبات وبعضها متناقض.</p>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">تأمل إيماني ولغوي في حكمة الوضع <span class="time-badge">48:20</span></span>
+                <ul class="content-list">
+                    <li>نحن كمسلمين نعتقد أن آدم عليه السلام عندما خُلق خُلق واعياً مكلفاً عاقلاً قاصداً؛ والله تعالى لا يُوجد الأشياء عبثاً: <span class="quran">﴿أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَاكُمْ عَبَثًا﴾</span> <span class="quran-ref">[المؤمنون: ١١٥]</span>، بل اللغة آية من آيات الله.</li>
+                    <li>وحتى في خلقة هذا الإنسان العجيبة: ينتفع الإنسان بهواء الزفير (ثاني أكسيد الكربون المضر بالبدن)، فيحرك الأوتار الصوتية ويحرك مواطن ومقاطع معتمدة في الفم تضغط على أماكن الحروف فتخرج هذه الكلمات التي نفرح بها ونحزن؛ فتبارك الله أحسن الخالقين!</li>
+                    <li>وإذا كانت العلامات المرورية (اللون الأخضر والأحمر) — وهي دلالة غير لفظية وضعية — لا يعقل وجودها بغير جهة رسمية وهيئة مختصة اختارتها وتناقشت فيها، فكيف يُتخيل أن هذه الرموز الصوتية الدقيقة المحكمة نحو <span class="example">حسن، زيد، سعاد، خالد، جئتُ، درستُ، في الدار</span> جاءت بطريق الصدفة والعشوائية؟!</li>
+                </ul>
+            </div>
+
+            <blockquote class="quote-sharh"><span class="quote-label">شهادة ابن جني في الخصائص</span> نقل عبقري اللغة <span class="term">ابن جني</span> في <span class="term">الخصائص</span> — مع كونه معتزلياً — ما حاصله: ومن شدة اعتقادي بعبقرية اللغة العربية وأن الصيغ كلها جاءت على مستوى عالٍ من الضبط بحيث لا يحدث التداخل (كما رأينا في الصيغ الصرفية)، كلما أتأمل أقول: يصعب على الإنسان أن يلاحظ هذه الدقائق، وأن يكون الواضع هو الله تعالى.</blockquote>
+
+            <h3 class="subsection-title">٥. قيد التعريف: «بحيث يُفهم منه هذا المعنى عند العلم بذلك التعيين» <span class="time-badge">53:36</span></h3>
+            <p>هذا القيد هو بعينه قيد <span class="term">الدلالة اللفظية الوضعية</span> (التي عرّفها <span class="term">الفناري</span> بقوله: «كون اللفظ بحالة من الموضوعية بحيث كلما سُمِع اللفظ فُهم منه المعنى بعد العلم بالوضع»). فلفظ <span class="example">جبل</span> لما قيل صار المعنى في أذهاننا لوجود علم مسبق بأن الجبل موضوع بإزاء هذا المعنى؛ أما لو دخل رجل يتكلم الألمانية أو الفرنسية، أو قرأنا بعض الشعر الجاهلي الصعب المعقد الوحشي، فإننا نسمع ألفاظاً وندرك أن لها معاني ولكن لا نفهم المعنى لفقدان العلم المسبق بذلك التعيين.</p>
+        </section>
+
+        <!-- خامساً -->
+        <section id="sec-5">
+            <h2 class="section-title">
+                <span>خامساً: تعريف علم الوضع، وموضوعه، ونسبته، وحدوده</span>
+                <span class="time-badge">60:20</span>
+            </h2>
+            <p>وُجد <span class="term">علم الوضع</span> لكي يدرس هذه العملية الوضعية؛ إذ لم يكتفِ علماؤنا بدراسة اللغة على مستوى الاستعمال (أواخر الكلم في النحو، وتبدلات الصيغة في الصرف، ومطابقة مقتضى الحال والتشبيه والاستعارة في البلاغة)، بل فكروا بعمقٍ أكثر في دراسة اللغة على مستوى <span class="term">الوجود والولادة والوضع</span>.</p>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «وأما علم الوضع: فهو علمٌ يبحث عن أحوال اللفظ العربي من حيث ما يُعرف به شخصية الوضع ونوعيته وخصوصه وعمومه إلى غير ذلك.»</blockquote>
+
+            <ul class="content-list">
+                <li><strong>«علمٌ»:</strong> يُطلق العلم على الملكة الحاصلة من المزاولة والتمرن، وعلى الإدراك، وعلى التصديق؛ والأكثر هنا إطلاقه على <span class="term">إدراك</span> المسائل والقواعد والأصول.</li>
+                <li><strong>«يبحث عن أحوال اللفظ العربي»:</strong> العلوم لا تدرس ذوات موضوعاتها، وإنما تدرس <span class="term">الأعراض الذاتية</span> والأحوال الطارئة على الموضوع. فالنحو لا يدرس ذات الدال في <span class="example">زيد</span> أو القاف في <span class="example">فريقاً</span>، بل يدرس حالها من رفع ونصب وجر؛ والمنطق (كما يوضح الفناري) لا يدرس ذات المعلوم التصوري (نحو: <span class="example">الحيوان الناطق</span>) من حيث قدمه أو حدوثه أو إمكانه، بل من حيث كونه ذاتياً أو عرضياً، كلياً أو جزئياً، موصلاً إلى مجهول تصوري أو تصديقي. وكذلك علم الوضع لا يدرس ألفاظ اللغة من حيث هي (فهذا في متن اللغة)، بل يدرس أحوال اللفظ العربي من جهة الوضع.</li>
+                <li><strong>الحيثية المقيّدة:</strong> «من حيث ما يُعرف به شخصية الوضع ونوعيته وخصوصه وعمومه إلى غير ذلك». فإذا اشتركت علوم (كالنحو والصرف والبلاغة والوضع) في موضوع واحد هو الكلمة أو اللفظ العربي، فإنها تتمايز باختلاف <span class="term">الحيثيات</span>؛ ويُراعى في تعاريفها قيد الحيثية.</li>
+            </ul>
+
+            <div class="callout callout-gold">
+                <span class="callout-title">تطبيق على التحليل الوضعي وبيان غاية العلم <span class="time-badge">67:52</span></span>
+                <p>ننظر إلى لفظ <span class="example">أنا</span> مثلاً، فنسأل عن أحواله الطارئة عليه من جهة الوضع: أهو موضوع بالوضع <span class="term">الشخصي</span> أم النوعي؟ بالوضع الشخصي. أهو خاص لخاص أم عام لعام أم عام لخاص؟ عام لخاص. أهو بالوضع <span class="term">التحقيقي</span> أم التأويلي؟ بالتحقيقي.</p>
+                <p>وهكذا نستطيع في قوله تعالى: <span class="quran">﴿إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ﴾</span> <span class="quran-ref">[الكوثر: ١]</span> أن نفكك الكلام ونحلله وضعياً: <span class="example">إنّ</span>، و<span class="example">نا</span>، و<span class="example">أعطى</span>، و<span class="example">نا</span>، و<span class="example">الكاف</span>، و<span class="example">أل</span>، و<span class="example">الكوثر</span>. ومن هنا تتضح <span class="term">غاية علم الوضع وفائدته</span>: وهي تلك المعرفة والقدرة على تحليل أي كلام عربي تحليلاً وضعياً وفق قواعد العلم.</p>
+            </div>
+
+            <h3 class="subsection-title">١. نسبة علم الوضع <span class="time-badge">69:17</span></h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «ونسبته: وهو من العلوم العربية.»</blockquote>
+            <p>فليس علم الوضع من علم المنطق كما يتوهم كثير من الناس، بل هو من حُزمة العلوم العربية؛ ويُثبَت ذلك بقياس منطقي من <span class="term">الشكل الأول</span>:</p>
+
+            <div class="derivation-box">
+                <div class="derivation-title">
+                    <span>القياس المنطقي لإثبات نسبة علم الوضع</span>
+                    <span class="time-badge">70:18</span>
+                </div>
+                <div class="derivation-chain">
+                    <div class="step-node"><span class="step-word">الصغرى</span><span class="step-note">هذا العلم <span class="hl-keep">باحث عن أحوال اللفظ العربي</span></span></div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node"><span class="step-word">الكبرى</span><span class="step-note">كل ما هو <span class="hl-keep">باحث عن أحوال اللفظ العربي</span> فهو من علوم العربية</span></div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node final-node"><span class="step-word">النتيجة</span><span class="step-note">هذا العلم من العلوم العربية</span></div>
+                </div>
+                <div class="derivation-comment">
+                    وبهذا الضابط تخرج العلوم غير العربية؛ فـ<span class="term">المنطق</span> علم لا يبحث عن أحوال اللفظ العربي، وكل ما لا يبحث عن أحوال اللفظ العربي ليس من علوم العربية، إذن المنطق ليس من العلوم العربية.
+                </div>
+            </div>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">موقع علم الوضع في حُزم العلوم الثلاث وأثره في فهم النحو <span class="time-badge">69:38</span></span>
+                <p>تنتظم العلوم في منهج الإجازة العلمية بالعلوم العقلية والنقلية في ثلاث حُزَم:</p>
+                <ul class="content-list">
+                    <li><strong>حزمة العلوم الشرعية:</strong> الفقه، وأصول الفقه، وأصول الدين، والتفسير، والحديث.</li>
+                    <li><strong>حزمة العلوم العقلية:</strong> آداب البحث والمناظرة، والمنطق، والحكمة، والمقولات العشر.</li>
+                    <li><strong>حزمة العلوم اللغوية:</strong> النحو، والصرف، وعلوم البلاغة، وعلم الوضع.</li>
+                </ul>
+                <p>وللأسف لم يُرحَّل علم الوضع إلى الجامعات في القرن العشرين كما رُحّلت سائر علوم العربية، مع أنه يمثل الحالة الأصلية التي لا يُفهم العدول الاستعمالي إلا بها؛ كما يقول <span class="term">ابن مالك</span>:</p>
+                <p style="text-align: center;"><span class="verse">والأصْلُ في الفاعِلِ أنْ يَتَّصِلا * والأصْلُ في المَفْعُولِ أنْ يَنْفَصِلا<br>وقَدْ يُجاءُ بِخِلافِ الأصْلِ * وقَدْ يَجِي المَفْعُولُ قَبْلَ الفِعْلِ</span></p>
+                <p>ففي قوله تعالى: <span class="quran">﴿فَرِيقًا هَدَىٰ﴾</span> <span class="quran-ref">[الأعراف: ٣٠]</span>، لا يُدرك الطالب أن <span class="example">فريقاً</span> مفعول به مقدم إلا إذا عرف أن الأصل الوضعي في نظام الجملة الفعلية هو <span class="example">هدى فريقاً</span> (فعل + فاعل + مفعول به)، وأن هذا التركيب محوّل عن ذلك الأصل.</p>
+            </div>
+
+            <div class="derivation-box">
+                <div class="derivation-title">
+                    <span>التحويل الاستعمالي عن الأصل الوضعي في الآية الكريمة</span>
+                    <span class="time-badge">59:30</span>
+                </div>
+                <div class="derivation-chain">
+                    <div class="step-node"><span class="step-word">الأصل الوضعي</span><span class="step-note">هَدَى <span class="hl-keep">(فاعل مستتر)</span> + <span class="hl-drop">فريقاً (مفعول به)</span></span></div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node final-node"><span class="step-word">الاستعمال المحوّل</span><span class="step-note"><span class="hl-drop">فَرِيقًا</span> هَدَىٰ (مفعول به مقدم)</span></div>
+                </div>
+                <div class="derivation-comment">
+                    إدراك الحالة الأصلية الوضعية هو الأساس الذي يزيل الصعوبة عن الطالب عند طروء التقديم والتأخير في الجملة.
+                </div>
+            </div>
+
+            <h3 class="subsection-title">٢. حدود علم الوضع وما يخرج عنه <span class="time-badge">70:59</span></h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «ولا علاقة لعلم الوضع ببيان الحقائق والمجازات، ولا بمعرفة المعاني التي وُضعت لها الألفاظ؛ فإن ذلك بحث لغوي، فلا ينبغي أن يُجعل ذلك من فائدة علم الوضع خلافاً لبعضهم.»</blockquote>
+
+            <p>هذان أمران قد يتوهم دخولهما في علم الوضع وهما خارجان عنه:</p>
+            <ol class="content-list">
+                <li><strong>بيان الحقائق والمجازات:</strong> هذا له علم مستقل هو <span class="term">علم البيان</span>؛ لأن الكلمة لا توصف بأنها حقيقة ولا مجاز إلا بعد نزولها إلى ساحة <span class="term">الاستعمال</span> (فإن استعملت في موضعها صارت حقيقة، وإن استعملت في غير موضعها صارت مجازاً). وبحثنا هنا سابق للاستعمال: في عملية الولادة والوجود والوضع. نعم، ما ذهب إليه بعض علماء الوضع من أن الفائدة في معرفة الحقيقة والمجاز يُقارب شيئاً من الصحة؛ باعتبار أنك إذا عرفت <span class="term">الوضع التحقيقي والتأويلي</span> أدركت أن ما وُضع وضعاً تحقيقياً فهو حقيقة وما وضع وضعاً تأويلياً فهو من قبيل المجازات والكنايات، فيساعدنا ذلك، ولكن ليس معناه أننا ندرس الحقيقة والمجاز في هذا الفن.</li>
+                <li><strong>معرفة المعاني التي وُضعت لها الألفاظ:</strong> قد يتصور بعض الناس من تعريف الوضع («تعيين اللفظ بإزاء المعنى») أننا سندرس كل كلمة ومعناها، نحو: <span class="example">جحمرش</span> المرأة العجوز، و<span class="example">العيطموس</span> معناها كذا؛ لا، هذا <span class="term">علم المعجم</span> يعطيك معرفة معاني الألفاظ؛ فالعلم يبحث في <span class="term">الكليات</span> لا الجزئيات، يقول: «كل الضمائر موضوعة بالوضع الشخصي»، ثم يأتي النحوي أو اللغوي فيتناول الجزئيات: <span class="example">أنا</span> للمتكلم، و<span class="example">نحن</span> للمتكلمين، و<span class="example">أنتَ</span> للمخاطب، و<span class="example">أنتِ</span> للمخاطَبة.</li>
+            </ol>
+        </section>
+
+        <!-- سادساً -->
+        <section id="sec-6">
+            <h2 class="section-title">سادساً: الجدول التلخيصي الشامل</h2>
+            <div class="table-wrapper">
+                <table class="summary-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 24%;">المبحث / المسألة</th>
+                            <th style="width: 48%;">الضابط العلمي والتفصيل</th>
+                            <th style="width: 28%;">الأمثلة والتنبيهات</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="term">مقدمة العلم</span></td>
+                            <td>تشتمل على تعريف العلم، وبيان موضوعه، وغايته (وأوصلها المتأخرون إلى المسائل العشر).</td>
+                            <td>هي المقصودة بقوله <span class="example">مقدمةٌ</span> (نكرة لعدم المعهود السابق، لا <span class="example-bad">المقدمة</span>).</td>
+                        </tr>
+                        <tr>
+                            <td><span class="term">مقدمة الكتاب</span></td>
+                            <td>طائفة من الألفاظ قُدّمت أمام المقصود لارتباطٍ لها به ونفعها فيه (بمثابة التمهيد).</td>
+                            <td>مثل تقديم السماع والقياس والإجماع واستصحاب الحال قبل دراسة التصريف.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="term">الوضع لغةً</span></td>
+                            <td>مصدر وضع الشيء في كذا أي جعل كذا حيّزاً له، ويأتي لمعانٍ أُخر.</td>
+                            <td><span class="example">وضعت الكتاب في الرف</span>، <span class="example">وضعت المرأة</span>، <span class="example">وضع الدين</span>، <span class="example">وضع الحديث</span> (اختلقه).</td>
+                        </tr>
+                        <tr>
+                            <td><span class="term">الوضع اصطلاحاً</span></td>
+                            <td>تعيين اللفظ بإزاء المعنى بحيث يُفهم منه هذا المعنى عند العلم بذلك التعيين.</td>
+                            <td>أركانه: الوضع، الواضع، الموضوع (اللفظ)، الموضوع له (الصورة الذهنية عند المحققين).</td>
+                        </tr>
+                        <tr>
+                            <td><span class="term">علم الوضع</span></td>
+                            <td>علم يبحث عن أحوال اللفظ العربي من حيث ما يُعرف به شخصية الوضع ونوعيته وخصوصه وعمومه...</td>
+                            <td>مثل تحليل <span class="example">أنا</span> و<span class="quran">﴿إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ﴾</span>، ويبحث الكليات لا الجزئيات.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="term">نسبة العلم</span></td>
+                            <td>من العلوم العربية (لا من علم المنطق)، ويثبت بقياس من الشكل الأول.</td>
+                            <td>العلوم العربية، والشرعية، والعقلية (حُزَم ثلاث).</td>
+                        </tr>
+                        <tr>
+                            <td><span class="term">ما يخرج عن العلم</span></td>
+                            <td>١. بيان الحقائق والمجازات (مبحث بياني استعمالي).<br>٢. معرفة معاني المفردات (مبحث معجمي جزئي).</td>
+                            <td>لا يُقال إنه يدرس معاني <span class="example">جحمرش</span> و<span class="example">العيطموس</span>، وإنما يعين التحقيقي والتأويلي على أصل الحقيقة والمجاز.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- سابعاً: تدريبات تفاعلية -->
+        <section id="sec-7">
+            <h2 class="section-title">سابعاً: اختبر فهمك (تدريبات مراجعة مجابة)</h2>
+
+            <details class="quiz-item">
+                <summary>١. ما الفرق بين «مقدمة العلم» و«مقدمة الكتاب» عند التفتازاني؟ ولماذا عرّف العلماء العلوم باعتبارين؟</summary>
+                <div class="quiz-answer">
+                    <strong>مقدمة العلم</strong> تشتمل على تعريف العلم وموضوعه وغايته (وقد أوصلها المتأخرون إلى المسائل العشر)، وأما <strong>مقدمة الكتاب</strong> فهي طائفة من الألفاظ قُدّمت أمام المقصود لارتباط لها به ونفعها فيه (كالتمهيد). وقد جرت عادة العلماء على تعريف العلم إما <strong>باعتبار الموضوع</strong> أو <strong>باعتبار الغاية</strong> (كقولهم في النحو: علم بأصول تعرف به أحوال أواخر الكلم، أو علم يعصم اللسان عن الخطأ)؛ ليأمن الطالب من فوات ما يعنيه أو صرف الهمة إلى ما لا يعنيه، وليزداد جداً ونشاطاً.
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٢. لماذا بدأ المصنف بتعريف «الوضع» قبل تعريف «علم الوضع»؟ وما معنى قولهم في الوضع اللغوي: «وضع الحديث وضعاً»؟</summary>
+                <div class="quiz-answer">
+                    لأن «الوضع» هو عملية قيام الواضع بتخصيص اللفظ بإزاء المعنى، أما «علم الوضع» فهو العلم الذي تأسس لدراسة هذا الوضع (نظير القراءات وعلم القراءات). والمراد بـ <span class="example">وضع الحديث وضعاً</span> في الهامش المعنى اللغوي لا الاصطلاحي عند المحدثين؛ أي اختلاق أي كلامٍ وحديثٍ من عند نفسه ونسبته زوراً إلى الغير.
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٣. كيف استدل السيد الشريف الجرجاني على أن اللفظ موضوع بإزاء الصورة الذهنية لا الموجود الخارجي؟</summary>
+                <div class="quiz-answer">
+                    بدليل رؤية الشبح من بعيد؛ إذ يظنه الرائي أولاً حجراً فيقول <span class="example">حجر</span>، ثم يقترب فيظنه امرأة فيقول <span class="example">امرأة</span>، ثم يقترب فإذا به <span class="example">رجل</span>؛ والموجود الخارجي واحد لم يتبدل، وإنما تبدلت التسمية لتبدل الصورة الذهنية المنتزعة منه. ويؤيده وضع الألفاظ للمعاني الاعتبارية والعدمية التي لا وجود لها في الخارج نحو: <span class="example">الإمكان</span> و<span class="example">الامتناع</span> و<span class="example">اجتماع النقيضين</span>.
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٤. كيف يثبت أن علم الوضع من العلوم العربية لا من علم المنطق؟ وبأي شيء يمتاز عن النحو والصرف والبلاغة؟</summary>
+                <div class="quiz-answer">
+                    يثبت بالقياس من الشكل الأول: علم الوضع باحث عن أحوال اللفظ العربي، وكل باحث عن أحوال اللفظ العربي من علوم العربية؛ إذن علم الوضع من علوم العربية (بخلاف المنطق الذي لا يبحث عن أحوال اللفظ العربي). ويمتاز عن النحو والصرف والبلاغة بـ <strong>الحيثية</strong> المذكورة في تعريفه: وهي النظر إلى اللفظ العربي من حيث ما يُعرف به شخصية الوضع ونوعيته وخصوصه وعمومه ونحوها.
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٥. لماذا نفى المصنف علاقة علم الوضع ببيان الحقائق والمجازات وبمعرفة معاني المفردات اللغوية؟</summary>
+                <div class="quiz-answer">
+                    لأن الحقيقة والمجاز وصفان يلحقان الكلمة بعد نزولها إلى ساحة <strong>الاستعمال</strong> (وهو بحث علم البيان)، أما علم الوضع فبحثه سابق للاستعمال (في مرحلة الولادة والوجود). وأما معرفة معاني المفردات الجزئية (كـ<span class="example">جحمرش</span> و<span class="example">العيطموس</span>) فمن مباحث <strong>علم المعجم</strong>؛ لأن العلم يبحث في القواعد الكلية لا الجزئيات.
+                </div>
+            </details>
+        </section>
+
+        <!-- ثامناً -->
+        <section id="sec-8">
+            <h2 class="section-title">
+                <span>ثامناً: خاتمة الدرس والدعاء</span>
+                <span class="time-badge">73:53</span>
+            </h2>
+            <p>نكتفي بهذا القدر، ونكمل بإذن الله تعالى في الدرس القادم. (ونأسف على العطل الفني الذي وقع أثناء الدرس بين الدقيقة 30:35 و36:08).</p>
+            <div class="closing-box">
+                <p>هذا وآخر دعوانا أن الحمد لله رب العالمين، وصلّى الله وسلّم على سيدنا محمد الأمين، وعلى آله وأصحابه أجمعين، والسلام عليكم ورحمة الله تعالى وبركاته.</p>
+            </div>
+
+            <nav class="lesson-nav no-print" aria-label="التنقل بين الدروس">
+                <a href="#top" onclick="alert('هذا هو الدرس الأول من السلسلة'); return false;">→ الدرس السابق (لا يوجد)</a>
+                <a href="#top">العودة لأعلى الدرس</a>
+                <a href="#top" onclick="alert('الدرس التالي: الدرس الثاني من شرح الخلاصة الوضعية'); return false;">الدرس التالي (٢) ←</a>
+            </nav>
+        </section>
+    </main>
+
+    <footer>
+        <span>تفريغ علمي للدرس الأول من شرح كتاب «الخلاصة الوضعية»</span>
+        <button type="button" class="btn no-print" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى</button>
+    </footer>
+</div>
+
+<script>
+    window.addEventListener('scroll', () => {
+        const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+        document.getElementById('progressBar').style.width = scrolled + '%';
+    });
+
+    function toggleTheme() {
+        const html = document.documentElement;
+        const btn = document.getElementById('btnTheme');
+        if (html.getAttribute('data-theme') === 'dark') {
+            html.removeAttribute('data-theme');
+            btn.textContent = 'الوضع الليلي ☾';
+            btn.classList.remove('active');
+        } else {
+            html.setAttribute('data-theme', 'dark');
+            btn.textContent = 'الوضع النهاري ☀';
+            btn.classList.add('active');
+        }
+    }
+
+    let currentFontSize = 19;
+    function changeFontSize(delta) {
+        currentFontSize = Math.min(26, Math.max(15, currentFontSize + delta));
+        document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+    }
+
+    function toggleCoreMode() {
+        const body = document.body;
+        const btn = document.getElementById('btnFilter');
+        body.classList.toggle('core-only-mode');
+        if (body.classList.contains('core-only-mode')) {
+            btn.classList.add('active');
+            btn.textContent = 'إظهار الدرس كاملاً';
+        } else {
+            btn.classList.remove('active');
+            btn.textContent = 'المتن والشرح فقط';
+        }
+    }
+</script>
+
+</body>
+</html>

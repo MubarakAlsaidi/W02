@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس الثالث عشر: وضع النكرة والمثنى والمجموع والمنسوب والمصغر | شرح الخلاصة الوضعية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-paper: #FAF7F0; --bg-card: #FFFFFF; --bg-soft: #FCFBF7;
+            --bg-callout-navy: #EFF3F8; --bg-callout-gold: #F6F0E3; --bg-callout-sheikh: #EEF6F5;
+            --navy-deep: #1B365D; --navy-medium: #2C4C7E;
+            --gold-muted: #B89342; --gold-light: #DFC994;
+            --teal-sheikh: #1F5E5B; --border-sheikh: #BBD8D5;
+            --green-quran: #184A35; --bg-quran: #F2F7F4; --border-quran: #D5E6DC;
+            --brown-ex: #7D4E1D; --bg-ex: #FDF8EE; --border-ex: #EDE0C4;
+            --red-bad: #8E2828; --bg-bad: #FDF3F3; --border-bad: #ECCACA;
+            --bg-matn: #F8F5EC; --bg-sharh: #F4F7FB; --border-sharh: #CFDCEB;
+            --text-main: #2A2A2A; --text-muted: #5A5A5A;
+            --border-subtle: #E2D9C5; --bg-footer: #F4EFE4;
+            --shadow-soft: 0 4px 20px rgba(27, 54, 93, 0.06);
+            --font-size-base: 19px;
+        }
+        [data-theme="dark"] {
+            --bg-paper: #12151C; --bg-card: #1A1F29; --bg-soft: #212734;
+            --bg-callout-navy: #1E2838; --bg-callout-gold: #2A251B; --bg-callout-sheikh: #192A2A;
+            --navy-deep: #90B4E8; --navy-medium: #7EA5DC;
+            --gold-muted: #D4AE5C; --gold-light: #6E592C;
+            --teal-sheikh: #66C2BD; --border-sheikh: #2C4A49;
+            --green-quran: #7BD9AC; --bg-quran: #172B23; --border-quran: #284C3D;
+            --brown-ex: #F0BC7B; --bg-ex: #2B241A; --border-ex: #4E402B;
+            --red-bad: #F28B8B; --bg-bad: #2E1D1E; --border-bad: #573133;
+            --bg-matn: #242119; --bg-sharh: #1D2532; --border-sharh: #2E3D54;
+            --text-main: #E5E2DA; --text-muted: #A4A9B4;
+            --border-subtle: #2F3746; --bg-footer: #151922;
+            --shadow-soft: 0 6px 24px rgba(0, 0, 0, 0.45);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            background-color: var(--bg-paper); color: var(--text-main);
+            font-family: 'Noto Naskh Arabic', 'Traditional Arabic', 'Geeza Pro', 'Arial', serif;
+            font-size: var(--font-size-base); line-height: 1.9; padding: 2rem 1rem;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .progress-container { position: fixed; top: 0; left: 0; width: 100%; height: 4px; background: transparent; z-index: 1000; }
+        .progress-bar { height: 100%; width: 0%; background: linear-gradient(to left, var(--gold-muted), #E5C77B); transition: width 0.1s ease-out; }
+        .container { max-width: 940px; margin: 0 auto; background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px; box-shadow: var(--shadow-soft); overflow: hidden; }
+        header.lesson-header { background: linear-gradient(135deg, #1B365D 0%, #10213A 100%); color: #FFFFFF; padding: 2.5rem 2.5rem 2rem; text-align: center; border-bottom: 4px solid var(--gold-muted); }
+        .series-badge { display: inline-block; background-color: rgba(184, 147, 66, 0.2); border: 1px solid var(--gold-muted); color: #DFC994; padding: 0.25rem 1rem; border-radius: 20px; font-size: 0.9rem; margin-bottom: 1rem; font-family: 'Amiri', 'Traditional Arabic', serif; }
+        header.lesson-header h1 { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 2.1rem; font-weight: 700; line-height: 1.45; margin-bottom: 0.75rem; color: #FFFFFF; }
+        .lesson-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; font-size: 0.96rem; color: #E0E6ED; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.15); }
+        .lesson-meta span strong { color: #DFC994; font-weight: 600; }
+        .toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.75rem 2.5rem; background-color: var(--bg-soft); border-bottom: 1px solid var(--border-subtle); position: sticky; top: 0; z-index: 50; }
+        .toolbar-group { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+        .btn { background-color: var(--bg-card); color: var(--navy-deep); border: 1px solid var(--border-subtle); padding: 0.32rem 0.85rem; border-radius: 6px; font-family: inherit; font-size: 0.86rem; cursor: pointer; transition: all 0.2s ease; display: inline-flex; align-items: center; gap: 0.35rem; }
+        .btn:hover, .btn.active { background-color: #1B365D; color: #FFFFFF; border-color: #1B365D; }
+        [data-theme="dark"] .btn:hover, [data-theme="dark"] .btn.active { background-color: var(--gold-muted); color: #12151C; border-color: var(--gold-muted); }
+        body.core-only-mode .sheikh-layer { display: none; }
+        main { padding: 2.5rem; }
+        nav.toc { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-right: 4px solid var(--navy-deep); border-radius: 8px; padding: 1.5rem 2rem; margin-bottom: 2.5rem; }
+        nav.toc h2 { font-family: 'Amiri', 'Traditional Arabic', serif; color: var(--navy-deep); font-size: 1.45rem; margin-bottom: 0.85rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.5rem; }
+        nav.toc ul { list-style: none; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0.5rem 1.5rem; }
+        nav.toc li { font-size: 0.96rem; }
+        nav.toc a { color: var(--navy-medium); text-decoration: none; transition: color 0.2s ease; }
+        nav.toc a:hover { color: var(--gold-muted); text-decoration: underline; }
+        section { margin-bottom: 2.6rem; scroll-margin-top: 68px; }
+        h2.section-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.65rem; color: var(--navy-deep); border-bottom: 2px solid var(--gold-light); padding-bottom: 0.45rem; margin-bottom: 1.25rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        h3.subsection-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.32rem; color: var(--navy-medium); margin: 1.5rem 0 0.75rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+        .time-badge { font-family: 'Noto Naskh Arabic', sans-serif; font-size: 0.76rem; font-weight: 600; color: var(--text-muted); background-color: var(--bg-soft); border: 1px solid var(--border-subtle); padding: 0.08rem 0.55rem; border-radius: 12px; direction: ltr; display: inline-block; }
+        p { margin-bottom: 1.05rem; text-align: justify; }
+        ul.content-list, ol.content-list { margin: 0.65rem 1.8rem 1.25rem 0; }
+        ul.content-list li, ol.content-list li { margin-bottom: 0.65rem; }
+        ul.content-list ul, ol.content-list ul { margin: 0.5rem 1.5rem 0.5rem 0; }
+        .quran { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.18em; color: var(--green-quran); font-weight: 700; background-color: var(--bg-quran); padding: 0.05rem 0.45rem; border-radius: 4px; border: 1px solid var(--border-quran); }
+        .quran-ref { font-size: 0.85em; color: var(--text-muted); font-weight: 500; }
+        .verse { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.12em; color: var(--navy-deep); font-weight: 700; }
+        .term { color: var(--navy-deep); font-weight: 700; }
+        .example { color: var(--brown-ex); font-weight: 600; background-color: var(--bg-ex); padding: 0.04rem 0.38rem; border-radius: 4px; border: 1px solid var(--border-ex); }
+        .example-bad { color: var(--red-bad); font-weight: 600; background-color: var(--bg-bad); padding: 0.04rem 0.38rem; border-radius: 4px; border: 1px solid var(--border-bad); }
+        blockquote.quote-matn, blockquote.quote-sharh { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.16em; font-weight: 700; padding: 0.85rem 1.25rem; margin: 1rem 0 1.25rem; border-radius: 6px; }
+        blockquote.quote-matn { color: var(--navy-deep); background-color: var(--bg-matn); border: 1px solid var(--gold-light); border-right: 4px solid var(--gold-muted); }
+        blockquote.quote-sharh { color: var(--navy-deep); background-color: var(--bg-sharh); border: 1px solid var(--border-sharh); border-right: 4px solid var(--navy-deep); }
+        .quote-label { display: inline-block; font-size: 0.78em; font-family: 'Noto Naskh Arabic', sans-serif; padding: 0.05rem 0.55rem; border-radius: 4px; margin-left: 0.5rem; vertical-align: middle; }
+        blockquote.quote-matn .quote-label { background-color: var(--gold-muted); color: #FFFFFF; }
+        blockquote.quote-sharh .quote-label { background-color: #1B365D; color: #FFFFFF; }
+        .callout { border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+        .callout-navy { background-color: var(--bg-callout-navy); border: 1px solid var(--border-sharh); border-right: 5px solid var(--navy-deep); }
+        .callout-gold { background-color: var(--bg-callout-gold); border: 1px solid var(--gold-light); border-right: 5px solid var(--gold-muted); }
+        .callout-sheikh { background-color: var(--bg-callout-sheikh); border: 1px solid var(--border-sheikh); border-right: 5px solid var(--teal-sheikh); }
+        .callout-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.22rem; font-weight: 700; margin-bottom: 0.55rem; display: block; }
+        .callout-navy .callout-title { color: var(--navy-deep); }
+        .callout-gold .callout-title { color: var(--brown-ex); }
+        .callout-sheikh .callout-title { color: var(--teal-sheikh); }
+        .paradigm-group-label { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.12rem; font-weight: 700; color: var(--navy-deep); margin: 1rem 0 0.5rem; }
+        .paradigm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 0.75rem; margin: 0.65rem 0 1.25rem; }
+        .paradigm-card { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 0.75rem 0.9rem; text-align: center; }
+        .paradigm-card .word { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.24rem; font-weight: 700; color: var(--navy-deep); display: block; margin-bottom: 0.2rem; }
+        .paradigm-card .desc { font-size: 0.86rem; color: var(--text-muted); }
+        .derivation-box { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 1.15rem 1.25rem; margin: 1.1rem 0 1.45rem; }
+        .derivation-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; color: var(--navy-deep); margin-bottom: 0.85rem; font-size: 1.16rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        .derivation-chain { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.45rem; }
+        .step-node { background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 0.45rem 0.8rem; text-align: center; min-width: 112px; }
+        .step-node.final-node { border-color: var(--gold-muted); background-color: var(--bg-ex); }
+        .step-word { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.24rem; font-weight: 700; color: var(--navy-deep); display: block; line-height: 1.4; }
+        .step-note { font-size: 0.78rem; color: var(--text-muted); display: block; line-height: 1.38; }
+        .step-arrow { color: var(--gold-muted); font-weight: 700; font-size: 1.2rem; padding: 0 0.15rem; }
+        .derivation-comment { font-size: 0.9rem; color: var(--text-main); margin-top: 0.85rem; padding-top: 0.75rem; border-top: 1px dashed var(--border-subtle); }
+        .hl-drop { color: var(--red-bad); text-decoration: underline wavy; }
+        .hl-keep { color: var(--green-quran); }
+        .flowchart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 1.25rem 0; }
+        .flow-branch { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-top: 4px solid var(--navy-deep); border-radius: 8px; padding: 1rem 1.15rem; }
+        .flow-branch.branch-gold { border-top-color: var(--gold-muted); }
+        .flow-branch.branch-teal { border-top-color: var(--teal-sheikh); }
+        .flow-head { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 1.15rem; color: var(--navy-deep); margin-bottom: 0.5rem; display: block; }
+        details.quiz-item { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 0.85rem 1.25rem; margin-bottom: 0.85rem; }
+        details.quiz-item summary { cursor: pointer; font-weight: 700; color: var(--navy-deep); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+        details.quiz-item summary::after { content: "عرض الإجابة ▾"; font-size: 0.82rem; color: var(--gold-muted); font-weight: 600; white-space: nowrap; }
+        details.quiz-item[open] summary::after { content: "إخفاء الإجابة ▴"; }
+        .quiz-answer { margin-top: 0.8rem; padding-top: 0.8rem; border-top: 1px dashed var(--border-subtle); font-size: 0.95rem; }
+        .table-wrapper { overflow-x: auto; margin: 1.5rem 0; border-radius: 8px; border: 1px solid var(--border-subtle); }
+        table.summary-table { width: 100%; border-collapse: collapse; text-align: right; font-size: 0.94rem; }
+        table.summary-table thead { background-color: #1B365D; color: #FFFFFF; font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.1rem; }
+        table.summary-table th, table.summary-table td { padding: 0.9rem 1rem; border-bottom: 1px solid var(--border-subtle); vertical-align: top; line-height: 1.8; }
+        table.summary-table tbody tr:nth-child(even) { background-color: var(--bg-soft); }
+        .closing-box { background: linear-gradient(to bottom, var(--bg-soft), var(--bg-callout-gold)); border: 1px solid var(--gold-muted); border-radius: 8px; padding: 1.75rem 2rem; text-align: center; margin-top: 1.5rem; font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.22rem; color: var(--navy-deep); }
+        .closing-box p { text-align: center; margin-bottom: 0.6rem; }
+        .closing-box p:last-child { margin-bottom: 0; }
+        .lesson-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-subtle); }
+        .lesson-nav a { text-decoration: none; color: var(--navy-deep); background-color: var(--bg-soft); border: 1px solid var(--border-subtle); padding: 0.5rem 1.1rem; border-radius: 6px; font-size: 0.92rem; font-weight: 600; transition: all 0.2s ease; }
+        .lesson-nav a:hover { border-color: var(--gold-muted); background-color: var(--bg-ex); }
+        footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem 2.5rem; font-size: 0.88rem; color: var(--text-muted); background-color: var(--bg-footer); border-top: 1px solid var(--border-subtle); }
+        @media (max-width: 768px) {
+            body { padding: 0.75rem 0.5rem; }
+            header.lesson-header { padding: 1.75rem 1.25rem; }
+            header.lesson-header h1 { font-size: 1.6rem; }
+            .toolbar { padding: 0.65rem 1.25rem; position: static; }
+            main { padding: 1.5rem 1.25rem; }
+            nav.toc { padding: 1.25rem; }
+            footer { padding: 1rem 1.25rem; justify-content: center; text-align: center; }
+        }
+        @media print {
+            body, [data-theme="dark"] { background-color: #FFFFFF !important; color: #000000 !important; padding: 0; font-size: 12pt; line-height: 1.6; }
+            .container { box-shadow: none; border: none; max-width: 100%; }
+            .toolbar, .progress-container, .no-print, .lesson-nav { display: none !important; }
+            header.lesson-header { background: #FFFFFF !important; color: #000000 !important; border-bottom: 2px solid #000000; padding: 1rem 0; }
+            header.lesson-header h1, .lesson-meta, .lesson-meta span strong, .series-badge { color: #000000 !important; border-color: #000000 !important; }
+            body.core-only-mode .sheikh-layer { display: block; }
+            .callout, blockquote, .closing-box, .table-wrapper, .derivation-box, .flowchart-grid { break-inside: avoid; }
+            a { text-decoration: none; color: #000000; }
+        }
+    </style>
+</head>
+<body>
+<div class="progress-container no-print"><div class="progress-bar" id="progressBar"></div></div>
+<div class="container" id="top">
+    <header class="lesson-header">
+        <div class="series-badge">دروس شرح كتاب «الخلاصة الوضعية» • علم الوضع</div>
+        <h1>الدرس الثالث عشر: وضع النكرة والمثنى والمجموع والمنسوب والمصغر</h1>
+        <div class="lesson-meta">
+            <span><strong>الكتاب:</strong> الخلاصة الوضعية للعلامة يوسف الدجوي رحمه الله</span>
+            <span><strong>الدرس:</strong> الثالث عشر (الكلام على النكرة، والمثنى، والمجموع، والمصغر، والمنسوب)</span>
+        </div>
+    </header>
+    <div class="toolbar no-print">
+        <div class="toolbar-group">
+            <button type="button" class="btn" id="btnFilter" onclick="toggleCoreMode()" title="إبقاء المتن والشرح العلمي فقط وإخفاء الاستطرادات المنهجية">المتن والشرح فقط</button>
+            <button type="button" class="btn" id="btnTheme" onclick="toggleTheme()">الوضع الليلي ☾</button>
+        </div>
+        <div class="toolbar-group">
+            <button type="button" class="btn" onclick="changeFontSize(-1)" title="تصغير الخط">A-</button>
+            <button type="button" class="btn" onclick="changeFontSize(1)" title="تكبير الخط">A+</button>
+            <button type="button" class="btn" onclick="window.print()">طباعة / PDF</button>
+        </div>
+    </div>
+    <main>
+        <nav class="toc" aria-label="فهرس المحتويات">
+            <h2>فهرس محتويات الدرس</h2>
+            <ul>
+                <li><a href="#sec-1">أولاً: تمهيدٌ ومراجعةٌ لوضع المعارف ومدخلٌ إلى وضع النكرة</a></li>
+                <li><a href="#sec-2">ثانياً: مذهب «الخلاصة الوضعية» في وضع النكرة وتحرير قيوده</a></li>
+                <li><a href="#sec-3">ثالثاً: حاشيتا المؤلف في إطلاقات النكرة والرد على مذهب «الوضع العام للخاص»</a></li>
+                <li><a href="#sec-4">رابعاً: وضع المثنى والمجموع والمنسوب والمصغر</a></li>
+                <li><a href="#sec-5">خامساً: حاشية المؤلف في ترجيح الوضع العام للعام في المصغر والمنسوب</a></li>
+                <li><a href="#sec-6">سادساً: الجدول التلخيصي الشامل</a></li>
+                <li><a href="#sec-7">سابعاً: اختبر فهمك (تدريبات مراجعة مجابة)</a></li>
+                <li><a href="#sec-8">ثامناً: خاتمة الدرس وآفاق الدرس القادم</a></li>
+            </ul>
+        </nav>
+
+        <!-- أولاً -->
+        <section id="sec-1">
+            <h2 class="section-title">
+                <span>أولاً: تمهيدٌ ومراجعةٌ لوضع المعارف ومدخلٌ إلى وضع النكرة</span>
+                <span class="time-badge">00:10</span>
+            </h2>
+            <p>بسم الله الرحمن الرحيم، الحمد لله رب العالمين، وأفضل الصلاة وأتم التسليم على سيدنا ومولانا محمد وعلى آله وأصحابه أجمعين. هذا هو الدرس الثالث عشر من دروس شرح كتاب «الخلاصة الوضعية» للعلامة يوسف الدجوي رحمه الله تعالى رحمةً واسعة.</p>
+            <p>كنا في الدرس الماضي قد دخلنا في تفصيلات تتعلق بوضع بعض أنواع الكلام؛ فبعدما عرضنا للألفاظ التي مدلولاتها كلية والألفاظ التي مدلولاتها جزئية، انتقل المؤلف رحمه الله تعالى — من باب التطبيق والتمرين والتدريب — إلى <span class="term">وضع المعارف</span>، ووصل بنا المطاف إلى <span class="term">وضع النكرات</span>.</p>
+            <p>وقد رأينا في وضع المعارف بأنواعها — من الضمائر، وأسماء الإشارة، والموصولات، والأعلام الشخصية، والأعلام الجنسية، والمعرّف بأل، والمحلّى بياء النداء، والمركّب الإضافي نحو <span class="example">غلام زيد</span> — أنها متنوعة في وضعها:</p>
+
+            <div class="flowchart-grid">
+                <div class="flow-branch">
+                    <span class="flow-head">قسمٌ موضوعٌ بالوضع الشخصي</span>
+                    <p>وذلك كالضمائر، وأسماء الإشارة، والأعلام الشخصية، والأعلام الجنسية؛ لأن الواضع لاحظ كل لفظٍ بخصوصه وعينه.</p>
+                </div>
+                <div class="flow-branch branch-gold">
+                    <span class="flow-head">قسمٌ موضوعٌ بالوضع النوعي</span>
+                    <p>وذلك كالمعرّف بأل، والمحلّى بياء النداء، والمركب الإضافي؛ لأن الواضع لاحظها بقانون كلي يعم ألفاظاً غير محصورة.</p>
+                </div>
+            </div>
+
+            <p>كما رأينا اختلاف العلماء في كون وضع المعارف من قبيل <span class="term">الوضع العام لموضوع له عام</span> كما يقول المتقدمون وأنصار مولانا السعد التفتازاني، أم من قبيل <span class="term">الوضع العام لموضوع له خاص</span> كما سار على ذلك أنصار مولانا العضد والسيد، وخرّجوا عليه تلك المسائل، علماً أن قسم «الوضع العام لموضوع له خاص» لم يكن معروفاً عند المتقدمين قبل العضد.</p>
+
+            <h3 class="subsection-title">
+                <span>١. تحرير محل النزاع في وضع النكرة ودفع توهم التداخل بين المعايير</span>
+                <span class="time-badge">02:32</span>
+            </h3>
+            <p>اليوم نناقش وضع النكرة: كيف وُضعت النكرة؟ نحن نعلم من علم النحو وشرح القطر أن معيار <span class="term">التعريف والتنكير</span> هو الدلالة على معيّن (في المعرفة) والدلالة على غير معيّن (في النكرة). ولكن هل النكرة موضوعةٌ <span class="term">لكلّيٍّ عام</span> — أي لمفهوم يصدق على كثيرين — أم أنها موضوعةٌ <span class="term">لجزئيٍّ خاص</span>، بمعنى أن نقول: هي موضوعةٌ لفردٍ؟</p>
+            <p>هنا يتجاذب المسألةَ الفريقان: أنصار مولانا التفتازاني وأنصار مولانا العضد. وينبغي التنبه إلى أمرٍ جوهري؛ وهو أن كلا الفريقين مجمعٌ على أن هذه الألفاظ نكرات لا معارف:</p>
+            <ul class="content-list">
+                <li>فالذي يقول إن النكرة موضوعة <span class="term">للمفهوم الكلي</span> يقول: هي نكرة، ولا يلزم من القول بأنها للمفهوم الكلي امتناع جعلها معرفةً لو دلّت على معيّن في باب آخر.</li>
+                <li>والذي يقول إن النكرة موضوعة <span class="term">للفرد</span> (أي للجزئي) يقول أيضاً: هي نكرة؛ لأنه يقصد أنها موضوعة <span class="term">لجزئي غير معيّن</span>، لا لجزئي معيّن، وإلا لصارت مثل المعارف.</li>
+            </ul>
+
+            <div class="callout callout-navy">
+                <span class="callout-title">ضابطٌ منطقيٌّ جليل: التمييز بين معيارين مختلفين <span class="time-badge">04:26</span></span>
+                <p><span class="term">الكلية والجزئية</span> شيء، و<span class="term">التعريف والتنكير</span> شيء آخر:</p>
+                <ul class="content-list">
+                    <li><strong>معيار الكلية والجزئية:</strong> هو صدق المفهوم على كثيرين (الكلية) وعدم صدقه على كثيرين (الجزئية).</li>
+                    <li><strong>معيار التعريف والتنكير:</strong> هو الدلالة على معيّن (التعريف) أو على غير معيّن (التنكير).</li>
+                </ul>
+                <p>ونتيجة اختلاط هذه المعايير قد يسبق إلى الذهن أن كل موضوعٍ لكلّيٍّ نكرة، وأن كل موضوعٍ لجزئيٍّ معرفة، فيُستشكل: كيف تكون النكرة موضوعة للجزئي؟ وليس الأمر كذلك؛ فالعموم والخصوص لا علاقة لهما بالتعريف والتنكير، فقد يكون العام نكرةً وقد يكون معرفةً، كما قد يكون الجزئي معيناً (فهو معرفة) أو غير معيّن (فهو نكرة).</p>
+            </div>
+        </section>
+
+        <!-- ثانياً -->
+        <section id="sec-2">
+            <h2 class="section-title">
+                <span>ثانياً: مذهب «الخلاصة الوضعية» في وضع النكرة وتحرير قيوده</span>
+                <span class="time-badge">05:24</span>
+            </h2>
+
+            <h3 class="subsection-title">
+                <span>١. نص المتن وتحقيق المراد بالنكرة (المصدر واسم الجنس مقابل المشتقات)</span>
+                <span class="time-badge">05:24</span>
+            </h3>
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «الكلام على النكرة: وأما وضع النكرة فمن قبيل الوضع الشخصي العام لموضوع له عام»
+            </blockquote>
+
+            <p>نقول: إن قول المصنف رحمه الله «فمن قبيل الوضع الشخصي» فيه نوعٌ من التعميم؛ إذ إن النكرة قد تكون اسماً جامداً كـ <span class="example">رجل</span> و<span class="example">أسد</span>، أو مصدراً كـ <span class="example">ضرب</span> و<span class="example">قيام</span> و<span class="example">قعود</span>، وقد تكون مشتقاً كـ <span class="example">ضارب</span> و<span class="example">قائم</span> و<span class="example">مضروب</span> و<span class="example">مضرب</span>. ولا شك أن المشتقات نكراتٌ بدليل قبولها «أل» التعريفية؛ فتقول في اسم الزمان والمكان <span class="example">مضرب</span> و<span class="example">المضرب</span> (وبلا شك هي هنا للتعريف، ولو نوقش في «أل» الداخلة على اسم الفاعل والمفعول أو الصفة المشبهة هل هي للتعريف أم اسم موصول، فالمسألة واضحة في اسم التفضيل واسم الزمان والمكان). وعليه يعرض التعريف والتنكير على المشتقات أيضاً.</p>
+            <p>فإذا كانت النكرة <span class="term">مصدراً</span> أو <span class="term">اسم جنسٍ</span>، كان وضعها من قبيل <span class="term">الوضع الشخصي</span> بلا إشكال. أما إذا كانت من قبيل <span class="term">المشتقات</span>، فقد علمنا أن المشتقات موضوعةٌ بالوضع <span class="term">النوعي</span>. ومن هنا يظهر أن المقصود في المتن بوضع النكرة أنها من قبيل الوضع الشخصي بناءً على أن النكرة يُطلق أصلُها على المصادر وأسماء الأجناس، أو أن إطلاقها على المشتقات لم يُلتفت إليه هنا.</p>
+
+            <h3 class="subsection-title">
+                <span>٢. تصوير الوضع الشخصي العام للعام في النكرة</span>
+                <span class="time-badge">09:37</span>
+            </h3>
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «بأن يقول الواضع: وضعت رجلاً ليدل على الذكر البالغ من بني آدم، وكذا شجر، وحجر، وحيوان، وإنسان، إلى غير ذلك. فهو شخصي لكونه قد تعلق بالألفاظ بأعيانها، عام لعام لكون المدلول فيه كلياً، وملاحظاً من حيث كليته.»
+            </blockquote>
+
+            <p>تأمل كيف صور المتن هذا الوضع بأمثلة واضحة، نحو <span class="example">رجل</span>، و<span class="example">طفل</span>، و<span class="example">امرأة</span>، و<span class="example">كتاب</span>، و<span class="example">شجر</span>، و<span class="example">حجر</span>، و<span class="example">حيوان</span>، و<span class="example">إنسان</span>، و<span class="example">قهوة</span>، و<span class="example">وردة</span>. ويمكن تتبع خطوات هذا الوضع في الذهن على النحو الآتي:</p>
+
+            <div class="derivation-box">
+                <div class="derivation-title">
+                    <span>تحليل خطوات الوضع الشخصي العام للعام في النكرة (مثال: «رجل»)</span>
+                    <span class="time-badge">09:49</span>
+                </div>
+                <div class="derivation-chain">
+                    <div class="step-node">
+                        <span class="step-word">ملاحظة اللفظ بعينه</span>
+                        <span class="step-note">لفظ «رجل» بخصوصه وذاته</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node">
+                        <span class="step-word">تعقل المفهوم الكلي</span>
+                        <span class="step-note">«الذكر البالغ من بني آدم»</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node">
+                        <span class="step-word">الربط بالعموم</span>
+                        <span class="step-note">ملاحظته من حيث كليته لا بخصوص أفراده</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node final-node">
+                        <span class="step-word">وضع شخصي عام لعام</span>
+                        <span class="step-note">اللفظ شخصي، والآلة عامة، والمدلول عام</span>
+                    </div>
+                </div>
+                <div class="derivation-comment">
+                    وكذا في <span class="example">شجر</span> (النبات ذو الأغصان)، و<span class="example">حجر</span> (الجسم الصلب من الطين والتراب)، و<span class="example">حيوان</span> (الجسم النامي الحساس المتحرك بالإرادة)، و<span class="example">إنسان</span> (الحيوان الناطق). فالعقل يجوّز صدق كل مفهوم من هذه المفاهيم على كثيرين، ولا عبرة بوجود الأفراد في الخارج أو عدم وجودها؛ بدليل لفظ <span class="example">عنقاء</span> الموضوع للطائر الضخم الموصوف بأوصاف مخصوصة، فالمفهوم كلي يجوز عقلاً صدقه على كثيرين، وإن لم يوجد له في الخارج فردٌ أصلاً.
+                </div>
+            </div>
+
+            <h3 class="subsection-title">
+                <span>٣. الموازنة بين مذهب التفتازاني ومذهب أنصار العضد في وضع النكرة</span>
+                <span class="time-badge">13:42</span>
+            </h3>
+            <p>هذا التأصيل الذي سلكه المؤلف رحمه الله يتفق مع مذهب المتقدمين ومذهب مولانا السعد التفتازاني؛ ولكن يُعاد هنا الإشكال نفسه الذي مر في الضمير واسم الإشارة والموصول:</p>
+            <ul class="content-list">
+                <li><strong>مذهب المتقدمين والتفتازاني:</strong> يقولون إن النكرة موضوعةٌ للمفهوم الكلي العام (مثل «الذكر البالغ من بني آدم»)، <span class="term">لكن بشرط استعماله في الجزئيات</span>؛ لأننا في مثل قوله تعالى: <span class="quran">﴿وَجَاءَ رَجُلٌ مِّنْ أَقْصَى الْمَدِينَةِ يَسْعَىٰ﴾</span> <span class="quran-ref">[القصص: ٢٠]</span> لا نريد أن المفهوم الكلي (الحقيقة المجردة) هو الذي جاء، بل نريد مجيء فردٍ واحد من هذه الحقيقة، بدليل أنك لو أردت اثنين قلت <span class="example">جاء رجلان</span>، ولو أردت ثلاثة فأكثر قلت <span class="example">جاء رجال</span>.</li>
+                <li><strong>مذهب أنصار العضد:</strong> يعترضون على هذا الشرط قائلين: لماذا تتعبوننا بالقول إنها موضوعة للكلي ثم تشترطون استعمالها في الجزئيات؟ قولوا رأساً إنها موضوعةٌ <span class="term">للجزئي</span>، وغاية ما في الأمر أن هذا الجزئي <span class="term">غير معيّن</span>! فتكون المعارف موضوعة للجزئي <span class="hl-keep">المعيّن</span>، والنكرة موضوعة للجزئي <span class="hl-drop">غير المعيّن</span>، وينتهي الإشكال.</li>
+            </ul>
+        </section>
+
+        <!-- ثالثاً -->
+        <section id="sec-3">
+            <h2 class="section-title">
+                <span>ثالثاً: حاشيتا المؤلف في إطلاقات النكرة والرد على مذهب «الوضع العام للخاص»</span>
+                <span class="time-badge">16:36</span>
+            </h2>
+
+            <h3 class="subsection-title">
+                <span>١. الإطلاق الأول للنكرة (القسمة الثنائية) والفرق بينها وبين اسم الجنس</span>
+                <span class="time-badge">16:36</span>
+            </h3>
+            <p>كتب العلامة الدجوي على قوله «الكلام على النكرة» حاشيةً مهمةً بيّن فيها أن للنكرة في اصطلاح اللغويين والأصوليين إطلاقين، يترتب عليهما انقسام الاسم إلى قسمين أو إلى ثلاثة:</p>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الخلاصة الوضعية</span>
+                «تطلق النكرة ويراد منها ما قابل المعرفة فتكون شاملةً لأسماء الأجناس الموضوعة للماهيات، وتطلق مقابلةً للمعرفة واسم الجنس، فيُفرَّق بينهما بأن النكرة ما وضعت للفرد الشائع، واسم الجنس ما وضع للماهية غير المعينة، وتكون القسمة ثنائيةً على الأول، وثلاثيةً على الثاني.»
+            </blockquote>
+
+            <p>ففي الإطلاق الأول — حيث القسمة ثنائية: الاسم إما معرفةٌ وإما نكرة — يراد بالنكرة <span class="term">ما ليس بمعرفة</span>؛ فيدخل تحتها <span class="term">اسم الجنس</span>. وإذا رأينا في كتب النحويين أو اللغويين قولهم: «هذا اسم جنس نكرة»، فإنهم أرادوا بالنكرة ما قابل المعرفة.</p>
+            <p>ولكن ينشأ هنا سؤال دقيق على مذهب المتقدمين (الذين يجعلون كلاً من النكرة واسم الجنس موضوعاً للمفهوم الكلي والماهية): <span class="term">ما الفرق بين النكرة وبين اسم الجنس عندهم؟</span></p>
+            <p>والجواب عندهم يسير؛ وهو التفرقة بالشرط: فـ <span class="term">اسم الجنس</span> موضوعٌ <span class="hl-keep">للماهية لا بشرط</span> استعمالها في الجزئيات (الماهية المطلقة)، وأما <span class="term">النكرة</span> فموضوعةٌ <span class="hl-drop">للماهية بشرط</span> استعمالها في الجزئيات (الماهية المخلوطة بالشرط). أما على مذهب أنصار العضد فلا يُحتاج إلى هذا التكلّف؛ لأن اسم الجنس عندهم موضوع للمفهوم الكلي (الماهية)، والنكرة موضوعة للفرد الشائع غير المعيّن.</p>
+
+            <h3 class="subsection-title">
+                <span>٢. الإطلاق الثاني للنكرة (القسمة الثلاثية) والفرق بين العموم البدلي والاستغراقي</span>
+                <span class="time-badge">20:40</span>
+            </h3>
+            <p>في الإطلاق الثاني تكون القسمة ثلاثيةً للاسم: <span class="term">معرفة</span>، و<span class="term">نكرة</span>، و<span class="term">اسم جنس</span>. وهنا نجد في كلام المصنف أنه فرّق بينها على طريقة أنصار العضد، فجعل النكرة موضوعةً <span class="term">للفرد الشائع</span>، والمعرفة موضوعة للفرد غير الشائع المعيّن (نحو <span class="example">زيد</span> في <span class="example">جاء زيد</span>؛ فإنه فرد مشخص معين مرادةٌ عينه لا غيرها)، واسم الجنس موضوعاً للماهية <span class="term">غير المعينة</span> (ليخرج علم الجنس؛ فإنه وإن وضع للماهية لكن باعتبار تعيّنها في الذهن وتميزها عما عداها).</p>
+
+            <div class="flowchart-grid">
+                <div class="flow-branch">
+                    <span class="flow-head">القسمة الثنائية (الإطلاق الأول)</span>
+                    <ul class="content-list">
+                        <li><strong>معرفة:</strong> ما دل على معيّن.</li>
+                        <li><strong>نكرة:</strong> ما ليس بمعرفة (ويشمل اسم الجنس).</li>
+                    </ul>
+                </div>
+                <div class="flow-branch branch-gold">
+                    <span class="flow-head">القسمة الثلاثية (الإطلاق الثاني)</span>
+                    <ul class="content-list">
+                        <li><strong>معرفة:</strong> للفرد غير الشائع (نحو <span class="example">زيد</span>).</li>
+                        <li><strong>نكرة:</strong> للفرد الشائع (نحو <span class="example">رجل</span> بمعنى واحد شائع).</li>
+                        <li><strong>اسم جنس:</strong> للماهية غير المعينة (نحو <span class="example">رجل</span> بمعنى الحقيقة).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p>وعلى هذا الإطلاق الثاني يتخرج تعريف ابن هشام في «شرح القطر» للنكرة بأنها: «ما شاع في جنس موجودٍ أو مقدّر» (مثل <span class="example">شمس</span>؛ فأفراده مقدّرة وإن لم يوجد في الخارج إلا شمس واحدة). فقوله «ما شاع» أي في الأفراد؛ فهو فردٌ شائع لا حقيقةٌ مجردة.</p>
+
+            <div class="callout callout-gold">
+                <span class="callout-title">تحقيقٌ مهم: الفرق بين العموم البدلي والعموم الاستغراقي <span class="time-badge">24:58</span></span>
+                <p>عندما يشيع الفرد في أفراد كثيرة، فهل شيوعه <span class="term">استغراقيٌّ شموليّ</span> أم <span class="term">بدليّ</span>؟ الصواب أن النكرة في مثل الإثبات عامةٌ <span class="term">عموماً بدلياً</span> لا عموماً استغراقياً:</p>
+                <ul class="content-list">
+                    <li><strong>العموم البدلي (في النكرة):</strong> في قوله تعالى: <span class="quran">﴿وَجَاءَ رَجُلٌ مِّنْ أَقْصَى الْمَدِينَةِ يَسْعَىٰ﴾</span> <span class="quran-ref">[القصص: ٢٠]</span> لم يجئ كل الرجال، وإنما جاء فردٌ واحدٌ؛ لكن هذا الفرد شائع في الأفراد: يحتمل هذا، فإن لم يكن هذا فهذا، وهكذا على سبيل البدل لا الشمول.</li>
+                    <li><strong>العموم الاستغراقي (في «أل» الاستغراقية):</strong> في مثل <span class="example">إن الإنسان</span>، المراد جميع أفراد الإنسان على وجه الاستغراق والشمول.</li>
+                </ul>
+                <p>وقد تعجّل بعضهم فظن أن القول بوضعها للعموم البدلي يعني العموم الاستغراقي، وليس كذلك؛ فالعموم البدلي معناه واحد غير معين، والعموم الاستغراقي معناه جميع الأفراد.</p>
+            </div>
+
+            <h3 class="subsection-title">
+                <span>٣. الموازنة بين النكرة والمعرّف بلام العهد الذهني</span>
+                <span class="time-badge">31:13</span>
+            </h3>
+            <p>ذكرنا في الدرس الماضي أن <span class="term">المعرّف بلام العهد الذهني</span> مثل النكرة؛ لكن ينبغي أن يُفهم المراد بـ «مثل»؛ فإن المعرف بلام العهد الذهني معرفةٌ وليس نكرة. تأمل قوله تعالى: <span class="quran">﴿وَأَخَافُ أَن يَأْكُلَهُ الذِّئْبُ﴾</span> <span class="quran-ref">[يوسف: ١٣]</span> لو قيل في غير القرآن: <span class="example">وأخاف أن يأكله ذئبٌ</span>، لاستويا من حيث <span class="term">المآل</span> في الدلالة على فردٍ غير معين، ولذا يعبّر النحويون بأن المعرف بلام العهد الذهني <span class="term">كالنكرة</span> (بكاف التشبيه)، ولا يقولون إنه نكرة.</p>
+            <p>أما الفرق الدقيق بينهما في أصل الوضع فهو:</p>
+            <ul class="content-list">
+                <li><strong>المعرف بلام العهد الذهني (<span class="example">الذئب</span>):</strong> موضوعٌ لتعيين <span class="term">الحقيقة</span> (حقيقة الذئب المتميزة عن الثعلب والأسد)، لكن بشرط تحققها في ضمن فردٍ غير معين (ذئب من اليمين أو اليسار، طويل أو قصير...)؛ فالتعيّن حاصلٌ في الحقيقة، ولذلك يصح الابتداء به فتقول: <span class="example">الذئب قويٌّ</span>، بخلاف النكرة المحضة التي لا يصح الابتداء بها بلا مسوّغ.</li>
+                <li><strong>النكرة (<span class="example">ذئب</span>):</strong> ليست موضوعةً للحقيقة المعينة، وإنما هي موضوعة مباشرةً <span class="term">للفرد</span> الجزئي الشائع غير المعين.</li>
+            </ul>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">تنبيه المحاضر: سرّ دقة المتأخرين وصلتهم باللغويين الأوائل <span class="time-badge">34:11</span></span>
+                <p>انظر إلى دقائق هذه الملاحظات في التمييز بين النكرة واسم الجنس وعلم الجنس والمعرف بلام العهد الذهني؛ إنها تدل على أن علماءنا دخلوا في مضائق وضع الكلمات، وميزوا بين مرحلة الوضع ومرحلة الاستعمال، ولم يتناولوا اللغة بالعموميات السطحية.</p>
+                <p>وقد يتساءل متسائل: هل اتصلتم بالواضع حتى عرفتم أنه اشترط هذا وقصد ذاك؟ والجواب: لا، بل نحن نراقب كلام العرب الفصحاء الذين يفرقون بين <span class="example">الذئب</span> و<span class="example">ذئب</span>، ونراقب كلام اللغويين الأوائل أمثال ابن السكيت والفراء وسيبويه؛ فإنهم لمحوا هذه الفروق في كلامهم دون أن يصرحوا بهذه التسميات الاصطلاحية (كاسم الجنس وعلم الجنس والنكرة المطلقة على الفرد). ثم جاء المتأخرون فأخذوا تلك اللطائف من الأوائل، ونقّحوها وهذّبوها ورتبوها وصفّوها. فمن قرأ علم الوضع قراءةً عميقة ثم رجع إلى كلام الأوائل وجد آثار هذه التحقيقات مبثوثةً في ثنايا شروحهم؛ فلم يكن المتأخرون مبتدعين في هذا، وإنما هي ثمرة التحقيق والتنقيح.</p>
+            </div>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">لطيفة تربوية: مقاصد الواضع في خدمة المستعمل <span class="time-badge">38:13</span></span>
+                <p>إنما نوّع الواضع (ونقصد هنا الواضع البشري) هذه الأوضاعَ خدمةً للمستعمل وإعانةً له على أداء مقاصده البيانية؛ فأنت إن أردت الدلالة على <span class="term">الفرد غير المعين</span> استعملت النكرة كـ <span class="quran">﴿وَجَاءَ رَجُلٌ...﴾</span>، وإن أردت <span class="term">الحقيقة من حيث تعينها الذهني</span> استعملت علم الجنس، وإن أردت <span class="term">الحقيقة من حيث هي</span> لا بقيد تحققها في فرد ولا بقيد تعينها الذهني — كما في علم المنطق نحو «الإنسان حيوان ناطق» — استعملت اسم الجنس. فكل ما تريده وتقصده تَجد له قالباً لغوياً موضوعاً بإزائه.</p>
+            </div>
+
+            <h3 class="subsection-title">
+                <span>٤. اعتراض المؤلف على تخريج ابن قاسم العبادي ومناقشته العلمية</span>
+                <span class="time-badge">39:07</span>
+            </h3>
+            <p>في الحاشية الثانية انتصر العلامة الدجوي لمذهب المتقدمين ومولانا التفتازاني — كنسقه العام في أغلب الكتاب في عدِّ ما خالفه من تكلفات المتأخرين المخرَّجة على كلام العضد الذي اقتصر على أربعة أمور ثم وسّعها أتباعه — وردّ على مذهب «الوضع العام للخاص» في النكرة رداً شديداً:</p>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الخلاصة الوضعية</span>
+                «وأما ما يقال من أنه من قبيل الوضع العام لموضوع له خاص، بأن يقول الواضع: وضعت لفظ رجل ليدل على كل جزئي من جزئيات الذكر البالغ من بني آدم، فمما لا وجه له؛ لما سبق لك مراراً من أن التعين غير مقصود، وأن الذي دعاهم إلى القول بذلك في اسم الإشارة أمور كثيرة لا وجود لها هنا، على أنه لا وجه للتنكير مع القول بالوضع للجزئيات، وليت شعري إذا كانت النكرة من قبيل الوضع العام للموضوع له الخاص، فأين يتحقق الوضع العام للعام؟ فلا تكن أسير ابن قاسم في آياته، فالحق أحق أن يتبع.»
+            </blockquote>
+
+            <p>وهنا لا بد من وقفة إنصافٍ علمية مع اعتراضات العلامة الدجوي الأربعة وتوجيه الجواب عنها؛ فإن ابن قاسم العبادي صاحب «الآيات البينات» على «جمع الجوامع» إمامٌ كبير لا يُغضّ من قدره، وبيان الجواب عن كل إشكال أورده المؤلف يتضح في النقاط الآتية:</p>
+            <ol class="content-list">
+                <li><strong>قوله: «إن التعين غير مقصود، ولا وجه للتنكير مع القول بالوضع للجزئيات»:</strong> يظهر أن المصنف رحمه الله ربط بين <span class="term">الجزئية</span> و<span class="term">التعين</span>؛ فظن أن القول بالوضع للجزئيات يقتضي التعين فلا يكون تنكير. وقد سبق تحرير أن الجزئية لا تستلزم التعين؛ بدليل <span class="term">الحرف</span> الذي حارب العضد في إثبات أنه موضوع للجزئي مع أنه لا يوصف لا بتعريف ولا بتنكير! والجزئية شيء والتعين أو عدمه شيء آخر، ولا مانع أن يوضع اللفظ لجزئي غير معين، ويكون من قبيل العام للخاص.</li>
+                <li><strong>قوله: «إن الذي دعاهم في اسم الإشارة أمور لا وجود لها هنا»:</strong> بل هي موجودة هنا أيضاً؛ فكما استثقل أنصار العضد في الضمير واسم الإشارة والموصول القولَ بأنها موضوعة للكلي بشرط الاستعمال في الجزئيات — كقولهم في «هذا»: موضوع لمطلق مفرد مذكر مشار إليه بشرط استعماله في هذا المشار بعينه — استثقلوا ذلك في النكرة أيضاً (وضع لمفهوم حيوان ناطق بشرط استعماله في الجزئي)، ولا سيما مع الحاجة للتفريق بينها وبين اسم الجنس، ومع مجيء الاستعمالات كـ <span class="quran">﴿وَجَاءَ رَجُلٌ...﴾</span> و<span class="example">جاءتني امرأة</span> و<span class="example">جاءني طالب</span> دالةً على الفرد الواحد الجزئي لا العشيرة ولا الحقيقة.</li>
+                <li><strong>قوله: «فأين يتحقق الوضع العام للعام؟»:</strong> يتحقق بالاتفاق بين المتقدمين والمتأخرين في <span class="term">اسم الجنس</span> الموضوع للماهية من حيث هي، وفي <span class="term">المصدر</span>؛ فلا ينعدم قسم العام للعام بنفيِه عن النكرة.</li>
+            </ol>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">لطيفة منهجية: تخفيف غلواء الخلاف في مناقشة ابن قاسم وقيمة الاستعمال <span class="time-badge">44:48</span></span>
+                <p>قد يبدو من حدة عبارة المؤلف «فلا تكن أسير ابن قاسم في آياته» أن نقاشاً علمياً حامياً جرى في عصره في الأزهر حول وضع النكرة واسم الجنس، حتى رُمِيَ المخالف بالتقليد لابن قاسم. ولكن بتحقيق النظر تخفّ غلواء الخلاف؛ إذ مآل القولين قريبٌ: فالتفتازاني يقول هو للكلي بشرط استعماله في الجزئي، وابن قاسم يقول هو للجزئي غير المعين بدليل الاستعمال.</p>
+                <p>فإن قيل: إن بحثنا في <span class="term">مرحلة الوضع</span> لا في <span class="term">مرحلة الاستعمال</span>، فلماذا الاستدلال بالاستعمال نحو <span class="quran">﴿وَجَاءَ رَجُلٌ﴾</span>؟ فالجواب: أن الاستعمال قرينةٌ ننفذ من خلالها أحياناً إلى مقصد الواضع عند الإحاطة بطرائق العرب؛ وإن وجب التمييز بين استعمالٍ يكشف عن أصل الوضع، واستعمالٍ خرج فيه المتكلم عن أصل ما أراده الواضع.</p>
+            </div>
+        </section>
+
+        <!-- رابعاً -->
+        <section id="sec-4">
+            <h2 class="section-title">
+                <span>رابعاً: وضع المثنى والمجموع والمنسوب والمصغر</span>
+                <span class="time-badge">46:40</span>
+            </h2>
+
+            <h3 class="subsection-title">
+                <span>١. القاعدة الكلية في وضع هذه الأبواب الأربعة (النوعي العام للخاص والتوزيع)</span>
+                <span class="time-badge">46:40</span>
+            </h3>
+            <p>ينتقل المؤلف إلى «الكلام على المثنى والمجموع والمصغر والمنسوب». وهذه الأربعة وضعُها <span class="term">قياسيٌّ</span> مطرد؛ وما دام وضعها قياسياً، فهو بالضرورة <span class="term">وضعٌ نوعيٌّ</span> لا شخصي، وإنما الخلاف المعتاد في كونها من قبيل العام للعام أو العام للخاص — وإن كان الأثر العملي هنا لا يظهر كظهوره في النكرة. وقد اختار المؤلف في المتن هنا — خلافاً لتوقّع جريه على طريقة السعد — أنها من قبيل <span class="term">الوضع العام النوعي لموضوع له خاص</span>، ثم استدرك ذلك في الحاشية كما سيأتي.</p>
+
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «الوضع في هذه الأربعة من قبيل الوضع العام النوعي لموضوع له خاص»
+            </blockquote>
+
+            <p>لماذا كان الوضع فيها <span class="term">نوعياً</span>؟ لأن المدلول الزائد (التثنية، الجمع، النسبة، التصغير) لا يختلف باختلاف الألفاظ: فـ <span class="example">رجلان</span> و<span class="example">كتابان</span> و<span class="example">مهندسان</span> و<span class="example">مدرسان</span> كلّها تدل على اثنين؛ أما اختلاف معنى «رجل» عن «مهندس» فمأخوذٌ من وضع المفردات الأصلي الذي هو بالوضع الشخصي.</p>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">تشبيهٌ تعليمي: الوضع الشخصي كالخشب والوضع النوعي كصنعة النجار <span class="time-badge">48:23</span></span>
+                <p>الوضع الشخصي مثل الخشب بالنسبة للنجار؛ فالنجار لا يصنع الخشب نفسه، وإنما يعمد إلى الخشب فيشكّله بأشكال شتى: سريراً، أو مكتبةً، أو منضدةً. وكذلك الواضع بالوضع النوعي: يعمد إلى المفرد الموضوع بالوضع الشخصي (نحو <span class="example">رجل</span>، أو المصادر نحو <span class="example">الضرب</span> و<span class="example">الأكل</span>)، فيُدخل عليه ألفاً ونوناً ليصير مثنى، أو يصوغه على وزن <span class="example">فَعَلَ</span> و<span class="example">فاعِل</span> ليدل على الحدث المنسوب أو ذاتِ الفاعل، بقانون كلي مطرد في كل ما يماثله.</p>
+            </div>
+
+            <h3 class="subsection-title">
+                <span>٢. تطبيق القاعدة على المثنى والجمع بأنواعه</span>
+                <span class="time-badge">50:23</span>
+            </h3>
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «بأن يقول الواضع: وضعت كل اسمٍ في آخره ألف ونون مزيدتان، أو ياء ونون في حالتي النصب والجر، ليدل على اثنين من مسمى مفرده... ثم يعتبر توزيع ألفاظ المثنيات كرجلين، وامرأتين، وضاربين، وقائمين، إلى آخره على تلك المدلولات، بحيث يكون لكل اثنين واحدٌ من تلك المثنيات، مثل: ركب القوم دوابهم.»
+            </blockquote>
+
+            <div class="derivation-box">
+                <div class="derivation-title">
+                    <span>آلية الوضع النوعي العام للخاص مع التوزيع (نموذج المثنى)</span>
+                    <span class="time-badge">50:32</span>
+                </div>
+                <div class="derivation-chain">
+                    <div class="step-node">
+                        <span class="step-word">ملاحظة الألفاظ</span>
+                        <span class="step-note">بمفهوم إجمالي عام: كل اسم آخره (ان) أو (ين)</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node">
+                        <span class="step-word">ملاحظة المدلولات</span>
+                        <span class="step-note">جزئيات غير محصورة بآلة كلية: «مطلق مثنى»</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node final-node">
+                        <span class="step-word">ارتكاب التوزيع</span>
+                        <span class="step-note">كل لفظ لإثنين خاصين (رجلان لاثنين، طبيبان لاثنين...)</span>
+                    </div>
+                </div>
+                <div class="derivation-comment">
+                    ومعنى التوزيع في قوله <span class="example">ركب القوم دوابهم</span>: أن كل واحد من القوم ركب دابته الخاصة به، لا أن القوم كلهم ركبوا الدواب كلها مجتمعة. وكذلك هنا: كل صيغة مثنى موضوعة لاثنين مخصوصين من جنس مفردها.
+                </div>
+            </div>
+
+            <p>ثم يجري النمط نفسه في <span class="term">الجمع</span> بأنواعه الثلاثة (جمع المذكر السالم، وجمع المؤنث السالم، وجمع التكسير):</p>
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «وفي وضع الجمع: وضعت كل ما كان آخره واواً ونوناً في حال الرفع، أو ياءً ونوناً في حالتي النصب والجر، أو تغير مفرده إلى وزنٍ من أوزان جموع التكسير المخصوصة، أو كان آخره ألفاً وتاءً مزيدتين، ليدل على كل جزئي من جزئيات مطلق الجمع... ثم يرتكب التوزيع، بأن تعطى كل صيغة من صيغ الجموع لكل جزئي من جزئيات ذلك المفهوم على قياس المثنى.»
+            </blockquote>
+            <p>فآلة الوضع هنا هي المفهوم الكلي: «أكثر من اثنين»، وبها تُلاحَظ الجزئيات غير المحصورة، ثم تُوزَّع عليها الصيغ نحو <span class="example">زينبات</span> و<span class="example">هندات</span> وغيرها. وتنبيه لطيف هنا: أن جموع التكسير لها أوزان مخصوصة، بعضها قياسي وبعضها سماعي، بخلاف جمع المذكر والمؤنث السالمين فهما قياسيان مطلقاً.</p>
+
+            <h3 class="subsection-title">
+                <span>٣. تطبيق القاعدة على المنسوب والمصغر</span>
+                <span class="time-badge">53:48</span>
+            </h3>
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «ويقول في وضع المنسوب: وضعت كل ما اتصلت به ياءٌ مشددة زائدة، ليدل على كل جزئي من جزئيات المنسوب إلى الخالي منها، ثم يرتكب التوزيع.»
+            </blockquote>
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «ويقول في وضع المصغر: وضعت كل ما كان على زنة فُعَيْل، أو فُعَيْعِل، أو فُعَيْعِيل، ليدل على كل جزئي من جزئيات مفهوم الحقير... فالجميع على نمطٍ واحد، وبيان نوعية الوضع وعمومه واضحٌ مما تقدم مراراً.»
+            </blockquote>
+
+            <div class="paradigm-group-label">أمثلة المنسوب وأوزان المصغر الواردة في الدرس:</div>
+            <div class="paradigm-grid">
+                <div class="paradigm-card">
+                    <span class="word">مِصْرِيّ / عِرَاقِيّ / سُورِيّ</span>
+                    <span class="desc">المنسوب: بإلحاق ياء مشددة زائدة</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">فُعَيْل: رُجَيْل / فُلَيْس</span>
+                    <span class="desc">تصغير الاسم الثلاثي</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">فُعَيْعِل: دُرَيْهِم</span>
+                    <span class="desc">تصغير الاسم الرباعي</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">فُعَيْعِيل: عُصَيْفِير</span>
+                    <span class="desc">تصغير الخماسي ذي حرف مد (عصفور)</span>
+                </div>
+            </div>
+
+            <p>والمراد بـ «الحقير» في عبارة المصنف (مفهوم الحقير): الصغير، لا اللئيم والمحتقر في العرف؛ فالتحقير هنا بمعنى التصغير، فآلة الوضع هي «مطلق صغير» لتصوّر الجزئيات الصغيرة وتوزيع الألفاظ عليها.</p>
+        </section>
+
+        <!-- خامساً -->
+        <section id="sec-5">
+            <h2 class="section-title">
+                <span>خامساً: حاشية المؤلف في ترجيح الوضع العام للعام في المصغر والمنسوب</span>
+                <span class="time-badge">56:02</span>
+            </h2>
+            <p>بعدما مشى المصنف في المتن على أن هذه الأربعة من قبيل الوضع العام للخاص، عاد في الحاشية فأشار إلى جواز جعلها من قبيل الوضع العام للعام — بل رجّح ذلك في المصغر والمنسوب خاصةً بأدلةٍ صرفية ونحوية وبلاغية:</p>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الخلاصة الوضعية</span>
+                «ولك أن تجعلها موضوعةً للمفهوم الكلي، فتكون من قبيل الوضع العام للموضوع له عام... بل قولهم: إن المصغر والمنسوب ملحقان بالمشتقات، ولذلك كانت الاستعارة فيهما تبعية وصح النعت بهما، يرجح هذا، ولكنهم مشغوفون بالوضع العام للخاص، ولعل ذلك لغرابته.»
+            </blockquote>
+
+            <p>وبيان وجوه الإلحاق بالمشتقات — التي ترجح كونهما من قبيل العام للعام قياساً على اسم الفاعل واسم المفعول — يتجلى في أربعة أمور:</p>
+            <ul class="content-list">
+                <li><strong>التأويل الدلالي بالمشتق:</strong> إذا قلت <span class="example">رُجَيْل</span> فكأنك قلت <span class="example">رجلٌ صغير</span>، وإذا قلت <span class="example">دُرَيْهِم</span> فكأنك قلت <span class="example">درهم صغير</span>؛ وإذا قلت <span class="example">عراقيّ</span> فكأنك قلت <span class="example">رجل منسوب</span> إلى العراق (و«منسوب» اسم مفعول).</li>
+                <li><strong>العمل النحوي (رفع نائب الفاعل):</strong> يُعامل المنسوب معاملة اسم المفعول في رفع نائب الفاعل؛ فتقول: <span class="example">هذا عراقيٌّ أبوه</span>، و<span class="example">هذا مصريٌّ أخوه</span>.</li>
+                <li><strong>صحة النعت بهما:</strong> كما تقول <span class="example">هذا رجلٌ قائمٌ</span>، تقول في المنسوب: <span class="example">هذا رجلٌ مصريٌّ</span> أو <span class="example">بغداديٌّ</span>، وكذا يقع المصغر نعتاً (أو صفةً في المعنى بذاته).</li>
+                <li><strong>الاستعارة التبعية في علم البيان:</strong> الاستعارة الأصلية تكون في اسم الجنس والمصدر، وأما في المشتقات والأفعال فتكون استعارةً تبعيةً؛ وبما أن الاستعارة في المصغر والمنسوب تبعية، دلّ على إلحاقهما بالمشتقات التي وضعها عام نوعي لعام.</li>
+            </ul>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">فائدة صرفية وبلاغية: مجيء التصغير للتعظيم أحياناً <span class="time-badge">58:39</span></span>
+                <p>لا يُفهم من إطلاق عبارة «التحقير» أن التصغير مقصورٌ أبداً على التحقير أو التقليل؛ بل قد يرد التصغير في العربية لإفادة <span class="term">التعظيم</span> والتهويل أيضاً، وتفصيل معاني التصغير وأغراضه موطنه مباحث التصغير في علم الصرف (كما في كتاب الشافية).</p>
+            </div>
+        </section>
+
+        <!-- سادساً -->
+        <section id="sec-6">
+            <h2 class="section-title">
+                <span>سادساً: الجدول التلخيصي الشامل</span>
+            </h2>
+            <div class="table-wrapper">
+                <table class="summary-table">
+                    <thead>
+                        <tr>
+                            <th>الباب اللغوي</th>
+                            <th>نوع الوضع (شخصي/نوعي)</th>
+                            <th>مذهب المتقدمين والسعد (عام لعام)</th>
+                            <th>مذهب أنصار العضد وابن قاسم (عام لخاص)</th>
+                            <th>موقف «الخلاصة الوضعية» (متناً وحاشية)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>النكرة</strong><br>(<span class="example">رجل، شجر، حجر، ضرب</span>)</td>
+                            <td><strong>شخصي:</strong> في الجوامد والمصادر.<br><strong>نوعي:</strong> في المشتقات (<span class="example">ضارب، مضرب</span>).</td>
+                            <td>موضوعة للمفهوم الكلي العام بشرط استعماله في الجزئيات (ويُفرّق عن اسم الجنس بـ «بشرط» مقابل «لا بشرط»).</td>
+                            <td>موضوعة للجزئي/الفرد الشائع غير المعين، ولا حاجة لاشتراط الاستعمال (وتتميز بوضوح عن اسم الجنس).</td>
+                            <td><strong>في المتن والحاشية الثانية:</strong> شخصي عام لعام، ورفض القول بالوضع للجزئيات، مع تفصيل الإطلاقين في الحاشية الأولى.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>اسم الجنس</strong><br>(<span class="example">إنسان، رجل</span> بمعنى الحقيقة)</td>
+                            <td><strong>شخصي</strong> في الجوامد، و<strong>نوعي</strong> في المشتقات.</td>
+                            <td>موضوع للماهية الكلية <strong>لا بشرط</strong> الاستعمال في الجزئيات.</td>
+                            <td>موضوع للمفهوم الكلي (الماهية غير المعينة، بخلاف علم الجنس).</td>
+                            <td>يتحقق فيه الوضع العام للعام اتفاقاً بين المتقدمين والمتأخرين.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>المعرف بلام العهد الذهني</strong><br>(<span class="quran">﴿الذِّئْبُ﴾</span>)</td>
+                            <td><strong>نوعي</strong> (بأداة التعريف «أل»).</td>
+                            <td colspan="2">موضوع لتعيين <strong>الحقيقة</strong> المعهودة ذهنياً بشرط تحققها في فرد غير معين (فيشابه النكرة مآلاً، ويخالفها أصلاً فيصح الابتداء به).</td>
+                            <td>كالنكرة في المآل، لا نكرةً في الحقيقة.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>المثنى والجمع</strong><br>(<span class="example">رجلان، زينبات</span>)</td>
+                            <td><strong>نوعي قياسي</strong> (والأصل المفرد بالشخصي).</td>
+                            <td>موضوعان لمطلق المثنى ومطلق الجمع (عام لعام).</td>
+                            <td>موضوعان لجزئيات مطلق المثنى والجمع مع ارتكاب التوزيع كـ <span class="example">ركب القوم دوابهم</span>.</td>
+                            <td><strong>في المتن:</strong> نوعي عام لخاص مع التوزيع.<br><strong>في الحاشية:</strong> يجوز جعلهما عاماً لعام.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>المنسوب والمصغر</strong><br>(<span class="example">مصري، رجيل</span>)</td>
+                            <td><strong>نوعي قياسي</strong> (بياء النسب أو أوزان <span class="example">فُعَيْل وفُعَيْعِل وفُعَيْعِيل</span>).</td>
+                            <td>موضوعان للمفهوم الكلي؛ لكونهما ملحقين بالمشتقات (نعتاً وعملاً واستعارة).</td>
+                            <td>موضوعان لجزئيات المنسوب ومفهوم الصغير (الحقير) مع ارتكاب التوزيع.</td>
+                            <td><strong>في المتن:</strong> نوعي عام لخاص.<br><strong>في الحاشية:</strong> يُرجّح أنهما عام لعام لإلحاقهما بالمشتقات.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- سابعاً -->
+        <section id="sec-7">
+            <h2 class="section-title">
+                <span>سابعاً: اختبر فهمك (تدريبات مراجعة مجابة)</span>
+            </h2>
+
+            <details class="quiz-item">
+                <summary>١. كيف يستقيم قول المتن: «أما وضع النكرة فمن قبيل الوضع الشخصي» مع أن المشتقات مثل «ضارب» و«مضرب» تدخلها «أل» وتكون قبلها نكراتٍ، والمشتقات موضوعةٌ بالوضع النوعي؟</summary>
+                <div class="quiz-answer">
+                    <p>في عبارة المتن نوعٌ من التعميم؛ فالحكم بالوضع الشخصي يصح في النكرات إذا كانت <span class="term">أسماء أجناس جامدة</span> (نحو <span class="example">رجل، أسد</span>) أو <span class="term">مصادر</span> (نحو <span class="example">ضرب، قيام</span>). أما النكرات التي هي <span class="term">مشتقات</span> (نحو <span class="example">ضارب، مضرب</span>) فوضعها نوعيٌّ؛ وإنما أطلق المؤلف القول بناءً على أن الأصل في النكرة أن تُطلق على المصادر وأسماء الأجناس، دون ملاحظة المشتقات في هذا المقام.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٢. ما الفرق بين «الكلية والجزئية» وبين «التعريف والتنكير»؟ وما أثر هذا التفريق في مناقشة اعتراض المؤلف على ابن قاسم العبادي؟</summary>
+                <div class="quiz-answer">
+                    <p>معيار الكلية والجزئية هو صدق المفهوم على كثيرين أو عدم صدقه، بينما معيار التعريف والتنكير هو الدلالة على معيّن أو غير معيّن. وقد ربط المؤلف في حاشيته بين «الجزئية» و«التعين» فاستنكر أن تكون النكرة موضوعة للجزئيات مع تنكيرها؛ ولكن التحقيق أن الجزئية لا تستلزم التعين، بدليل <span class="term">الحرف</span> الموضوع للجزئي عند العضد مع أنه لا يوصف بتعريف ولا تنكير؛ فلا مانع من أن توضع النكرة لجزئيٍّ شائع غير معين.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٣. قارن بين مذهب المتقدمين ومذهب أنصار العضد في التمييز بين «النكرة» و«اسم الجنس» و«المعرّف بلام العهد الذهني».</summary>
+                <div class="quiz-answer">
+                    <ul class="content-list">
+                        <li><strong>عند المتقدمين (في القسمة الثنائية):</strong> اسم الجنس موضوع للماهية <span class="term">لا بشرط</span> الاستعمال في الجزئيات، والنكرة موضوعة للماهية <span class="term">بشرط</span> الاستعمال في الجزئيات.</li>
+                        <li><strong>عند أنصار العضد (في القسمة الثلاثية):</strong> اسم الجنس موضوع للماهية غير المعينة، والنكرة موضوعة للفرد الشائع غير المعين (والمعرفة للفرد غير الشائع).</li>
+                        <li><strong>المعرّف بلام العهد الذهني (نحو <span class="quran">﴿الذِّئْبُ﴾</span>):</strong> موضوع لتعيين الحقيقة بشرط تحققها في فرد غير معين؛ لذا يصح الابتداء به (<span class="example">الذئب قوي</span>) وإن شابه النكرة في المآل.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٤. ما المقصود بـ «العموم البدلي» في النكرة، وما الفرق بينه وبين «العموم الاستغراقي»؟</summary>
+                <div class="quiz-answer">
+                    <p>العموم البدلي في مثل <span class="quran">﴿وَجَاءَ رَجُلٌ مِّنْ أَقْصَى الْمَدِينَةِ يَسْعَىٰ﴾</span> <span class="quran-ref">[القصص: ٢٠]</span> معناه أن الجائي فردٌ واحدٌ شائع في الأفراد: يحتمل زيداً، فإن لم يكن زيداً فعمراً، وهكذا على سبيل البدل لا الشمول. بخلاف العموم الاستغراقي في مثل <span class="example">إن الإنسان</span>، فالمراد به شمول جميع الأفراد واستغراقهم دفعة واحدة.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٥. ما الأدلة التي رجّح بها المؤلف في الحاشية كون «المصغر» و«المنسوب» من قبيل الوضع العام للعام، لا العام للخاص؟</summary>
+                <div class="quiz-answer">
+                    <p>رجّح ذلك لإلحاقهما بالمشتقات؛ بدليل أن معناهما يُؤوّل بالمشتق (<span class="example">رُجَيْل</span> = رجل صغير، <span class="example">عراقي</span> = منسوب للعراق)، وأنهما يقعان نعتاً (<span class="example">هذا رجل مصري</span>)، ويرفع المنسوب نائب الفاعل (<span class="example">هذا عراقيٌّ أبوه</span>)، وأن الاستعارة فيهما تبعية لا أصلية كسائر المشتقات.</p>
+                </div>
+            </details>
+        </section>
+
+        <!-- ثامناً -->
+        <section id="sec-8">
+            <h2 class="section-title">
+                <span>ثامناً: خاتمة الدرس وآفاق الدرس القادم</span>
+                <span class="time-badge">59:34</span>
+            </h2>
+            <p>بهذا نكون قد وقفنا على تمام الكلام في وضع النكرة، ثم تكملة وضع بقية الفئات الاسمية القياسية من المثنى والجمع والمنسوب والمصغر، وما يتصل بها من حاشيتي المصنف وتحقيقات العلماء. وبقي لنا في الدروس الآتية الكلامُ على <span class="term">وضع الحرف</span>؛ وفيه دقةٌ مهمةٌ ولطيفةٌ توقفنا على كثير من المسائل والأصول التي مرت بنا في الدروس السابقة.</p>
+
+            <div class="closing-box">
+                <p>نكتفي بهذا القدر، وآخر دعوانا أن الحمد لله رب العالمين، وصلّى الله وسلّم على سيدنا محمدٍ الأمين، وعلى آله وأصحابه أجمعين.</p>
+                <p>تقبّل الله منا ومنكم صالح الأعمال، وجعلها خالصةً لوجهه الكريم، وحبه ورضاه. آمين.</p>
+            </div>
+
+            <nav class="lesson-nav no-print" aria-label="التنقل بين الدروس">
+                <a href="12.html">→ الدرس السابق (١٢)</a>
+                <a href="#top">العودة لأعلى الدرس</a>
+                <a href="14.html">الدرس التالي (١٤) ←</a>
+            </nav>
+        </section>
+    </main>
+    <footer>
+        <span>تفريغ علمي للدرس الثالث عشر من شرح كتاب «الخلاصة الوضعية»</span>
+        <button type="button" class="btn no-print" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى</button>
+    </footer>
+</div>
+<script>
+    window.addEventListener('scroll', () => {
+        const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+        document.getElementById('progressBar').style.width = scrolled + '%';
+    });
+    function toggleTheme() {
+        const html = document.documentElement;
+        const btn = document.getElementById('btnTheme');
+        if (html.getAttribute('data-theme') === 'dark') {
+            html.removeAttribute('data-theme'); btn.textContent = 'الوضع الليلي ☾'; btn.classList.remove('active');
+        } else {
+            html.setAttribute('data-theme', 'dark'); btn.textContent = 'الوضع النهاري ☀'; btn.classList.add('active');
+        }
+    }
+    let currentFontSize = 19;
+    function changeFontSize(delta) {
+        currentFontSize = Math.min(26, Math.max(15, currentFontSize + delta));
+        document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+    }
+    function toggleCoreMode() {
+        const body = document.body;
+        const btn = document.getElementById('btnFilter');
+        body.classList.toggle('core-only-mode');
+        if (body.classList.contains('core-only-mode')) {
+            btn.classList.add('active'); btn.textContent = 'إظهار الدرس كاملاً';
+        } else {
+            btn.classList.remove('active'); btn.textContent = 'المتن والشرح فقط';
+        }
+    }
+</script>
+</body>
+</html>

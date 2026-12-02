@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس الحادي عشر: تحقيق الفرق بين الفعل والمشتق، ومذاهب الوضع النوعي، وحصر ما يدل على الكلي والجزئي | شرح الخلاصة الوضعية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-paper: #FAF7F0; --bg-card: #FFFFFF; --bg-soft: #FCFBF7;
+            --bg-callout-navy: #EFF3F8; --bg-callout-gold: #F6F0E3; --bg-callout-sheikh: #EEF6F5;
+            --navy-deep: #1B365D; --navy-medium: #2C4C7E;
+            --gold-muted: #B89342; --gold-light: #DFC994;
+            --teal-sheikh: #1F5E5B; --border-sheikh: #BBD8D5;
+            --green-quran: #184A35; --bg-quran: #F2F7F4; --border-quran: #D5E6DC;
+            --brown-ex: #7D4E1D; --bg-ex: #FDF8EE; --border-ex: #EDE0C4;
+            --red-bad: #8E2828; --bg-bad: #FDF3F3; --border-bad: #ECCACA;
+            --bg-matn: #F8F5EC; --bg-sharh: #F4F7FB; --border-sharh: #CFDCEB;
+            --text-main: #2A2A2A; --text-muted: #5A5A5A;
+            --border-subtle: #E2D9C5; --bg-footer: #F4EFE4;
+            --shadow-soft: 0 4px 20px rgba(27, 54, 93, 0.06);
+            --font-size-base: 19px;
+        }
+        [data-theme="dark"] {
+            --bg-paper: #12151C; --bg-card: #1A1F29; --bg-soft: #212734;
+            --bg-callout-navy: #1E2838; --bg-callout-gold: #2A251B; --bg-callout-sheikh: #192A2A;
+            --navy-deep: #90B4E8; --navy-medium: #7EA5DC;
+            --gold-muted: #D4AE5C; --gold-light: #6E592C;
+            --teal-sheikh: #66C2BD; --border-sheikh: #2C4A49;
+            --green-quran: #7BD9AC; --bg-quran: #172B23; --border-quran: #284C3D;
+            --brown-ex: #F0BC7B; --bg-ex: #2B241A; --border-ex: #4E402B;
+            --red-bad: #F28B8B; --bg-bad: #2E1D1E; --border-bad: #573133;
+            --bg-matn: #242119; --bg-sharh: #1D2532; --border-sharh: #2E3D54;
+            --text-main: #E5E2DA; --text-muted: #A4A9B4;
+            --border-subtle: #2F3746; --bg-footer: #151922;
+            --shadow-soft: 0 6px 24px rgba(0, 0, 0, 0.45);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            background-color: var(--bg-paper); color: var(--text-main);
+            font-family: 'Noto Naskh Arabic', 'Traditional Arabic', 'Geeza Pro', 'Arial', serif;
+            font-size: var(--font-size-base); line-height: 1.9; padding: 2rem 1rem;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .progress-container { position: fixed; top: 0; left: 0; width: 100%; height: 4px; background: transparent; z-index: 1000; }
+        .progress-bar { height: 100%; width: 0%; background: linear-gradient(to left, var(--gold-muted), #E5C77B); transition: width 0.1s ease-out; }
+        .container { max-width: 940px; margin: 0 auto; background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px; box-shadow: var(--shadow-soft); overflow: hidden; }
+        header.lesson-header { background: linear-gradient(135deg, #1B365D 0%, #10213A 100%); color: #FFFFFF; padding: 2.5rem 2.5rem 2rem; text-align: center; border-bottom: 4px solid var(--gold-muted); }
+        .series-badge { display: inline-block; background-color: rgba(184, 147, 66, 0.2); border: 1px solid var(--gold-muted); color: #DFC994; padding: 0.25rem 1rem; border-radius: 20px; font-size: 0.9rem; margin-bottom: 1rem; font-family: 'Amiri', 'Traditional Arabic', serif; }
+        header.lesson-header h1 { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 2.1rem; font-weight: 700; line-height: 1.45; margin-bottom: 0.75rem; color: #FFFFFF; }
+        .lesson-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; font-size: 0.96rem; color: #E0E6ED; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.15); }
+        .lesson-meta span strong { color: #DFC994; font-weight: 600; }
+        .toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.75rem 2.5rem; background-color: var(--bg-soft); border-bottom: 1px solid var(--border-subtle); position: sticky; top: 0; z-index: 50; }
+        .toolbar-group { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+        .btn { background-color: var(--bg-card); color: var(--navy-deep); border: 1px solid var(--border-subtle); padding: 0.32rem 0.85rem; border-radius: 6px; font-family: inherit; font-size: 0.86rem; cursor: pointer; transition: all 0.2s ease; display: inline-flex; align-items: center; gap: 0.35rem; }
+        .btn:hover, .btn.active { background-color: #1B365D; color: #FFFFFF; border-color: #1B365D; }
+        [data-theme="dark"] .btn:hover, [data-theme="dark"] .btn.active { background-color: var(--gold-muted); color: #12151C; border-color: var(--gold-muted); }
+        body.core-only-mode .sheikh-layer { display: none; }
+        main { padding: 2.5rem; }
+        nav.toc { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-right: 4px solid var(--navy-deep); border-radius: 8px; padding: 1.5rem 2rem; margin-bottom: 2.5rem; }
+        nav.toc h2 { font-family: 'Amiri', 'Traditional Arabic', serif; color: var(--navy-deep); font-size: 1.45rem; margin-bottom: 0.85rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.5rem; }
+        nav.toc ul { list-style: none; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0.5rem 1.5rem; }
+        nav.toc li { font-size: 0.96rem; }
+        nav.toc a { color: var(--navy-medium); text-decoration: none; transition: color 0.2s ease; }
+        nav.toc a:hover { color: var(--gold-muted); text-decoration: underline; }
+        section { margin-bottom: 2.6rem; scroll-margin-top: 68px; }
+        h2.section-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.65rem; color: var(--navy-deep); border-bottom: 2px solid var(--gold-light); padding-bottom: 0.45rem; margin-bottom: 1.25rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        h3.subsection-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.32rem; color: var(--navy-medium); margin: 1.5rem 0 0.75rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+        .time-badge { font-family: 'Noto Naskh Arabic', sans-serif; font-size: 0.76rem; font-weight: 600; color: var(--text-muted); background-color: var(--bg-soft); border: 1px solid var(--border-subtle); padding: 0.08rem 0.55rem; border-radius: 12px; direction: ltr; display: inline-block; }
+        p { margin-bottom: 1.05rem; text-align: justify; }
+        ul.content-list, ol.content-list { margin: 0.65rem 1.8rem 1.25rem 0; }
+        ul.content-list li, ol.content-list li { margin-bottom: 0.65rem; }
+        ul.content-list ul, ol.content-list ul { margin: 0.5rem 1.5rem 0.5rem 0; }
+        .quran { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.18em; color: var(--green-quran); font-weight: 700; background-color: var(--bg-quran); padding: 0.05rem 0.45rem; border-radius: 4px; border: 1px solid var(--border-quran); }
+        .quran-ref { font-size: 0.85em; color: var(--text-muted); font-weight: 500; }
+        .verse { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.12em; color: var(--navy-deep); font-weight: 700; }
+        .term { color: var(--navy-deep); font-weight: 700; }
+        .example { color: var(--brown-ex); font-weight: 600; background-color: var(--bg-ex); padding: 0.04rem 0.38rem; border-radius: 4px; border: 1px solid var(--border-ex); }
+        .example-bad { color: var(--red-bad); font-weight: 600; background-color: var(--bg-bad); padding: 0.04rem 0.38rem; border-radius: 4px; border: 1px solid var(--border-bad); }
+        blockquote.quote-matn, blockquote.quote-sharh { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.16em; font-weight: 700; padding: 0.85rem 1.25rem; margin: 1rem 0 1.25rem; border-radius: 6px; }
+        blockquote.quote-matn { color: var(--navy-deep); background-color: var(--bg-matn); border: 1px solid var(--gold-light); border-right: 4px solid var(--gold-muted); }
+        blockquote.quote-sharh { color: var(--navy-deep); background-color: var(--bg-sharh); border: 1px solid var(--border-sharh); border-right: 4px solid var(--navy-deep); }
+        .quote-label { display: inline-block; font-size: 0.78em; font-family: 'Noto Naskh Arabic', sans-serif; padding: 0.05rem 0.55rem; border-radius: 4px; margin-left: 0.5rem; vertical-align: middle; }
+        blockquote.quote-matn .quote-label { background-color: var(--gold-muted); color: #FFFFFF; }
+        blockquote.quote-sharh .quote-label { background-color: #1B365D; color: #FFFFFF; }
+        .callout { border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+        .callout-navy { background-color: var(--bg-callout-navy); border: 1px solid var(--border-sharh); border-right: 5px solid var(--navy-deep); }
+        .callout-gold { background-color: var(--bg-callout-gold); border: 1px solid var(--gold-light); border-right: 5px solid var(--gold-muted); }
+        .callout-sheikh { background-color: var(--bg-callout-sheikh); border: 1px solid var(--border-sheikh); border-right: 5px solid var(--teal-sheikh); }
+        .callout-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.22rem; font-weight: 700; margin-bottom: 0.55rem; display: block; }
+        .callout-navy .callout-title { color: var(--navy-deep); }
+        .callout-gold .callout-title { color: var(--brown-ex); }
+        .callout-sheikh .callout-title { color: var(--teal-sheikh); }
+        .paradigm-group-label { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.12rem; font-weight: 700; color: var(--navy-deep); margin: 1rem 0 0.5rem; }
+        .paradigm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 0.75rem; margin: 0.65rem 0 1.25rem; }
+        .paradigm-card { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 0.75rem 0.9rem; text-align: center; }
+        .paradigm-card .word { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.24rem; font-weight: 700; color: var(--navy-deep); display: block; margin-bottom: 0.2rem; }
+        .paradigm-card .desc { font-size: 0.86rem; color: var(--text-muted); }
+        .derivation-box { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 1.15rem 1.25rem; margin: 1.1rem 0 1.45rem; }
+        .derivation-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; color: var(--navy-deep); margin-bottom: 0.85rem; font-size: 1.16rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        .derivation-chain { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.45rem; }
+        .step-node { background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 0.45rem 0.8rem; text-align: center; min-width: 112px; }
+        .step-node.final-node { border-color: var(--gold-muted); background-color: var(--bg-ex); }
+        .step-word { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.24rem; font-weight: 700; color: var(--navy-deep); display: block; line-height: 1.4; }
+        .step-note { font-size: 0.78rem; color: var(--text-muted); display: block; line-height: 1.38; }
+        .step-arrow { color: var(--gold-muted); font-weight: 700; font-size: 1.2rem; padding: 0 0.15rem; }
+        .derivation-comment { font-size: 0.9rem; color: var(--text-main); margin-top: 0.85rem; padding-top: 0.75rem; border-top: 1px dashed var(--border-subtle); }
+        .hl-drop { color: var(--red-bad); text-decoration: underline wavy; }
+        .hl-keep { color: var(--green-quran); }
+        .flowchart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 1.25rem 0; }
+        .flow-branch { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-top: 4px solid var(--navy-deep); border-radius: 8px; padding: 1rem 1.15rem; }
+        .flow-branch.branch-gold { border-top-color: var(--gold-muted); }
+        .flow-branch.branch-teal { border-top-color: var(--teal-sheikh); }
+        .flow-head { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 1.15rem; color: var(--navy-deep); margin-bottom: 0.5rem; display: block; }
+        details.quiz-item { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 0.85rem 1.25rem; margin-bottom: 0.85rem; }
+        details.quiz-item summary { cursor: pointer; font-weight: 700; color: var(--navy-deep); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+        details.quiz-item summary::after { content: "عرض الإجابة ▾"; font-size: 0.82rem; color: var(--gold-muted); font-weight: 600; white-space: nowrap; }
+        details.quiz-item[open] summary::after { content: "إخفاء الإجابة ▴"; }
+        .quiz-answer { margin-top: 0.8rem; padding-top: 0.8rem; border-top: 1px dashed var(--border-subtle); font-size: 0.95rem; }
+        .table-wrapper { overflow-x: auto; margin: 1.5rem 0; border-radius: 8px; border: 1px solid var(--border-subtle); }
+        table.summary-table { width: 100%; border-collapse: collapse; text-align: right; font-size: 0.94rem; }
+        table.summary-table thead { background-color: #1B365D; color: #FFFFFF; font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.1rem; }
+        table.summary-table th, table.summary-table td { padding: 0.9rem 1rem; border-bottom: 1px solid var(--border-subtle); vertical-align: top; line-height: 1.8; }
+        table.summary-table tbody tr:nth-child(even) { background-color: var(--bg-soft); }
+        .closing-box { background: linear-gradient(to bottom, var(--bg-soft), var(--bg-callout-gold)); border: 1px solid var(--gold-muted); border-radius: 8px; padding: 1.75rem 2rem; text-align: center; margin-top: 1.5rem; font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.22rem; color: var(--navy-deep); }
+        .closing-box p { text-align: center; margin-bottom: 0.6rem; }
+        .closing-box p:last-child { margin-bottom: 0; }
+        .lesson-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-subtle); }
+        .lesson-nav a { text-decoration: none; color: var(--navy-deep); background-color: var(--bg-soft); border: 1px solid var(--border-subtle); padding: 0.5rem 1.1rem; border-radius: 6px; font-size: 0.92rem; font-weight: 600; transition: all 0.2s ease; }
+        .lesson-nav a:hover { border-color: var(--gold-muted); background-color: var(--bg-ex); }
+        footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem 2.5rem; font-size: 0.88rem; color: var(--text-muted); background-color: var(--bg-footer); border-top: 1px solid var(--border-subtle); }
+        @media (max-width: 768px) {
+            body { padding: 0.75rem 0.5rem; }
+            header.lesson-header { padding: 1.75rem 1.25rem; }
+            header.lesson-header h1 { font-size: 1.6rem; }
+            .toolbar { padding: 0.65rem 1.25rem; position: static; }
+            main { padding: 1.5rem 1.25rem; }
+            nav.toc { padding: 1.25rem; }
+            footer { padding: 1rem 1.25rem; justify-content: center; text-align: center; }
+        }
+        @media print {
+            body, [data-theme="dark"] { background-color: #FFFFFF !important; color: #000000 !important; padding: 0; font-size: 12pt; line-height: 1.6; }
+            .container { box-shadow: none; border: none; max-width: 100%; }
+            .toolbar, .progress-container, .no-print, .lesson-nav { display: none !important; }
+            header.lesson-header { background: #FFFFFF !important; color: #000000 !important; border-bottom: 2px solid #000000; padding: 1rem 0; }
+            header.lesson-header h1, .lesson-meta, .lesson-meta span strong, .series-badge { color: #000000 !important; border-color: #000000 !important; }
+            body.core-only-mode .sheikh-layer { display: block; }
+            .callout, blockquote, .closing-box, .table-wrapper, .derivation-box, .flowchart-grid { break-inside: avoid; }
+            a { text-decoration: none; color: #000000; }
+        }
+    </style>
+</head>
+<body>
+<div class="progress-container no-print"><div class="progress-bar" id="progressBar"></div></div>
+<div class="container" id="top">
+    <header class="lesson-header">
+        <div class="series-badge">دروس شرح كتاب «الخلاصة الوضعية» • علم الوضع</div>
+        <h1>الدرس الحادي عشر: تحقيق الفرق بين الفعل والمشتق، ومذاهب الوضع النوعي، وحصر ما يدل على الكلي والجزئي</h1>
+        <div class="lesson-meta">
+            <span><strong>الكتاب:</strong> الخلاصة الوضعية للعلامة يوسف الدجوي رحمه الله</span>
+            <span><strong>الدرس:</strong> الحادي عشر (المقارنة بين الفعل والمشتق، والوضع النوعي، وتلخيص الكلي والجزئي، وفائدة الضميمة والقرينة)</span>
+        </div>
+    </header>
+    <div class="toolbar no-print">
+        <div class="toolbar-group">
+            <button type="button" class="btn" id="btnFilter" onclick="toggleCoreMode()" title="إبقاء المتن والشرح العلمي فقط وإخفاء الاستطرادات المنهجية">المتن والشرح فقط</button>
+            <button type="button" class="btn" id="btnTheme" onclick="toggleTheme()">الوضع الليلي ☾</button>
+        </div>
+        <div class="toolbar-group">
+            <button type="button" class="btn" onclick="changeFontSize(-1)" title="تصغير الخط">A-</button>
+            <button type="button" class="btn" onclick="changeFontSize(1)" title="تكبير الخط">A+</button>
+            <button type="button" class="btn" onclick="window.print()">طباعة / PDF</button>
+        </div>
+    </div>
+    <main>
+        <nav class="toc" aria-label="فهرس المحتويات">
+            <h2>فهرس محتويات الدرس</h2>
+            <ul>
+                <li><a href="#sec-1">أولاً: تمهيدٌ ومراجعةٌ لوضع الفعل والفروق بينه وبين المشتق</a></li>
+                <li><a href="#sec-2">ثانياً: التحقيق الدلالي في الاستقلال بالمفهومية بين الفعل والمشتق</a></li>
+                <li><a href="#sec-3">ثالثاً: تنبيه المؤلف في مذاهب الوضع النوعي (الجمهور مقابل المتأخرين)</a></li>
+                <li><a href="#sec-4">رابعاً: حصر ما يدل على الكلي وما يدل على الجزئي وتفصيل أصنافه</a></li>
+                <li><a href="#sec-5">خامساً: فائدةٌ في الموازنة بين المعارف الثلاث والحرف (القرينة مقابل الضميمة)</a></li>
+                <li><a href="#sec-6">سادساً: الجدول التلخيصي الشامل</a></li>
+                <li><a href="#sec-7">سابعاً: اختبر فهمك (سؤال الدرس وتدريبات مراجعة مجابة)</a></li>
+                <li><a href="#sec-8">ثامناً: تمهيدٌ لباب المعارف والنكرات وخاتمة الدرس</a></li>
+            </ul>
+        </nav>
+
+        <!-- أولاً -->
+        <section id="sec-1">
+            <h2 class="section-title">
+                <span>أولاً: تمهيدٌ ومراجعةٌ لوضع الفعل والفروق بينه وبين المشتق</span>
+                <span class="time-badge">00:15</span>
+            </h2>
+            <p>بسم الله الرحمن الرحيم، بسم الله خير الأسماء، بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم، الحمد لله رب العالمين، وأفضل الصلاة وأتم التسليم على سيدنا ومولانا محمد وعلى آله وأصحابه أجمعين. هذا هو الدرس الحادي عشر من دروس شرح كتاب «الخلاصة الوضعية» للعلامة يوسف الدجوي رحمه الله تعالى رحمةً واسعة.</p>
+            <p>كنا في الدرس الماضي قد تناولنا <span class="term">وضع الفعل</span>، ثم انتقلنا بعد ذلك إلى جملةٍ من الفروق بين <span class="term">الفعل</span> و<span class="term">المشتق</span>. والسبب في تناول هذه الفروق هو أن الفعل يسلك سلوكاً يختلف عن سلوك المشتقات من حيث الاستعمال:</p>
+            <ul class="content-list">
+                <li><strong>الفعل:</strong> يقع محكوماً به (مسنداً) فقط، وهو غير مستقل بالمفهومية.</li>
+                <li><strong>المشتق:</strong> بكونه من الأسماء يقع محكوماً به ومحكوماً عليه، وهو مستقل بالمفهومية.</li>
+            </ul>
+        </section>
+
+        <!-- ثانياً -->
+        <section id="sec-2">
+            <h2 class="section-title">
+                <span>ثانياً: التحقيق الدلالي في الاستقلال بالمفهومية بين الفعل والمشتق</span>
+                <span class="time-badge">01:30</span>
+            </h2>
+            <p>نبدأ بتجلية الفرق الأخير الذي كتبه العلامة الدجوي في الحاشية حتى يتضح بشكلٍ جلي:</p>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الخلاصة الوضعية</span>
+                «ويُفرق بينهما أيضاً بأن الفعل غير مستقل بالمفهومية؛ لدخول النسبة التي لم يدخل طرفاها في معناه.»
+            </blockquote>
+
+            <h3 class="subsection-title">
+                <span>١. تحليل البنية الدلالية للفعل وسبب عدم استقلاله بالمفهومية</span>
+                <span class="time-badge">01:55</span>
+            </h3>
+            <p>الفعل مكونٌ من <span class="term">مادةٍ</span> و<span class="term">هيئةٍ</span>، ولكلٍ منهما وضعٌ خاص:</p>
+
+            <div class="flowchart-grid">
+                <div class="flow-branch">
+                    <span class="flow-head">مادة الفعل (نحو <span class="example">ضَرَبَ</span>)</span>
+                    <p>دلالتها باعتبار مادتها (الحروف المعروضة للهيئة) على <span class="term">الحدث</span>. وهو جزء المعنى (المعنى التضمني)، وبهذا الاعتبار يكون الفعل مستقلاً بالفهم كالأسماء والمصادر، ملحوظاً لذاته لا يحتاج إلى غيره.</p>
+                </div>
+                <div class="flow-branch branch-gold">
+                    <span class="flow-head">هيئة الفعل (نحو <span class="example">فَعَلَ</span>)</span>
+                    <p>موضوعةٌ <span class="term">لنسبة الحدث إلى فاعلٍ</span> خارجٍ عن مدلول الفعل (في لفظة أخرى نحو <span class="example">قام زيدٌ</span>). وهذه النسبة معنىً حرفيٌّ رابطٌ غير مستقل بالفهم؛ لأنها تربط الحدث بالفاعل.</p>
+                </div>
+            </div>
+
+            <p>وعندما يجتمع في الفعل معناه المطابقي — أي <span class="term">الحدث المستقل</span> من المادة + <span class="term">النسبة غير المستقلة</span> من الهيئة — يصير المجموع <span class="term">غير مستقل بالمفهومية</span>؛ عملاً بالقاعدة المنطقية: <span class="term">«المركب من المستقل وغير المستقل غير مستقل»</span> (كما أن النتيجة تتبع أخسّ المقدمتين). فإن الهيئة جيّرت الحدث لمصلحة الفاعل؛ فصار الحدث بسبب دلالة الهيئة على النسبة غير مقصودٍ لذاته، بل المقصود نسبة هذا الحدث إلى الغير، فصار مفتقراً إلى الغير كالحروف!</p>
+            <p>وبذلك يتلخص أن الفعل:</p>
+            <ul class="content-list">
+                <li><strong>باعتبار معناه المطابقي (الحدث + النسبة):</strong> كالحرف في عدم الاستقلال بالمفهومية؛ ولذا لا يقع محكوماً عليه.</li>
+                <li><strong>باعتبار معناه التضمني (مادته الدالة على مجرد الحدث فقط):</strong> كالاسم في الاستقلال بالمفهومية!</li>
+            </ul>
+
+            <h3 class="subsection-title">
+                <span>٢. تخريج الشواهد التي وقع فيها الفعل محكوماً عليه</span>
+                <span class="time-badge">04:04</span>
+            </h3>
+            <p>بناءً على هذا التفريق، يتضح توجيه النحويين للشواهد العربية التي وقع فيها الفعل مسنداً إليه (مبتدأً) نحو:</p>
+            <ul class="content-list">
+                <li>قولهم: <span class="example">تسمعُ بالمعيديّ خيرٌ من أن تراه</span>؛ فـ<span class="example">تسمعُ</span> فعل مضارع و<span class="example">خيرٌ</span> خبره. وسوّغ النحويون ذلك بأن <span class="example">تسمع</span> لم يُرد به معناه المطابقي (الحدث والنسبة)، بل انسلخ عن معنى النسبة وأُريد به <span class="term">معناه التضمني</span> وهو مجرد الحدث فقط؛ فأُوّل بـ<span class="example">سماعُك بالمعيديّ خير من أن تراه</span>، فصار كالأسماء.</li>
+                <li>قولهم: <span class="example">زعموا مطيةُ الكذب</span>؛ فحكموا على الفعل <span class="example">زعموا</span> بإرادة مجرد الحدث (أي هذا الزعم مطية الكذب)، لأن الكاذب شعاره: زعموا وقالوا ويقولون.</li>
+            </ul>
+
+            <h3 class="subsection-title">
+                <span>٣. تحليل البنية الدلالية للمشتق وسبب استقلاله بالمفهومية</span>
+                <span class="time-badge">08:31</span>
+            </h3>
+            <p>أما <span class="term">المشتق</span> (نحو <span class="example">ضارب</span>)، ففيه نسبةٌ أيضاً، ولكن هذه النسبة <span class="term">التزاميةٌ</span> تابعة لوجود الحدث والذات؛ وليست هي مقصد الواضع الأصلي. بل مقصد الواضع في المشتق أمران كلاهما مستقل بالمفهومية:</p>
+
+            <div class="derivation-box">
+                <div class="derivation-title">
+                    <span>البنية الدلالية للمشتق مقارنةً بالفعل (مثال: «ضارب» مقابل «ضرب»)</span>
+                    <span class="time-badge">09:00</span>
+                </div>
+                <div class="derivation-chain">
+                    <div class="step-node">
+                        <span class="step-word">مادة «ضارب»</span>
+                        <span class="step-note">الحدث (مستقل بالفهم كالمصدر)</span>
+                    </div>
+                    <span class="step-arrow">+</span>
+                    <div class="step-node">
+                        <span class="step-word">هيئة «فاعل»</span>
+                        <span class="step-note">الذات (مستقلة بالفهم كاسم الجنس)</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node final-node">
+                        <span class="step-word">نتيجة التركيب</span>
+                        <span class="step-note">مستقل + مستقل = مستقل بالمفهومية</span>
+                    </div>
+                </div>
+                <div class="derivation-comment">
+                    فكأن المشتق هو اجتماع <span class="term">المصدر</span> و<span class="term">اسم الجنس</span>؛ وكلٌّ منهما مستقل بالمفهومية، والنسبة بينهما لازمةٌ غير مقصودةٍ أصالةً. ومن ثَمّ صح أن يقع المشتق محكوماً به ومحكوماً عليه كالأسماء، بخلاف الفعل الذي هو اجتماع <span class="hl-keep">مستقل (الحدث)</span> + <span class="hl-drop">غير مستقل (النسبة الرابطة)</span>.
+                </div>
+            </div>
+        </section>
+
+        <!-- ثالثاً -->
+        <section id="sec-3">
+            <h2 class="section-title">
+                <span>ثالثاً: تنبيه المؤلف في مذاهب الوضع النوعي (الجمهور مقابل المتأخرين)</span>
+                <span class="time-badge">10:44</span>
+            </h2>
+            <p>ما قررناه في وضع المشتقات (اسم الفاعل، واسم المفعول) وكذلك وضع الفعل، من أنها موضوعةٌ بالوضع <span class="term">النوعي</span> — لأنه موضوع ضمن قاعدة كلية، وقابل للتقييس، ولا تختلف مدلولاته — ومن قبيل <span class="term">العام لموضوع له عام</span>: هذا هو مذهب الجمهور. لكنّ المتأخرين خالفوا فيه بناءً على نظرية مولانا عضد الدين الإيجي:</p>
+
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «تنبيه: ما قررناه في وضع المشتقات هو مذهب الجمهور، وذهب بعضهم إلى أن الوضع النوعي كله من قبيل الوضع العام للموضوع له الخاص؛ بأن يلاحظ معانٍ غير محصورة بمفهوم إجمالي، ويعيّن بإزائها ألفاظ غير محصورة تعييناً إجمالياً، وتنقسم هذه الألفاظ إلى تلك المعاني انقسام الآحاد إلى الآحاد؛ بأن يعيّن لفظ منها لمعنى من تلك المعاني، ولفظ آخر لمعنى آخر... وليس هذا إلا وضعاً عاماً للموضوع له الخاص. فإذا رأيت في مباحث الوضع النوعي — الذي ستراه في كثير من المواضع — ما يخالف هذا، فاعلم أننا قد اقتصرنا على أحد الرأيين، وليس يضيرك ذلك بعد هذا البيان.»
+            </blockquote>
+
+            <p>لقد اقتصر مولانا العضد في رسالته على أربعة أمور (الضمائر، وأسماء الإشارة، والموصولات، والحروف) وكلها من قبيل الوضع الشخصي؛ ولم يتعرض للوضع النوعي. فبنى المتأخرون على نظريته ووسّعوها إلى أبواب <span class="term">الوضع النوعي</span> كله (من المشتقات، والأفعال، والمركبات، والكنايات، والمجازات، والمحلّى بأل، والتصغير، والجمع، وجمع التكسير)، فجعلوها من قبيل <span class="term">الوضع العام لموضوع له خاص</span> على النحو الآتي:</p>
+            <ol class="content-list">
+                <li><strong>ملاحظة معانٍ جزئية غير محصورة بمفهوم إجمالي (عام):</strong> فباعتبار المادة، يُلاحظ الضرب والدرس والنوم والكتابة بمفهوم إجمالي هو «مبدأ الاشتقاق»؛ وباعتبار هيئة الفعل، تُلاحظ النسب الجزئية غير المحصورة بمفهوم كلي هو «مطلق نسبة ثبوت الفعل للفاعل».</li>
+                <li><strong>ملاحظة ألفاظ غير محصورة بمفهوم إجمالي (نوعي):</strong> كالألفاظ المصوغة على وزن فاعل (<span class="example">ضارب، كاتب، قائم</span>) أو على وزن فعل (<span class="example">ضرب، كتب، درس</span>).</li>
+                <li><strong>انقسام الآحاد إلى الآحاد (التوزيع):</strong> كقولهم <span class="example">ركب القوم دوابهم</span>؛ أي كل فرد من القوم ركب دابته الخاصة، وليس القوم كلهم ركبوا دابةً واحدة. فكذلك كل لفظ من تلك الألفاظ يُوضع بإزاء معنى من تلك المعاني الجزئية؛ فهذا وضع نوعي عام لموضوع له خاص.</li>
+            </ol>
+
+            <div class="callout callout-navy">
+                <span class="callout-title">تقويمُ هذا المذهب في المشتقات والفعل <span class="time-badge">21:44</span></span>
+                <p>هذا التعميم الذي ذهب إليه المتأخرون في جعل كل الوضع النوعي عاماً لخاص: في <span class="term">الفعل باعتبار هيئته</span> يُقبل؛ لأن النسبة الرابطة بين الحدث والفاعل معنىً حرفيٌّ جزئي غير مستقل، ولو كانت النسبة كلية لاقتربت من معاني الأسماء المستقلة ولاحتيج إلى ربطها فافتقرت لعدم احتياج الضميمة. وأما في <span class="term">المشتقات</span> و<span class="term">المركبات</span> ففيه نوعٌ من التكلف، ولا توجد فيه المسوغات التي دعت العضد إلى القول بالعام للخاص في الأصناف الأربعة التي لا تستعمل إلا في الجزئي.</p>
+            </div>
+        </section>
+
+        <!-- رابعاً -->
+        <section id="sec-4">
+            <h2 class="section-title">
+                <span>رابعاً: حصر ما يدل على الكلي وما يدل على الجزئي وتفصيل أصنافه</span>
+                <span class="time-badge">23:15</span>
+            </h2>
+            <p>نعود إلى أصل التقسيم: اللفظ باعتبار مفهومه إما <span class="term">كلي</span> (لا يمنع نفس تصور مفهومه من وقوع الشركة فيه)، وإما <span class="term">جزئي</span> (يمنع نفس تصوره من وقوع الشركة فيه). وقد تبيّن من الدروس الماضية ما يدل على الكلي، والآن نُجمِل ونفصّل ما يدل على الجزئي — أي ما يُفهم عند التلفظ به أنه يدل على واحدٍ بعينه ولا يصدق على كثيرين — وهو خمسة أشياء:</p>
+
+            <ol class="content-list">
+                <li><strong>الأعلام الشخصية (نحو <span class="example">زيد</span>):</strong> أسماؤنا وأعلام المدن والجبال والأنهار وغيرها؛ فكلمة <span class="example">زيد</span> باعتبار أصل الوضع موضوعةٌ لشخص معيّن بمواصفات معينة لا يصدق على غيره (كما عرّفه ابن هشام في «شرح القطر»: «ما عُلّق على شيء بعينه غير متناول ما أشبهه»، وقال ابن مالك:
+                    <span class="verse">اسمٌ يعيّنُ المسمى مُطلقا ۞ عَلَمُه كجعفرٍ وخِرنِقا / وقَرَنٍ وعَدَنٍ ولاحقِ ۞ وشَذْقمٍ وهَيلةٍ وواشقِ</span>
+                    وكذا لو ربّى شخص قطةً — و<span class="example">قطة</span> اسم جنس — وسماها باسم خاص صار علماً عليها).
+                    <br>ولا يقدح في جزئية العلم اجتماع شخصين اسمهما «زيد» في غرفة واحدة؛ فإن ذلك <span class="term">اشتراك طارئ</span> بسبب تعدد الواضعين (أبو هذا وأبو هذا) في الاستعمال وظرف الخطاب، لا اشتراكاً في أصل الوضع كالمشترك اللفظي نحو «العين». وإذا احتيج للتمييز عند هذا الاشتراك الطارئ قيل نحو قول الشاعر: <span class="verse">علا زيدُنا يوم النقا رأس زيدِكم ۞ بأبيضَ ماضي الشفرتين يَمانِ</span>.
+                </li>
+                <li><strong>أسماء الإشارة:</strong> سواء كانت للذوات أم للأماكن، نحو <span class="example">هذا، هذه، هذان، هؤلاء، هنا، هاهنا</span>؛ فتقول <span class="example">هذا الإنسان</span>، <span class="example">هذا الفرس</span> بقرينة الإشارة.</li>
+                <li><strong>الضمائر:</strong> بأنواعها المتصلة والمنفصلة والمستترة والبارزة، نحو <span class="example">أنا، أنت، هو، أنتما، أنتم، أنتن، أنتِ، هي، هما، هن، نحن</span>، وتاء الفاعل في <span class="example">رأيتُ</span>.</li>
+                <li><strong>الموصولات:</strong> نحو <span class="example">الذي، التي، اللذان، اللتان، الذين، اللاتي، اللائي</span>.</li>
+                <li><strong>الحروف:</strong> نحو <span class="example">مِن</span>. فليست «مِن» موضوعةً لمطلق الابتداء الكلي كالمصدر <span class="example">الابتداء</span>؛ لأن «الابتداء» اسمٌ يقع محكوماً به وعليه، بينما «مِن» لا تقع لا محكوماً به ولا محكوماً عليه، بل هي موضوعةٌ للابتداءات الجزئية المشخصة المرتبطة بالسفر والبلد في نحو: <span class="example">سافرت من الموصل</span>، <span class="example">سافرت من الكويت</span>، <span class="example">سافرت من بغداد</span>، <span class="example">سافرت من البصرة</span>.</li>
+            </ol>
+
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «فتلخص أن الذي يدل على الكلي أربعة أشياء: المصدر، واسم الجنس، والفعل، والمشتق. وأن الذي يدل على الجزئي خمسة أشياء، وهي ما علمت.»
+            </blockquote>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">لطيفةٌ تعليميةٌ: وظيفة علم الوضع في التعامل مع القمم والكليات <span class="time-badge">31:41</span></span>
+                <p>انظر إلى جمال علم الوضع؛ إنه لا يُدخلنا في تفاصيل الألفاظ المفردة، بل يجعلنا مع القمم والكليات والإطار العام للغة. فبدلاً من أن يسأل عن وضع «قيام» و«قعود» و«نوم» كلٍ على حدة، يجمعها في عنوان «المصدر» فيكفينا المؤونة في آلاف الألفاظ بضابطٍ واحد.</p>
+            </div>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الخلاصة الوضعية</span>
+                «هذه الأربعة هي التي ذكرها العضد في رسالته التي ألفها في تحقيق معنى اسم الإشارة والموصول والضمير والحرف، ولكن لهم أشياء أخرى يثبتون فيها قسم الوضع العام للموضوع له الخاص، بجعله جزئيات كثيرة مستحضرةً بقانون كلي، غير أن ما ذكروه يُسلم بعضه ويُمنع بعضه، وقد سبق لك في الفعل أنه موضوع كذلك على رأي المتأخرين، وسيمر بك أشياء كثيرة من هذا القبيل.»
+            </blockquote>
+
+            <p>والمراد بـ«هذه الأربعة» في الحاشية: ما عدا الأعلام الشخصية من الخمسة المذكورة (أي: اسم الإشارة، والضمير، والموصول، والحرف).</p>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">لطيفةٌ علميةٌ: حقيقة الرسالة العضدية في علم الوضع <span class="time-badge">33:10</span></span>
+                <p>تُسمى رسالة مولانا العضد عادةً بـ«الرسالة الوضعية»؛ غير أنها في الحقيقة ليست كتاباً جامعاً في كل مسائل علم الوضع (إذ لا تبدأ بتعريف الوضع ولا بتقسيم الخاص للخاص والعام للعام)، وإنما هي أشبه ببحثٍ علميٍّ متخصصٍ لمخالفة المتقدمين وإثبات أن هذه الأصناف الأربعة (الضمير، واسم الإشارة، والموصول، والحرف) موضوعة بالوضع العام لموضوع له خاص.</p>
+            </div>
+        </section>
+
+        <!-- خامساً -->
+        <section id="sec-5">
+            <h2 class="section-title">
+                <span>خامساً: فائدةٌ في الموازنة بين المعارف الثلاث والحرف (القرينة مقابل الضميمة)</span>
+                <span class="time-badge">36:18</span>
+            </h2>
+            <p>هنا سؤالٌ مقدّر يرد بقوة: إذا كانت الفئات الأربع (الضمير، واسم الإشارة، والموصول، والحرف) كلها موضوعةً للجزئي بالوضع العام للموضوع له الخاص، <span class="term">فلماذا كانت الثلاثة الأولى أسماءً مستقلةً بالمفهومية، وكان الرابع حرفاً غير مستقل بالمفهومية؟</span> وقد عقد المصنف لهذه المسألة «فائدةً» جليلةً أجاب فيها عن هذا الإشكال:</p>
+
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «فائدة: هذه الثلاثة — أعني اسم الإشارة والموصول والضمير — تشارك الحرف في أن معانيها جزئية، وفي أن الوضع لها من قبيل الوضع العام للموضوع له الخاص، وتفارقها في أن معانيها مستقلة بالمفهومية غير متوقفة على انضمام غيرها إليها، ولذلك كانت صالحةً لأن يُحكم عليها وبها، وأما احتياجها إلى القرينة — كالتكلم، والإشارة الحسية، والصلة المعهودة — فلتعيّن الجزئي المراد منها، لما علمت أنها موضوعة للجزئيات الكثيرة، فهي صالحة بمقتضى الوضع لكل جزئي من تلك الجزئيات لولا القرينة.»
+            </blockquote>
+
+            <p>ومحصل التحقيق هنا أن <span class="term">الكلية والجزئية</span> ليستا هما مناط الفرق بين الاسمية والحرفية؛ فربّ جزئيٍّ يكون اسماً وربّ جزئيٍّ يكون حرفاً. وإنما مناط الفرق هو: <span class="term">هل هذا المعنى الجزئي ملحوظٌ لذاته أو ملحوظٌ لغيره؟</span> وبناءً على ذلك نفهم الفرق الجوهري بين احتياج الثلاثة إلى <span class="term">القرينة</span> واحتياج الحرف إلى <span class="term">الضميمة</span>:</p>
+
+            <div class="flowchart-grid">
+                <div class="flow-branch">
+                    <span class="flow-head">الثلاثة: الضمير والإشارة والموصول (أسماء)</span>
+                    <ul class="content-list">
+                        <li><strong>ملحوظة لذاتها:</strong> معانيها جزئية مستقلة بالمفهومية (تقع مبتدأً وخبراً، محكوماً بها وعليها).</li>
+                        <li><strong>احتياجها إلى «القرينة»:</strong> احتياج <span class="term">بيان وتمييز وإيضاح</span> (كما يعبر القوشجي: ليتوضح حاله وهيئته)؛ لأن نسبة الوضع استوت إلى كل المسميات (مثل <span class="example">أنا، هذا، الذي</span>)، فجاءت قرينة التكلم أو الخطاب أو الغيبة أو الإشارة الحسية أو الصلة المعهودة لتميز هذا الجزئي المستقل عن ذاك الجزئي المستقل.</li>
+                    </ul>
+                </div>
+                <div class="flow-branch branch-gold">
+                    <span class="flow-head">الرابع: الحروف (نحو «مِن» والباء)</span>
+                    <ul class="content-list">
+                        <li><strong>ملحوظة لغيرها:</strong> معانيها جزئية غير مستقلة بالمفهومية؛ فالحرف «ما دل على معنىً في غيره» أي بسبب غيره، نحو التبعيض في <span class="example">أخذت من الدراهم</span>، والابتداء في <span class="example">سافرت من الموصل</span>، ومعاني الباء (<span class="verse">بالبا استعن وعدّ عوض ألصقِ ۞ ومثل معْ ومِن وعن به انطقِ</span>).</li>
+                        <li><strong>احتياجها إلى «الضميمة»:</strong> احتياج <span class="term">وجودٍ وتحققٍ</span>؛ إذ لا يوجد ولا يُتعقل معنى الابتداء الجزئي أو التبعيض الجزئي أو الاستعانة الجزئية أصلاً إلا بانضمام المتعلقين (السفر والموصل، والأخذ والدراهم).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الخلاصة الوضعية</span>
+                «وأما قرينة الحرف الموضوع للجزئيات الكثيرة...»
+            </blockquote>
+            <p>أي أن افتقار الحرف إلى ضميمته ليس كافتقار الاسم إلى قرينته؛ فافتقار الحرف افتقارُ تحققٍ ووجودٍ لأنه غير مستقل بالمفهومية، وأما افتقار تلك الثلاثة فافتقار إيضاحٍ لِمَن أُريد من تلك الجزئيات المستوية في نسبة الوضع.</p>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">توجيه المحاضر: شهادة في دقة المتأخرين وتفوقهم على اللسانيات الحديثة <span class="time-badge">47:35</span></span>
+                <p>انظر إلى أين وصل هؤلاء القوم في التحقيق؛ وأيّ لسانياتٍ وأيّ علم لغة حديث يبلغ هذا المدى من الدقة في التمييز بين ما يفتقر إليه اللفظ لوجود معناه وتحقق مفهومه، وما يفتقر إليه لبيان مراده وتمييز أفراده! إنهم يدرسون القضية بكل حيثياتها بين مرحلة الوضع ومرحلة الاستعمال.</p>
+            </div>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">تنبيه المحاضر: مثالان توضيحيان في الفرق بين القرينة والضميمة <span class="time-badge">52:34</span></span>
+                <p><strong>المثال الأول:</strong> جرى نقاش مع أحد المشتغلين باللغة الإنجليزية الذي استشكل: لماذا تعدّون <span class="example">الذي</span> اسماً و<span class="example">مِن</span> حرفاً مع أن كليهما يحتاج إلى ما بعده (الصلة أو المجرور)؟ والجواب أن ذلك باعتبار الظاهر؛ أما في الحقيقة فلفظ <span class="example">الذي</span> موضوع للدلالة على <span class="term">ذاتٍ</span> مستقلةٍ بالمفهومية (نحو: <span class="example">الذي زارنا رجل فاضل</span> أي الذات الزائرة)، وإنما احتاجت إلى الصلة لتعيين هذه الذات من بين الذوات؛ وأما <span class="example">مِن</span> فمدلولها نسبة جزئية رابطة لا توجد إلا بغيرها.</p>
+                <p><strong>المثال الثاني:</strong> تشبيهٌ في الحاجة إلى القرينة للتمييز: لو قلت <span class="example">رأيت بحراً في السوق</span>، لكان البحر مستعاراً (بالوضع التأويلي)، فإذا سأل السامع: بحر علم أم بحر كرم؟ قلت: <span class="example">يفتي الناس</span> أو <span class="example">يعين الفقراء</span>؛ فهذه قرينة تميّز وتبيّن أحد المعنيين بعد تحقق أصل الدلالة على الذات الموصوفة.</p>
+            </div>
+        </section>
+
+        <!-- سادساً -->
+        <section id="sec-6">
+            <h2 class="section-title">
+                <span>سادساً: الجدول التلخيصي الشامل</span>
+            </h2>
+            <div class="table-wrapper">
+                <table class="summary-table">
+                    <thead>
+                        <tr>
+                            <th>الباب / الفئة</th>
+                            <th>الدلالة (كلي/جزئي)</th>
+                            <th>نوع الوضع (شخصي/نوعي)</th>
+                            <th>مذهب الوضع وطبيعة المفهوم</th>
+                            <th>نوع الاحتياج (قرينة أم ضميمة)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>الفعل</strong><br>(<span class="example">ضَرَبَ، قامَ</span>)</td>
+                            <td><strong>كلي</strong> بالمادة (عند الجمهور)، و<strong>جزئي</strong> بالهيئة (عند المتأخرين).</td>
+                            <td><strong>نوعي</strong> (بالمادة والهيئة).</td>
+                            <td>مركب من <span class="hl-keep">مستقل (الحدث)</span> + <span class="hl-drop">غير مستقل (النسبة الرابطة)</span> = <strong>غير مستقل</strong> بالمعنى المطابقي، فلا يُحكم عليه إلا بتأويل المعنى التضمني.</td>
+                            <td>يحتاج إلى الفاعل الذي تربطه به الهيئة (كاحتياج المعنى الحرفي للطرفين).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>المشتق</strong><br>(<span class="example">ضارِبٌ، قائمٌ</span>)</td>
+                            <td><strong>كلي</strong> (يصدق على كثيرين).</td>
+                            <td><strong>نوعي</strong> (عام لعام عند الجمهور، وعام لخاص عند بعض المتأخرين).</td>
+                            <td>مركب من <span class="hl-keep">مستقل (الحدث)</span> + <span class="hl-keep">مستقل (الذات)</span> (والنسبة تابعة التزاماً) = <strong>مستقل بالمفهومية</strong>، يُحكم به وعليه.</td>
+                            <td>مستقل كالأسماء (ولا يفتقر افتقار الحرف).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الأعلام الشخصية</strong><br>(<span class="example">زيدٌ، جعفرٌ</span>)</td>
+                            <td><strong>جزئي</strong> (لا يصدق على كثيرين بالوضع).</td>
+                            <td><strong>شخصي</strong> (خاص لموضوع له خاص).</td>
+                            <td>مستقل بالمفهومية، يدل على معيّن بخصوصه (والتباسه عند التسمية اشتراك طارئ لا أصلي).</td>
+                            <td>لا يحتاج في أصل وضعه إلى قرينة (إلا عند الاشتراك الطارئ كـ«زيدُنا وزيدُكم»).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الإشارة والموصول والضمير</strong><br>(<span class="example">هذا، الذي، أنا</span>)</td>
+                            <td><strong>جزئي</strong> (معانٍ جزئية مشخصة).</td>
+                            <td><strong>شخصي</strong> (عام لموضوع له خاص عند العضد).</td>
+                            <td>معانيها <strong>مستقلة بالمفهومية</strong> ملحوظة لذاتها، صالحة لأن يُحكم عليها وبها.</td>
+                            <td>تفتقر إلى <strong>القرينة</strong> (الإشارة، الصلة، التكلم/الخطاب) افتقار <strong>بيان وتمييز</strong> لاستواء نسبة الوضع.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الحروف</strong><br>(<span class="example">مِن، الباء</span>)</td>
+                            <td><strong>جزئي</strong> (ابتداء جزئي، تبعيض جزئي...).</td>
+                            <td><strong>شخصي</strong> (عام لموضوع له خاص عند العضد).</td>
+                            <td>معانيها <strong>غير مستقلة بالمفهومية</strong> ملحوظة لغيرها، لا يُحكم بها ولا عليها.</td>
+                            <td>تفتقر إلى <strong>الضميمة</strong> افتقار <strong>تحقق ووجود</strong> إذ لا يُعقل معناها بدون طرفيها.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- سابعاً -->
+        <section id="sec-7">
+            <h2 class="section-title">
+                <span>سابعاً: اختبر فهمك (سؤال الدرس وتدريبات مراجعة مجابة)</span>
+            </h2>
+
+            <details class="quiz-item" open>
+                <summary>سؤال الدرس: تحدّث بشكل مفصل عن الفرق بين وضع الفعل ووضع المشتق؟</summary>
+                <div class="quiz-answer">
+                    <p>يتفق <span class="term">الفعل</span> و<span class="term">المشتق</span> في أن كليهما موضوعٌ بـ<span class="term">الوضع النوعي</span>، وأنهما يدلان باعتبار مادتهما على الحدث، وأنهما عند الجمهور من قبيل الوضع العام لموضوع له عام. غير أنهما يفترقان في وجوهٍ جوهريةٍ تتعلق ببنية المعنى الموضوع له، والاستقلال بالمفهومية، والأثر النحوي، وخلاف المتأخرين، وذلك على التفصيل الآتي:</p>
+                    <ol class="content-list">
+                        <li><strong>من جهة المدلول الوضعي للهيئة:</strong>
+                            <ul>
+                                <li><strong>المشتق (نحو <span class="example">ضارِب</span>):</strong> مادته موضوعة للحدث، وهيئته موضوعةٌ <span class="term">للذات</span> التي قام بها الحدث أو صدر عنها؛ وأما النسبة بين الحدث والذات فأمرٌ التزاميٌّ تبعي لا هو مقصد الواضع الأصلي؛ فكأن المشتق اجتماع <span class="term">المصدر</span> و<span class="term">اسم الجنس</span>.</li>
+                                <li><strong>الفعل (نحو <span class="example">ضَرَبَ</span>):</strong> مادته موضوعة للحدث، وهيئته موضوعةٌ أصالةً <span class="term">لنسبة الحدث إلى فاعلٍ</span> خارجٍ عن مدلول الفعل (لم يدخل طرفا النسبة في معناه، بل الفاعل مذكور في لفظة أخرى نحو <span class="example">قام زيد</span>).</li>
+                            </ul>
+                        </li>
+                        <li><strong>من جهة الاستقلال بالمفهومية (الفارق الدلالي العميق):</strong>
+                            <ul>
+                                <li><strong>المشتق:</strong> مركبٌ من معنيين مستقلين بالفهم (الحدث + الذات)، والمركب من مستقلين <span class="term">مستقلٌ بالمفهومية</span>، ملحوظٌ لذاته لا يتوقف فهمه على انضمام غيره.</li>
+                                <li><strong>الفعل:</strong> مركبٌ باعتبار معناه المطابقي من <span class="hl-keep">معنىً مستقلٍ بالمفهومية (الحدث في المادة)</span> ومن <span class="hl-drop">معنىً غير مستقلٍ بالمفهومية (النسبة الرابطة في الهيئة التي هي معنىً حرفي)</span>؛ والمركب من المستقل وغير المستقل <span class="term">غير مستقلٍ بالمفهومية</span>؛ لأن الهيئة جيّرت الحدث لمصلحة الفاعل فصار الحدث غير مقصود لذاته بل لربطه بالغير (كالحرف)، وذلك عملاً بقاعدة أن النتيجة تتبع أخس المقدمتين.</li>
+                            </ul>
+                        </li>
+                        <li><strong>من جهة المعنى المطابقي والتضمني والأحكام الإسنادية (الاستعمال النحوي):</strong>
+                            <ul>
+                                <li><strong>المشتق:</strong> لكونه مستقلاً بالمفهومية ومن الأسماء، يصلح أن يقع في التركيب <span class="term">محكوماً به (مسنداً) ومحكوماً عليه (مسنداً إليه)</span> مطلقاً.</li>
+                                <li><strong>الفعل:</strong> لا يقع باعتبار معناه المطابقي إلا <span class="term">محكوماً به (مسنداً) فقط</span>، ولا يقع محكوماً عليه إلا إذا انسلخ عن معنى النسبة وأُريد به <span class="term">معناه التضمني فقط</span> — أي مجرد الحدث المدلول عليه بالمادة — فيصير حينئذٍ كالأسماء والمصادر، كما في نحو <span class="example">تسمعُ بالمعيديّ خيرٌ من أن تراه</span> (بمعنى سماعُك) ونحو <span class="example">زعموا مطيةُ الكذب</span> (بمعنى هذا الزعم).</li>
+                            </ul>
+                        </li>
+                        <li><strong>من جهة الخلاف بين الجمهور والمتأخرين في الوضع العام للخاص:</strong>
+                            <ul>
+                                <li>ذهب الجمهور إلى أن كليهما من قبيل الوضع النوعي العام لموضوع له عام.</li>
+                                <li>وذهب بعض المتأخرين إلى تعميم الوضع العام للخاص على كل وضع نوعي (بملاحظة الجزئيات بمفهوم إجمالي وتوزيع الألفاظ انقسام الآحاد إلى الآحاد). وهذا المذهب في <span class="term">هيئة الفعل</span> متجهٌ مقبولٌ؛ لأن مدلول الهيئة نسبةٌ جزئيةٌ غير مستقلة كمعاني الحروف؛ بخلافه في <span class="term">المشتقات</span> فإن القول بأنها موضوعة للجزئيات فيه تكلفٌ ظاهر لعدم وجود المسوغات التي دعت إليه في الضمائر والحروف.</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>١. كيف صوّر القائلون بأن الوضع النوعي كله عامٌّ لخاصٍّ عملية الوضع، وما تشبيه ذلك في كلام العرب؟</summary>
+                <div class="quiz-answer">
+                    <p>صوّروا ذلك بأن يلاحظ الواضع معانيَ جزئيةً غير محصورة بمفهوم إجمالي عام (مثل «مبدأ الاشتقاق» في المادة، أو «مطلق نسبة ثبوت الفعل للفاعل» في الهيئة)، ويلاحظ ألفاظاً غير محصورة بمفهوم إجمالي آخر، ثم يقسم تلك الألفاظ إلى تلك المعاني انقسام الآحاد إلى الآحاد، كما في قولهم: <span class="example">ركب القوم دوابهم</span>؛ أي كل واحد من القوم ركب دابته الخاصة، فكذلك كل لفظٍ عُيّن لمعنىً جزئيٍّ بعينه.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٢. ما المقصود بالاستثناء في قول المؤلف عن الأعلام الشخصية: «ما دل على شيء بعينه غير متناول ما أشبهه»، مع أننا قد نجد شخصين في مجلس واحد اسمهما «زيد»؟</summary>
+                <div class="quiz-answer">
+                    <p>وجود أكثر من شخص اسمه «زيد» هو <span class="term">اشتراكٌ طارئٌ</span> ناشئٌ عن تعدد الواضعين (أبو هذا سمّاه زيداً وأبو ذاك سمّاه زيداً) في الاستعمال، وليس اشتراكاً في أصل الوضع كالمشترك اللفظي نحو «العين»؛ فباعتبار أصل كل وضعٍ على حدة، وُضع لفظ <span class="example">زيد</span> لشخصٍ بعينه لا يتناول غيره. وعند وقوع الالتباس الطارئ يُفصل بقرينة، نحو قول الشاعر: <span class="verse">علا زيدُنا يوم النقا رأس زيدِكم ۞ بأبيضَ ماضي الشفرتين يَمانِ</span>.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٣. ما الفرق الجوهري بين احتياج الضمير واسم الإشارة والموصول إلى «القرينة»، واحتياج الحرف إلى «الضميمة»؟</summary>
+                <div class="quiz-answer">
+                    <p>احتياج الضمير والإشارة والموصول إلى القرينة (كالتكلم والإشارة الحسية والصلة) هو <span class="term">افتقار بيانٍ وتمييزٍ وإيضاحٍ</span> للجزئي المراد من بين الجزئيات الكثيرة المستوية في نسبة الوضع؛ فالمعنى نفسه مستقل بالمفهومية ملحوظ لذاته. أما احتياج الحرف إلى الضميمة (كالسفر والموصل في <span class="example">سافرت من الموصل</span>) فهو <span class="term">افتقار وجودٍ وتحققٍ</span>؛ لأن معناه غير مستقل بالمفهومية وملحوظ لغيره، فلا يُعقل ولا يتحقق الابتداء الجزئي إلا بضم طرفيه إليه.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٤. ما الفرق بين وضع لفظ «الابتداء» ووضع الحرف «مِن»؟</summary>
+                <div class="quiz-answer">
+                    <p>لفظ <span class="example">الابتداء</span> مصدرٌ مدلوله <span class="term">كليٌّ</span>، ووضعه عام لموضوع له عام، وهو مستقل بالمفهومية يصلح أن يقع محكوماً به ومحكوماً عليه. أما الحرف <span class="example">مِن</span> فمدلوله <span class="term">الابتداءات الجزئية</span> المشخصة المرتبطة بما تجاوره، ووضعه شخصي عام لموضوع له خاص، ومعناه غير مستقل بالمفهومية فلا يقع لا محكوماً به ولا محكوماً عليه.</p>
+                </div>
+            </details>
+        </section>
+
+        <!-- ثامناً -->
+        <section id="sec-8">
+            <h2 class="section-title">
+                <span>ثامناً: تمهيدٌ لباب المعارف والنكرات وخاتمة الدرس</span>
+                <span class="time-badge">57:34</span>
+            </h2>
+            <p>بعد أن تمّ تلخيص الأصول النظرية للوضع وتقسيماته بين الكلي والجزئي، يشرع المصنف في «الكلام على المعارف والنكرات» ممهدّاً له بقوله:</p>
+
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «الكلام على المعارف والنكرات: لسنا نتكلم الآن على أحكام جديدة وقواعد مجهولة لم تسبق لك، وإنما نريد بذلك تمرينك بكثرة التطبيق على ما علمت.»
+            </blockquote>
+
+            <p>فالأصل أن مكونات علم الوضع الأساسية وقواعده الكبرى قد انتهت بمعرفة ما مدلوله كليٌّ (المصادر، وأسماء الأجناس، والأفعال، والمشتقات) وما مدلوله جزئيٌّ (الأعلام الشخصية، والضمائر، والموصولات، وأسماء الإشارة، والحروف)؛ وبوسع المتقن للقياس أن يقيس عليها بقية الأبواب كالمعرّف بأل وغيره. ولكن المصنف رحمه الله سيزيدنا تدريباً وتمريناً بكثرة التطبيقات في الدروس القادمة على المعارف والنكرات والجموع والتصغير والتثنية وغيرها، حتى نتعقل هذا العلم تعقلاً دقيقاً محكماً.</p>
+
+            <div class="closing-box">
+                <p>نكتفي بهذا القدر، وآخر دعوانا أن الحمد لله رب العالمين، وصلّى الله وسلّم على سيدنا محمدٍ الأمين، وعلى آله وأصحابه أجمعين.</p>
+                <p>والسلام عليكم ورحمة الله تعالى وبركاته.</p>
+            </div>
+
+            <nav class="lesson-nav no-print" aria-label="التنقل بين الدروس">
+                <a href="10.html">→ الدرس السابق (١٠)</a>
+                <a href="#top">العودة لأعلى الدرس</a>
+                <a href="12.html">الدرس التالي (١٢) ←</a>
+            </nav>
+        </section>
+    </main>
+    <footer>
+        <span>تفريغ علمي للدرس الحادي عشر من شرح كتاب «الخلاصة الوضعية»</span>
+        <button type="button" class="btn no-print" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى</button>
+    </footer>
+</div>
+<script>
+    window.addEventListener('scroll', () => {
+        const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+        document.getElementById('progressBar').style.width = scrolled + '%';
+    });
+    function toggleTheme() {
+        const html = document.documentElement;
+        const btn = document.getElementById('btnTheme');
+        if (html.getAttribute('data-theme') === 'dark') {
+            html.removeAttribute('data-theme'); btn.textContent = 'الوضع الليلي ☾'; btn.classList.remove('active');
+        } else {
+            html.setAttribute('data-theme', 'dark'); btn.textContent = 'الوضع النهاري ☀'; btn.classList.add('active');
+        }
+    }
+    let currentFontSize = 19;
+    function changeFontSize(delta) {
+        currentFontSize = Math.min(26, Math.max(15, currentFontSize + delta));
+        document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+    }
+    function toggleCoreMode() {
+        const body = document.body;
+        const btn = document.getElementById('btnFilter');
+        body.classList.toggle('core-only-mode');
+        if (body.classList.contains('core-only-mode')) {
+            btn.classList.add('active'); btn.textContent = 'إظهار الدرس كاملاً';
+        } else {
+            btn.classList.remove('active'); btn.textContent = 'المتن والشرح فقط';
+        }
+    }
+</script>
+</body>
+</html>

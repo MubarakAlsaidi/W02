@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس الثامن: وضع اسم الجنس وبدء الكلام على المشتق | شرح الخلاصة الوضعية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-paper: #FAF7F0; --bg-card: #FFFFFF; --bg-soft: #FCFBF7;
+            --bg-callout-navy: #EFF3F8; --bg-callout-gold: #F6F0E3; --bg-callout-sheikh: #EEF6F5;
+            --navy-deep: #1B365D; --navy-medium: #2C4C7E;
+            --gold-muted: #B89342; --gold-light: #DFC994;
+            --teal-sheikh: #1F5E5B; --border-sheikh: #BBD8D5;
+            --green-quran: #184A35; --bg-quran: #F2F7F4; --border-quran: #D5E6DC;
+            --brown-ex: #7D4E1D; --bg-ex: #FDF8EE; --border-ex: #EDE0C4;
+            --red-bad: #8E2828; --bg-bad: #FDF3F3; --border-bad: #ECCACA;
+            --bg-matn: #F8F5EC; --bg-sharh: #F4F7FB; --border-sharh: #CFDCEB;
+            --text-main: #2A2A2A; --text-muted: #5A5A5A;
+            --border-subtle: #E2D9C5; --bg-footer: #F4EFE4;
+            --shadow-soft: 0 4px 20px rgba(27, 54, 93, 0.06);
+            --font-size-base: 19px;
+        }
+        [data-theme="dark"] {
+            --bg-paper: #12151C; --bg-card: #1A1F29; --bg-soft: #212734;
+            --bg-callout-navy: #1E2838; --bg-callout-gold: #2A251B; --bg-callout-sheikh: #192A2A;
+            --navy-deep: #90B4E8; --navy-medium: #7EA5DC;
+            --gold-muted: #D4AE5C; --gold-light: #6E592C;
+            --teal-sheikh: #66C2BD; --border-sheikh: #2C4A49;
+            --green-quran: #7BD9AC; --bg-quran: #172B23; --border-quran: #284C3D;
+            --brown-ex: #F0BC7B; --bg-ex: #2B241A; --border-ex: #4E402B;
+            --red-bad: #F28B8B; --bg-bad: #2E1D1E; --border-bad: #573133;
+            --bg-matn: #242119; --bg-sharh: #1D2532; --border-sharh: #2E3D54;
+            --text-main: #E5E2DA; --text-muted: #A4A9B4;
+            --border-subtle: #2F3746; --bg-footer: #151922;
+            --shadow-soft: 0 6px 24px rgba(0, 0, 0, 0.45);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            background-color: var(--bg-paper); color: var(--text-main);
+            font-family: 'Noto Naskh Arabic', 'Traditional Arabic', 'Geeza Pro', 'Arial', serif;
+            font-size: var(--font-size-base); line-height: 1.9; padding: 2rem 1rem;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .progress-container { position: fixed; top: 0; left: 0; width: 100%; height: 4px; background: transparent; z-index: 1000; }
+        .progress-bar { height: 100%; width: 0%; background: linear-gradient(to left, var(--gold-muted), #E5C77B); transition: width 0.1s ease-out; }
+        .container { max-width: 940px; margin: 0 auto; background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px; box-shadow: var(--shadow-soft); overflow: hidden; }
+        header.lesson-header { background: linear-gradient(135deg, #1B365D 0%, #10213A 100%); color: #FFFFFF; padding: 2.5rem 2.5rem 2rem; text-align: center; border-bottom: 4px solid var(--gold-muted); }
+        .series-badge { display: inline-block; background-color: rgba(184, 147, 66, 0.2); border: 1px solid var(--gold-muted); color: #DFC994; padding: 0.25rem 1rem; border-radius: 20px; font-size: 0.9rem; margin-bottom: 1rem; font-family: 'Amiri', 'Traditional Arabic', serif; }
+        header.lesson-header h1 { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 2.1rem; font-weight: 700; line-height: 1.45; margin-bottom: 0.75rem; color: #FFFFFF; }
+        .lesson-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; font-size: 0.96rem; color: #E0E6ED; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.15); }
+        .lesson-meta span strong { color: #DFC994; font-weight: 600; }
+        .toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.75rem 2.5rem; background-color: var(--bg-soft); border-bottom: 1px solid var(--border-subtle); position: sticky; top: 0; z-index: 50; }
+        .toolbar-group { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+        .btn { background-color: var(--bg-card); color: var(--navy-deep); border: 1px solid var(--border-subtle); padding: 0.32rem 0.85rem; border-radius: 6px; font-family: inherit; font-size: 0.86rem; cursor: pointer; transition: all 0.2s ease; display: inline-flex; align-items: center; gap: 0.35rem; }
+        .btn:hover, .btn.active { background-color: #1B365D; color: #FFFFFF; border-color: #1B365D; }
+        [data-theme="dark"] .btn:hover, [data-theme="dark"] .btn.active { background-color: var(--gold-muted); color: #12151C; border-color: var(--gold-muted); }
+        body.core-only-mode .sheikh-layer { display: none; }
+        main { padding: 2.5rem; }
+        nav.toc { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-right: 4px solid var(--navy-deep); border-radius: 8px; padding: 1.5rem 2rem; margin-bottom: 2.5rem; }
+        nav.toc h2 { font-family: 'Amiri', 'Traditional Arabic', serif; color: var(--navy-deep); font-size: 1.45rem; margin-bottom: 0.85rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.5rem; }
+        nav.toc ul { list-style: none; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0.5rem 1.5rem; }
+        nav.toc li { font-size: 0.96rem; }
+        nav.toc a { color: var(--navy-medium); text-decoration: none; transition: color 0.2s ease; }
+        nav.toc a:hover { color: var(--gold-muted); text-decoration: underline; }
+        section { margin-bottom: 2.6rem; scroll-margin-top: 68px; }
+        h2.section-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.65rem; color: var(--navy-deep); border-bottom: 2px solid var(--gold-light); padding-bottom: 0.45rem; margin-bottom: 1.25rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        h3.subsection-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.32rem; color: var(--navy-medium); margin: 1.5rem 0 0.75rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+        .time-badge { font-family: 'Noto Naskh Arabic', sans-serif; font-size: 0.76rem; font-weight: 600; color: var(--text-muted); background-color: var(--bg-soft); border: 1px solid var(--border-subtle); padding: 0.08rem 0.55rem; border-radius: 12px; direction: ltr; display: inline-block; }
+        p { margin-bottom: 1.05rem; text-align: justify; }
+        ul.content-list, ol.content-list { margin: 0.65rem 1.8rem 1.25rem 0; }
+        ul.content-list li, ol.content-list li { margin-bottom: 0.65rem; }
+        ul.content-list ul, ol.content-list ul { margin: 0.5rem 1.5rem 0.5rem 0; }
+        .quran { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.18em; color: var(--green-quran); font-weight: 700; background-color: var(--bg-quran); padding: 0.05rem 0.45rem; border-radius: 4px; border: 1px solid var(--border-quran); }
+        .quran-ref { font-size: 0.85em; color: var(--text-muted); font-weight: 500; }
+        .verse { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.12em; color: var(--navy-deep); font-weight: 700; }
+        .term { color: var(--navy-deep); font-weight: 700; }
+        .example { color: var(--brown-ex); font-weight: 600; background-color: var(--bg-ex); padding: 0.04rem 0.38rem; border-radius: 4px; border: 1px solid var(--border-ex); }
+        .example-bad { color: var(--red-bad); font-weight: 600; background-color: var(--bg-bad); padding: 0.04rem 0.38rem; border-radius: 4px; border: 1px solid var(--border-bad); }
+        blockquote.quote-matn, blockquote.quote-sharh { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.16em; font-weight: 700; padding: 0.85rem 1.25rem; margin: 1rem 0 1.25rem; border-radius: 6px; }
+        blockquote.quote-matn { color: var(--navy-deep); background-color: var(--bg-matn); border: 1px solid var(--gold-light); border-right: 4px solid var(--gold-muted); }
+        blockquote.quote-sharh { color: var(--navy-deep); background-color: var(--bg-sharh); border: 1px solid var(--border-sharh); border-right: 4px solid var(--navy-deep); }
+        .quote-label { display: inline-block; font-size: 0.78em; font-family: 'Noto Naskh Arabic', sans-serif; padding: 0.05rem 0.55rem; border-radius: 4px; margin-left: 0.5rem; vertical-align: middle; }
+        blockquote.quote-matn .quote-label { background-color: var(--gold-muted); color: #FFFFFF; }
+        blockquote.quote-sharh .quote-label { background-color: #1B365D; color: #FFFFFF; }
+        .callout { border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+        .callout-navy { background-color: var(--bg-callout-navy); border: 1px solid var(--border-sharh); border-right: 5px solid var(--navy-deep); }
+        .callout-gold { background-color: var(--bg-callout-gold); border: 1px solid var(--gold-light); border-right: 5px solid var(--gold-muted); }
+        .callout-sheikh { background-color: var(--bg-callout-sheikh); border: 1px solid var(--border-sheikh); border-right: 5px solid var(--teal-sheikh); }
+        .callout-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.22rem; font-weight: 700; margin-bottom: 0.55rem; display: block; }
+        .callout-navy .callout-title { color: var(--navy-deep); }
+        .callout-gold .callout-title { color: var(--brown-ex); }
+        .callout-sheikh .callout-title { color: var(--teal-sheikh); }
+        .paradigm-group-label { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.12rem; font-weight: 700; color: var(--navy-deep); margin: 1rem 0 0.5rem; }
+        .paradigm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 0.75rem; margin: 0.65rem 0 1.25rem; }
+        .paradigm-card { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 0.75rem 0.9rem; text-align: center; }
+        .paradigm-card .word { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.24rem; font-weight: 700; color: var(--navy-deep); display: block; margin-bottom: 0.2rem; }
+        .paradigm-card .desc { font-size: 0.86rem; color: var(--text-muted); }
+        .derivation-box { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 1.15rem 1.25rem; margin: 1.1rem 0 1.45rem; }
+        .derivation-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; color: var(--navy-deep); margin-bottom: 0.85rem; font-size: 1.16rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        .derivation-chain { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.45rem; }
+        .step-node { background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 0.45rem 0.8rem; text-align: center; min-width: 112px; }
+        .step-node.final-node { border-color: var(--gold-muted); background-color: var(--bg-ex); }
+        .step-word { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.24rem; font-weight: 700; color: var(--navy-deep); display: block; line-height: 1.4; }
+        .step-note { font-size: 0.78rem; color: var(--text-muted); display: block; line-height: 1.38; }
+        .step-arrow { color: var(--gold-muted); font-weight: 700; font-size: 1.2rem; padding: 0 0.15rem; }
+        .derivation-comment { font-size: 0.9rem; color: var(--text-main); margin-top: 0.85rem; padding-top: 0.75rem; border-top: 1px dashed var(--border-subtle); }
+        .hl-drop { color: var(--red-bad); text-decoration: underline wavy; }
+        .hl-keep { color: var(--green-quran); }
+        .flowchart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 1.25rem 0; }
+        .flow-branch { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-top: 4px solid var(--navy-deep); border-radius: 8px; padding: 1rem 1.15rem; }
+        .flow-branch.branch-gold { border-top-color: var(--gold-muted); }
+        .flow-branch.branch-teal { border-top-color: var(--teal-sheikh); }
+        .flow-head { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 1.15rem; color: var(--navy-deep); margin-bottom: 0.5rem; display: block; }
+        details.quiz-item { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 0.85rem 1.25rem; margin-bottom: 0.85rem; }
+        details.quiz-item summary { cursor: pointer; font-weight: 700; color: var(--navy-deep); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+        details.quiz-item summary::after { content: "عرض الإجابة ▾"; font-size: 0.82rem; color: var(--gold-muted); font-weight: 600; white-space: nowrap; }
+        details.quiz-item[open] summary::after { content: "إخفاء الإجابة ▴"; }
+        .quiz-answer { margin-top: 0.8rem; padding-top: 0.8rem; border-top: 1px dashed var(--border-subtle); font-size: 0.95rem; }
+        .table-wrapper { overflow-x: auto; margin: 1.5rem 0; border-radius: 8px; border: 1px solid var(--border-subtle); }
+        table.summary-table { width: 100%; border-collapse: collapse; text-align: right; font-size: 0.94rem; }
+        table.summary-table thead { background-color: #1B365D; color: #FFFFFF; font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.1rem; }
+        table.summary-table th, table.summary-table td { padding: 0.9rem 1rem; border-bottom: 1px solid var(--border-subtle); vertical-align: top; line-height: 1.8; }
+        table.summary-table tbody tr:nth-child(even) { background-color: var(--bg-soft); }
+        .closing-box { background: linear-gradient(to bottom, var(--bg-soft), var(--bg-callout-gold)); border: 1px solid var(--gold-muted); border-radius: 8px; padding: 1.75rem 2rem; text-align: center; margin-top: 1.5rem; font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.22rem; color: var(--navy-deep); }
+        .closing-box p { text-align: center; margin-bottom: 0.6rem; }
+        .closing-box p:last-child { margin-bottom: 0; }
+        .lesson-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-subtle); }
+        .lesson-nav a { text-decoration: none; color: var(--navy-deep); background-color: var(--bg-soft); border: 1px solid var(--border-subtle); padding: 0.5rem 1.1rem; border-radius: 6px; font-size: 0.92rem; font-weight: 600; transition: all 0.2s ease; }
+        .lesson-nav a:hover { border-color: var(--gold-muted); background-color: var(--bg-ex); }
+        footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem 2.5rem; font-size: 0.88rem; color: var(--text-muted); background-color: var(--bg-footer); border-top: 1px solid var(--border-subtle); }
+        @media (max-width: 768px) {
+            body { padding: 0.75rem 0.5rem; }
+            header.lesson-header { padding: 1.75rem 1.25rem; }
+            header.lesson-header h1 { font-size: 1.6rem; }
+            .toolbar { padding: 0.65rem 1.25rem; position: static; }
+            main { padding: 1.5rem 1.25rem; }
+            nav.toc { padding: 1.25rem; }
+            footer { padding: 1rem 1.25rem; justify-content: center; text-align: center; }
+        }
+        @media print {
+            body, [data-theme="dark"] { background-color: #FFFFFF !important; color: #000000 !important; padding: 0; font-size: 12pt; line-height: 1.6; }
+            .container { box-shadow: none; border: none; max-width: 100%; }
+            .toolbar, .progress-container, .no-print, .lesson-nav { display: none !important; }
+            header.lesson-header { background: #FFFFFF !important; color: #000000 !important; border-bottom: 2px solid #000000; padding: 1rem 0; }
+            header.lesson-header h1, .lesson-meta, .lesson-meta span strong, .series-badge { color: #000000 !important; border-color: #000000 !important; }
+            body.core-only-mode .sheikh-layer { display: block; }
+            .callout, blockquote, .closing-box, .table-wrapper, .derivation-box, .flowchart-grid { break-inside: avoid; }
+            a { text-decoration: none; color: #000000; }
+        }
+    </style>
+</head>
+<body>
+<div class="progress-container no-print"><div class="progress-bar" id="progressBar"></div></div>
+<div class="container" id="top">
+    <header class="lesson-header">
+        <div class="series-badge">دروس شرح كتاب «الخلاصة الوضعية» • علم الوضع</div>
+        <h1>الدرس الثامن: وضع اسم الجنس وبدء الكلام على المشتق</h1>
+        <div class="lesson-meta">
+            <span><strong>الكتاب:</strong> الخلاصة الوضعية للعلامة يوسف الدجوي رحمه الله تعالى</span>
+            <span><strong>الدرس:</strong> الثامن (اسم الجنس وإطلاقاته، ومفهوم المشتق، والمادة والهيئة، ووضع المشتق باعتبار المادة)</span>
+        </div>
+    </header>
+    <div class="toolbar no-print">
+        <div class="toolbar-group">
+            <button type="button" class="btn" id="btnFilter" onclick="toggleCoreMode()" title="إبقاء المتن والشرح العلمي فقط وإخفاء الاستطرادات المنهجية">المتن والشرح فقط</button>
+            <button type="button" class="btn" id="btnTheme" onclick="toggleTheme()">الوضع الليلي ☾</button>
+        </div>
+        <div class="toolbar-group">
+            <button type="button" class="btn" onclick="changeFontSize(-1)" title="تصغير الخط">A-</button>
+            <button type="button" class="btn" onclick="changeFontSize(1)" title="تكبير الخط">A+</button>
+            <button type="button" class="btn" onclick="window.print()">طباعة / PDF</button>
+        </div>
+    </div>
+    <main>
+        <nav class="toc" aria-label="فهرس المحتويات">
+            <h2>فهرس محتويات الدرس</h2>
+            <ul>
+                <li><a href="#sec-1">أولاً: استذكار تقسيم الكليات ووضع المصدر</a></li>
+                <li><a href="#sec-2">ثانياً: الكلام على اسم الجنس وحقيقة وضعه</a></li>
+                <li><a href="#sec-3">ثالثاً: حاشية التحقيق في إطلاقات «اسم الجنس»</a></li>
+                <li><a href="#sec-4">رابعاً: الكلام على المشتق ومكوّني مادته وهيئته</a></li>
+                <li><a href="#sec-5">خامساً: وضع المشتق باعتبار المادة</a></li>
+                <li><a href="#sec-6">سادساً: الجدول التلخيصي الشامل</a></li>
+                <li><a href="#sec-7">سابعاً: اختبر فهمك (تدريبات مراجعة مجابة)</a></li>
+                <li><a href="#sec-8">ثامناً: خلاصة الدرس وخاتمته</a></li>
+            </ul>
+        </nav>
+
+        <!-- القسم الأول -->
+        <section id="sec-1">
+            <h2 class="section-title">
+                <span>أولاً: استذكار تقسيم الكليات ووضع المصدر</span>
+                <span class="time-badge">00:30</span>
+            </h2>
+            <p>بسم الله الرحمن الرحيم، بسم الله خير الأسماء، بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم، الحمد لله رب العالمين، وأفضل الصلاة وأتم التسليم على سيدنا ومولانا محمد وعلى آله وأصحابه أجمعين.</p>
+            <p>هذا هو الدرس الثامن من دروس شرح كتاب <span class="term">«الخلاصة الوضعية»</span> للعلامة يوسف الدجوي رحمه الله تعالى رحمة واسعة. وكنا في الدرس الماضي قد قسمنا اللفظ باعتبار مفهومه إلى <span class="term">كلي</span> (يصدق على كثيرين) و<span class="term">جزئي</span> (لا يصدق إلا على فرد معين)؛ لنحصر الألفاظ الموضوعة في اللغة العربية. وقسمنا ما مدلوله كلي إلى ثلاثة أقسام:</p>
+            <ul class="content-list">
+                <li><strong>ما يدل على حدث فقط:</strong> وهو الذي سمّاه علماء الصرف والنحو بـ <span class="term">المصدر</span>؛ باعتبار أنه مصدر صدور سائر الاشتقاقات. والمصدر الثلاثي المجرد موضوع وضعاً شخصياً عاماً لعام؛ لكون مدلولاته مختلفة لا تخضع لقياس واحد.</li>
+                <li><strong>ما يدل على ذات فقط:</strong> وهو <span class="term">اسم الجنس</span>.</li>
+                <li><strong>ما يدل على مركب من ذات وحدث:</strong> وهو <span class="term">المشتق</span>.</li>
+            </ul>
+        </section>
+
+        <!-- القسم الثاني -->
+        <section id="sec-2">
+            <h2 class="section-title">
+                <span>ثانياً: الكلام على اسم الجنس وحقيقة وضعه</span>
+                <span class="time-badge">02:51</span>
+            </h2>
+
+            <h3 class="subsection-title">
+                <span>١. المراد باسم الجنس في علم الوضع</span>
+                <span class="time-badge">03:14</span>
+            </h3>
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «الكلام على اسم الجنس: المراد باسم الجنس هنا ما يقابل المصدر والمشتق مما دل على كلي، كرجل وأسد»
+            </blockquote>
+            <p>فقوله: «ما يقابل المصدر والمشتق» أي ما ليس مصدراً (نحو <span class="example">ضرب</span>، <span class="example">قيام</span>، <span class="example">قعود</span>) ولا مشتقاً (نحو <span class="example">ضارب</span>، <span class="example">قائم</span>، <span class="example">قاعد</span>). وإنما عبّر المصنف بذلك ولم يكتفِ بقوله «ما مدلوله ذات»، حتى لا يتبادر إلى الذهن قصرُه على ما كان جرماً أو جوهراً قائماً بنفسه فحسب (نحو <span class="example">منضدة</span>، <span class="example">كتاب</span>، <span class="example">ورقة</span>، <span class="example">ساعة</span>، <span class="example">حاسوب</span>)؛ بل يدخل فيه ما كان <span class="term">عرضاً</span> قائماً بغيره كـ <span class="example">السواد والبياض</span> (مما هو من مقولة الكيف)، و<span class="example">الخير والشر</span>، و<span class="example">الجمال والقبح</span>؛ فكل ما ليس مصدراً ولا مشتقاً ومدلوله كلي فهو اسم جنس، ولو أُردف التمثيل فقيل: «كرجل وأسد وسواد وبياض» لدفع ذلك التوهم من أصله.</p>
+            <p>ويُلحظ أن كلمة <span class="example">رجل</span> و<span class="example">أسد</span> قد يُمثل بها في كتب النحو للنكرة كما يُمثل بها هنا لاسم الجنس، والفرق في الاعتبار: فإن وُضع اللفظ للدلالة على الماهية التي تصدق على كثيرين بقطع النظر عن تحققها في فرد غير معين فهو <span class="term">اسم الجنس</span>.</p>
+
+            <h3 class="subsection-title">
+                <span>٢. نوع الوضع في اسم الجنس وتعليله</span>
+                <span class="time-badge">08:51</span>
+            </h3>
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «ووضع اسم الجنس من قبيل الوضع الشخصي العام لموضوع له عام؛ أما شخصيته فلتتبع الواضع مواد الألفاظ ووضعها لمدلولها مادة مادة؛ لضرورة اختلاف المدلولات وعدم إمكان جمعها في وضع واحد نوعي، لأن ذلك لا يكون إلا عند اتحاد الدلالة، وأما كونه عاماً لعام فلكون الموضوع له كلياً»
+            </blockquote>
+
+            <div class="flowchart-grid">
+                <div class="flow-branch">
+                    <span class="flow-head">لماذا هو وضع «شخصي»؟</span>
+                    <p>لأن الواضع البشري يتتبع الألفاظ مادةً مادة: <span class="example">جبل</span>، <span class="example">شجر</span>، <span class="example">ماء</span>، <span class="example">قهوة</span>، <span class="example">ذهب</span>، <span class="example">زيت</span>، <span class="example">خل</span>؛ ويضع كل لفظ بخصوصه بإزاء مدلوله؛ إذ لا تجتمع مدلولاتها المختلفة تحت قانون كلي نوعي بخلاف المشتقات (نحو: <span class="example">ضارب، قائم، ذاهب، نائم</span> المتحدة في الدلالة على ذات صدر منها حدث).</p>
+                    <p>والمصادر وأسماء الأجناس تمثل <span class="term">المادة الخام</span> التي يبني بها المستعمل التراكيب والتصريفات (من تثنية وجمع وتصغير ونسب وتكسير واشتقاق)، كالخشب للنجار يصنع منه السرير والمكتبة وسائر المصنوعات.</p>
+                </div>
+                <div class="flow-branch branch-gold">
+                    <span class="flow-head">لماذا هو «عام لموضوع له عام»؟</span>
+                    <p>لأن الموضوع له معنىً كليٌّ لا جزئيٌّ مشخص؛ فالواضع لم يلحظ ذهباً معيناً ولا خلاً مشخصاً ولا ورقةً بعينها، بل لاحظ المفهوم الكلي العام ووضع له اللفظ بعمومه ليصدق على كل فرد يتحقق فيه ذلك المفهوم.</p>
+                </div>
+            </div>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">توجيه منهجي للمحاضر: فهم أسرار العلم والفرق بين علم الوضع والمعجم <span class="time-badge">14:54</span></span>
+                <p>كن ممن يفهم أسرار المسائل ولا تكن مقلداً يحكي ما سمع منها! فمتى اتحدت الدلالة جاء <span class="term">الوضع النوعي</span> (كالمشتقات)، ومتى اختلفت الدلالات تعيّن <span class="term">الوضع الشخصي</span> (كالمصادر وأسماء الأجناس). وهنا يظهر شأن علم الوضع: فالمعجمي يشرح لك آلاف الألفاظ لفظةً لفظة (ما معنى ذهب؟ ما معنى زيت؟ ما معنى جبل؟ ما معنى نور أو ضياء؟)، أما عالم الوضع فيضبط لك الحقل كله بقانون واحد كلي؛ فيجمع آلاف أسماء الأجناس وآلاف المصادر في قاعدة واحدة محكمة.</p>
+            </div>
+        </section>
+
+        <!-- القسم الثالث -->
+        <section id="sec-3">
+            <h2 class="section-title">
+                <span>ثالثاً: حاشية التحقيق في إطلاقات «اسم الجنس»</span>
+                <span class="time-badge">17:20</span>
+            </h2>
+            <p>قد علق المصنف حاشية بالغة الأهمية لرفع ما يقع لدى المبتدئين من ارتباك وتداخل عند سماع مصطلح <span class="term">«اسم الجنس»</span> في فنون العربية المختلفة:</p>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">من حاشية الشرح</span>
+                «اسم الجنس يطلق بإطلاقات عديدة: فيطلق مقابلاً لعلم الجنس والنكرة، ويعرف حينئذ بأنه ما دل على الماهية بقطع النظر عن تعينها الذهني؛ ويطلق مرادفاً للنكرة، ويعرف في الشائع بأنه ما دل على فرد شائع، أو بأنه ما يقبل أل أو يقع موقع ما يقبلها، وهو أولى ليشمل نحو (ذكرى) و(رجعى) مما دل على الماهية؛ ويطلق مقابلاً للمصدر والمشتق كما هنا؛ كما يطلق بمعنى الاسم الجامد الصادق على المصدر كما تعرف ذلك في مبحث الاستعارة الأصلية والتبعية؛ وكلها إطلاقات لعلماء العربية وإن اشتهر البعض عند البعض»
+            </blockquote>
+
+            <div class="paradigm-group-label">تفصيل الإطلاقات الأربعة لمصطلح «اسم الجنس»</div>
+            <div class="paradigm-grid">
+                <div class="paradigm-card">
+                    <span class="word">١. مقابل علم الجنس والنكرة</span>
+                    <span class="desc">ما دل على الماهية بقطع النظر عن تعينها الذهني وعن تحققها في فرد غير معين (نحو <span class="example">رجل</span> و<span class="example">أسد</span>، خلاف <span class="example">أسامة</span> علم الجنس).</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">٢. مرادف للنكرة</span>
+                    <span class="desc">ما دل على فرد شائع (عموم بدلي)، أو ما يقبل أل أو يقع موقع ما يقبلها (نحو <span class="example">شمس</span>، <span class="example">مَن</span>، <span class="example">ذو</span>، <span class="example">ذكرى</span>، <span class="example">رجعى</span>).</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">٣. مقابل المصدر والمشتق</span>
+                    <span class="desc">الاصطلاح المعتمد هنا في علم الوضع: كل لفظ موضوع لمعنى كلي وليس مصدراً ولا مشتقاً.</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">٤. بمعنى الاسم الجامد</span>
+                    <span class="desc">في علم البيان (الاستعارة الأصلية والتبعية): ما قابل المشتق فيشمل أسماء الأجناس والمصادر نحو <span class="example">قتل</span>.</span>
+                </div>
+            </div>
+
+            <div class="callout callout-navy">
+                <span class="callout-title">دقائق الشرح في الإطلاقات الأربعة <span class="time-badge">20:10</span></span>
+                <ul class="content-list">
+                    <li><strong>الإطلاق الأول (التمييز عن علم الجنس والنكرة):</strong> علم الجنس مثل <span class="example">أسامة</span> في قولهم: «أسامة أشجع من ثعالة» يدل على الماهية <span class="term">بقيد تعينها الذهني</span> وامتيازها عن سائر الماهيات كأنها شيء واحد في الذهن؛ أما اسم الجنس نحو <span class="example">أسد</span> فيدل على الماهية <span class="term">بقطع النظر عن تعينها الذهني</span> (وقد عبّر الدسوقي في حاشيته على «مختصر المعاني» بأن ذلك يكون «مع التغافل» عن التعين الذهني، إذ يستحيل الوضع دون ملاحظة الموضوع له أصلاً). وأما <span class="term">النكرة</span> فتدل على الماهية <span class="term">بقيد تحققها في فرد غير معين</span>، ولذلك يكون مدلولها جزئياً لا كلياً. وهذا يزيل الإشكال إذا وُجد في كتب البلاغة قولهم: «وضربٌ اسم جنس»، فإن المراد به هذا الإطلاق المقابل لعلم الجنس والنكرة، لا الإطلاق الوضعي!</li>
+                    <li><strong>الإطلاق الثاني (مرادف للنكرة):</strong> يُعرّف بالحدّ بأنه «ما دل على فرد شائع»؛ فالعموم هنا <span class="term">عموم بدلي</span> (يحتمل زيداً أو عمراً أو بكراً على البدل) لا عموم استغراقي، ويشيع هذا الفرد إما في جنس موجود أفراده كـ <span class="example">رجل</span>، أو في جنس مقدر أفراده كـ <span class="example">شمس</span> (كما في شرح القطر: «النكرة ما شاع في جنس موجود أفراده أو مقدر أفراده في الخارج»). ويُعرّف بالرسم (العلامة) بأنه «ما يقبل أل أو يقع موقع ما يقبلها» — كما في ألفية ابن مالك: <span class="verse">«نكرةٌ قابلُ ألْ مؤثِّرا / أو واقعٌ موقعَ ما قد ذُكِرا»</span> — وذلك نحو <span class="example">مَن</span> و<span class="example">ذو</span> (بمعنى صاحب في ذو مال، فصاحب يقبل أل). وهذا التعريف بالرسم أولى ليشمل نحو <span class="example">ذكرى</span> و<span class="example">رجعى</span> مما يدل على الماهية، قال تعالى: <span class="quran">﴿إِنَّ إِلَىٰ رَبِّكَ الرُّجْعَىٰ﴾</span> <span class="quran-ref">[العلق: 8]</span>، وقال تعالى: <span class="quran">﴿فَذَكِّرْ إِن نَّفَعَتِ الذِّكْرَىٰ﴾</span> <span class="quran-ref">[الأعلى: 9]</span>.</li>
+                    <li><strong>الإطلاق الثالث (في علم الوضع):</strong> ما قابل المصدر والمشتق؛ لأنه يبحث عن مرحلة وجود الكلمة ووضعها الأول لا مرحلة الاستعمال.</li>
+                    <li><strong>الإطلاق الرابع (في علم البيان):</strong> يُطلق اسم الجنس في مبحث الاستعارة على ما يقابل المشتق (الاسم الجامد الصادق على المصدر أيضاً)؛ فإذا استعرت <span class="example">القتل</span> للضرب للمبالغة وقلت: «هذا قتلٌ» كانت <span class="term">استعارة أصلية</span> لجريانها في الجامد (اسم الجنس هنا)، وإذا قلت: «هذا قاتل زيد» للمضروب كانت <span class="term">استعارة تبعية</span> لجريانها في المشتق.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- القسم الرابع -->
+        <section id="sec-4">
+            <h2 class="section-title">
+                <span>رابعاً: الكلام على المشتق ومكوّني مادته وهيئته</span>
+                <span class="time-badge">37:41</span>
+            </h2>
+
+            <h3 class="subsection-title">
+                <span>١. مفهوم المشتق ومدلوله وأحكامه التركيبية</span>
+                <span class="time-badge">38:08</span>
+            </h3>
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «الكلام على المشتق: المشتق ما عدا الفعل يدل على ذات وحدث ونسبة بينهما يقصد بها ربط ذلك الحدث بتلك الذات؛ ونعني بالذات ما يشمل المكان في اسم المكان والزمان في اسم الزمان؛ ولهذا صح الحكم عليه نظراً إلى ما فيه من الذات، والحكم به نظراً إلى ما فيه من الحدث»
+            </blockquote>
+            <p>فقد قُيّد المشتق هنا بقوله <span class="term">«ما عدا الفعل»</span>؛ لأن الفعل وإن كان مشتقاً من المصدر في علم الصرف، إلا أنه لا يدخل تحت المركب من الذات والحدث، بل هو مركب من الحدث والزمان والنسبة، وسيُخص بالكلام على حدة. وأما المشتقات الاسمية (اسم الفاعل، اسم المفعول، الصفة المشبهة، اسم التفضيل، صيغ المبالغة، اسما الزمان والمكان، اسم الآلة) فكلها تدل على ثلاثة أمور:</p>
+            <ul class="content-list">
+                <li><strong>ذات:</strong> والمراد بها ما يشمل المكان في نحو <span class="example">مَنْصَر</span> و<span class="example">مَجْلِس</span>، والزمان فيهما أيضاً.</li>
+                <li><strong>وحدث:</strong> وهو مبدأ الاشتقاق كالضرب والنصر والجلوس.</li>
+                <li><strong>ونسبة بينهما:</strong> أي علاقة تقصد بها ربط الحدث بالذات (نحو صدور الضرب عن الذات في <span class="example">ضارب</span>، أو وقوعه عليها في <span class="example">مضروب</span>). وهذه النسبة — كالنسبة الإضافية نحو <span class="example">سيارة زيد</span> والنسبة الوصفية — هي <span class="term">نسبة تقييدية</span> لا يصح السكوت عليها (فتظل الكلمة مفردةً لا جملةً)، بخلاف النسبة في الفعل <span class="example">قام</span> فإنها نسبة تامة خبرية يصح السكوت عليها.</li>
+            </ul>
+            <p>وبسبب هذا التركيب من الذات والحدث معاً، صح في المشتق أمران في الجملة: صحة <span class="term">الحكم عليه</span> (وقوعه مسنداً إليه) نظراً إلى ما فيه من الذات نحو <span class="example">الضاربُ طيبٌ</span>، وصحة <span class="term">الحكم به</span> (وقوعه مسنداً) نظراً إلى ما فيه من الحدث نحو <span class="example">زيدٌ ضاربٌ</span>. كما أن المغلَّب في المشتقات الاسمية جانب الذات أولاً ثم الحدث، ولذلك صارت أسماءً تقبل الجر والتنوين والنداء وأل.</p>
+
+            <div class="callout callout-gold sheikh-layer">
+                <span class="callout-title">فائدة لغوية: الحكمة من وضع المشتقات <span class="time-badge">42:30</span></span>
+                <p>لولا وضع المشتقات لاضطر المتكلم إلى التطويل فيقول بدل <span class="example">ضارب</span>: «رجلٌ صدر منه الضربُ»؛ فكانت المشتقات غايةً في الاختصار والتيسير، مع دلالتها اللطيفة على المعاني الصرفية الدقيقة من الحدوث والتجدد في اسم الفاعل، والثبوت والدوام في الصفة المشبهة، والزيادة في اسم التفضيل، والدلالة على الآلة أو الزمان أو المكان بكلمة واحدة.</p>
+            </div>
+
+            <h3 class="subsection-title">
+                <span>٢. ملاحظة المادة والهيئة وتعريفهما</span>
+                <span class="time-badge">47:08</span>
+            </h3>
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «أما وضعه فيجب أن يلاحظ فيه الواضع مادته وأن يلاحظ هيئته؛ لأن لكل منهما دلالة تغاير دلالة الآخر؛ ولنقدم لك كلاماً على المادة والهيئة ثم نتبع ذلك بالكلام على وضعهما فنقول: أما المادة فهي عبارة عن الحروف (ض، ر، ب) غير مراعى فيها الحركات والسكنات والترتيب، وأما الهيئة فهي عبارة عن تلك الحركات والسكنات وذلك الترتيب»
+            </blockquote>
+
+            <div class="derivation-box">
+                <div class="derivation-title">
+                    <span>تحليل بنية المشتق (المادة + الهيئة = الصيغة)</span>
+                    <span class="time-badge">52:00</span>
+                </div>
+                <div class="derivation-chain">
+                    <div class="step-node">
+                        <span class="step-word">ض، ر، ب</span>
+                        <span class="step-note">المادة (الحروف المجردة عن الحركة والترتيب)</span>
+                    </div>
+                    <span class="step-arrow">+</span>
+                    <div class="step-node">
+                        <span class="step-word">فَـا عِـل</span>
+                        <span class="step-note">الهيئة (الحركات والسكنات والترتيب المعنوي)</span>
+                    </div>
+                    <span class="step-arrow">=</span>
+                    <div class="step-node final-node">
+                        <span class="step-word"><span class="hl-keep">ضَارِبٌ</span></span>
+                        <span class="step-note">المشتق الموضوع بوضعين مستقلين</span>
+                    </div>
+                </div>
+                <div class="derivation-comment">
+                    مصطلحا <span class="term">المادة والهيئة</span> مستعاران من مباحث الحكماء في الهيولى والصورة الجوهرية (كالخشب في المنضدة وصورتها، أو كعشرة رجال يصطفون مرة مربعاً ومرة مستطيلاً ومرة مثلثاً؛ فالأفراد العشرة هم المادة، والأشكال الهندسية هي الهيئة). والحركات منطوق بها، والسكنات فيها خلاف، والترتيب أمر معنوي.
+                </div>
+            </div>
+        </section>
+
+        <!-- القسم الخامس -->
+        <section id="sec-5">
+            <h2 class="section-title">
+                <span>خامساً: وضع المشتق باعتبار المادة</span>
+                <span class="time-badge">54:00</span>
+            </h2>
+            <blockquote class="quote-matn">
+                <span class="quote-label">متن الخلاصة الوضعية</span>
+                «أما وضعه باعتبار المادة — بشرط أن تكون معروضة للهيئة — فهو من قبيل الوضع العام النوعي لموضوع له عام، بأن يقول الواضع: وضعت كل مشتق ليدل على مدلول هو مبدأ الاشتقاق، ولا حاجة لأن يضع كل مادة من مواد المشتقات على حدتها؛ فإن ذلك الوضع النوعي كاف فيها، وكلها متحدة في تلك الدلالة، وأما اختلاف المدلولات من الضرب والأكل والشرب، فقد تكفلت به أوضاع المصادر المختلفة التي هي بعدد تلك المدلولات، فلا حاجة بعد ذلك إلى كثرة الأوضاع الشخصية»
+            </blockquote>
+            <p>ويؤخذ من هذا النص الدقيق أن المشتق باعتبار مادته موضوع <span class="term">وضعاً عاماً نوعياً لموضوع له عام</span> (وسيأتي في الدرس القادم شرح قيد «بشرط أن تكون معروضة للهيئة»). ووجه ذلك أن الواضع لا يضع مادة <span class="example">ضارب</span> وحدها لتدل على الضرب، ومادة <span class="example">قاعد</span> لتدل على القعود، ومادة <span class="example">نائم</span> لتدل على النوم بوضع شخصي متكرر؛ إذ قد تكفل وضعُ المصادر الشخصي بإفادة تلك الفروق بين الضرب والقعود والنوم والأكل والشرب. فلما جاء إلى المشتقات لم يحتج إلا إلى <span class="term">وضع واحد نوعي</span> يضمها كلها تحت دلالة واحدة متحدة، وهي الدلالة باعتبار مادتها على <span class="term">مبدأ الاشتقاق</span> (أي مدلول المصدر).</p>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">من حاشية الشرح (١)</span>
+                «إيضاح هذه العبارة: هو أنه ليس بلازم أن يتتبع الواضع أفراد المشتقات ويضع كل واحد منها على حدته حتى يكون هناك أوضاع بعدد المشتقات، بل يكفي كلها وضع واحد وهو: وضعتها لتدل على مبدأ اشتقاقها، وإنما الذي يحتاج إلى تلك الأوضاع الكثيرة هو مصادرها؛ فكل مصدر موضوع بلفظه الخاص لمدلوله، ولا يتأتى فيه الوضع النوعي كما سبق، ولا تحتاج المشتقات بعد وضع مصادرها لأكثر من أن يقول الواضع مرة واحدة: وضعتها لتدل على مبدأ اشتقاقها»
+            </blockquote>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">من حاشية الشرح (٢)</span>
+                «بهذا تعرف أنه لا وجه لما قيل من أن وضعها شخصي على حدة، فإنه ارتكاب لعناء كثير لا داعي له»
+            </blockquote>
+            <p class="sheikh-layer">وينبغي التنبيه إلى أن وصف الوضع الشخصي للمشتقات بأنه «ارتكاب لعناء كثير» إنما هو بالنظر إلى الواضع البشري؛ أما المولى تبارك وتعالى إذا وضع الألفاظ فكل شيء عليه يسير، يضع ما يشاء بأمر «كن فيكون».</p>
+        </section>
+
+        <!-- القسم السادس -->
+        <section id="sec-6">
+            <h2 class="section-title">
+                <span>سادساً: الجدول التلخيصي الشامل</span>
+                <span class="time-badge">08:51</span>
+            </h2>
+            <div class="table-wrapper">
+                <table class="summary-table">
+                    <thead>
+                        <tr>
+                            <th>القسم / المصطلح</th>
+                            <th>المعنى والمدلول</th>
+                            <th>نوع الوضع</th>
+                            <th>التعليل</th>
+                            <th>الأمثلة والضوابط</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>اسم الجنس (في علم الوضع)</strong></td>
+                            <td>ما دل على معنى كلي وقابل المصدر والمشتق (يشمل الأعيان والأعراض)</td>
+                            <td>شخصي، عام لموضوع له عام</td>
+                            <td>شخصي لتتبع الألفاظ لاختلاف مدلولاتها؛ وعام لعام لأن الموضوع له كلي</td>
+                            <td><span class="example">رجل، أسد، جبل، ماء، سواد، بياض</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>المشتق (ما عدا الفعل)</strong></td>
+                            <td>ذات (وتشمل الزمان والمكان) + حدث + نسبة تقييدية بينهما</td>
+                            <td>له وضعان: باعتبار المادة، وباعتبار الهيئة</td>
+                            <td>لتغاير دلالة المادة عن دلالة الهيئة</td>
+                            <td>يصح الحكم عليه (<span class="example">الضارب طيب</span>) وبه (<span class="example">زيد ضارب</span>)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>مادة المشتق</strong></td>
+                            <td>الحروف الأصلية غير مراعى فيها الحركات والسكنات والترتيب ← تدل على مبدأ الاشتقاق</td>
+                            <td>نوعي، عام لموضوع له عام (بشرط كونها معروضة للهيئة)</td>
+                            <td>لاتحاد الدلالة في جميع المشتقات (مبدأ الاشتقاق)، وقد تكفلت المصادر باختلاف الحدث</td>
+                            <td><span class="example">ض، ر، ب</span> في <span class="example">ضارب، مضروب</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>هيئة المشتق</strong></td>
+                            <td>الحركات والسكنات والترتيب المعنوي</td>
+                            <td>سيأتي تفصيل وضعها في الدرس التاسع</td>
+                            <td>مغايرتها لدلالة المادة</td>
+                            <td>زنة <span class="example">فاعِل</span> في <span class="example">ضارب</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- القسم السابع -->
+        <section id="sec-7">
+            <h2 class="section-title">
+                <span>سابعاً: اختبر فهمك (تدريبات مراجعة مجابة)</span>
+            </h2>
+
+            <details class="quiz-item" open>
+                <summary>١. سؤال درس اليوم: ما دلالات إطلاق مصطلح (اسم الجنس) بشكل مفصل؟</summary>
+                <div class="quiz-answer">
+                    <strong>الجواب:</strong> يُطلق مصطلح <span class="term">اسم الجنس</span> عند علماء العربية بأربعة إطلاقات رئيسة (وإن اشتهر بعضها في بعض العلوم):
+                    <ul class="content-list">
+                        <li><strong>١. الإطلاق المقابل لعلم الجنس والنكرة (في علم المعاني والوضع النحوي):</strong> ويُعرّف بأنه ما دل على الماهية بقطع النظر عن تعينها الذهني وعن تحققها في فرد غير معين؛ نحو <span class="example">رجل</span> و<span class="example">أسد</span> (فإن <span class="example">أسامة</span> علم جنس يدل على الماهية بقيد تعينها الذهني، و<span class="example">رجل</span> إذا أُريد به فرد شائع غير معين كان نكرةً). وبهذا الإطلاق يُفسَّر قول البلاغيين في نحو <span class="example">ضَرْب</span> إنه اسم جنس.</li>
+                        <li><strong>٢. الإطلاق المرادف للنكرة (في علم النحو):</strong> ويُعرّف بالحدّ بأنه «ما دل على فرد شائع» (شيوعاً بدلياً في جنس موجود الأفراد كـ <span class="example">رجل</span> أو مقدّرها كـ <span class="example">شمس</span>)، ويُعرّف بالرسم بأنه «ما يقبل أل أو يقع موقع ما يقبلها» (مثل <span class="example">مَن</span> و<span class="example">ذو</span> بمعنى صاحب)، وهذا التعريف بالرسم أولى ليشمل نحو <span class="example">ذكرى</span> و<span class="example">رجعى</span> مما دل على الماهية.</li>
+                        <li><strong>٣. الإطلاق المقابل للمصدر والمشتق (في علم الوضع):</strong> وهو المراد في هذا الكتاب؛ فيُطلق على كل لفظ موضوع لمعنى كلي وليس بمصدر ولا مشتق، سواء أكان مدلوله جرماً قائماً بنفسه كـ <span class="example">رجل</span> و<span class="example">أسد</span> و<span class="example">جبل</span>، أم عرضاً قائماً بغيره كـ <span class="example">السواد والبياض</span>.</li>
+                        <li><strong>٤. الإطلاق بمعنى الاسم الجامد (في علم البيان):</strong> وهو ما قابل المشتق؛ فيصدق على أسماء الأجناس وعلى المصادر معاً. ويظهر أثره في مبحث الاستعارة الأصلية والتبعية: فاستعارة <span class="example">القتل</span> للضرب للمبالغة («هذا قتلٌ») استعارة أصلية لجريانها في اسم الجنس (الجامد الصادق على المصدر)، بخلاف استعارة «هذا قاتل زيد» فهي تبعية لجريانها في المشتق.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٢. لماذا كان وضع اسم الجنس وضعاً شخصياً عاماً لعام؟</summary>
+                <div class="quiz-answer">
+                    <strong>الجواب:</strong> كان <span class="term">شخصياً</span> لتتبع الواضع مواد الألفاظ مادةً مادة ووضع كل لفظ بخصوصه لإزاء مدلوله، لضرورة اختلاف المدلولات وعدم إمكان جمعها في وضع نوعي واحد كالمشتقات. وكان <span class="term">عاماً لموضوع له عام</span> لأن الموضوع له معنىً كليٌّ يصدق على أفراد كثيرة، تصوره الواضع بعمومه ووضع له اللفظ بعمومه.
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٣. لماذا يصح في المشتق (كاسم الفاعل) أن يقع مسنداً إليه ومسنداً؟</summary>
+                <div class="quiz-answer">
+                    <strong>الجواب:</strong> لأن المشتق مركب من ذات وحدث ونسبة بينهما: فيصح الحكم عليه (وقوعه مسنداً إليه) نظراً إلى ما فيه من الذات نحو <span class="example">الضاربُ طيبٌ</span>، ويصح الحكم به (وقوعه مسنداً) نظراً إلى ما فيه من الحدث نحو <span class="example">زيدٌ ضاربٌ</span>؛ مع كون النسبة فيه نسبةً تقييديةً لا تامةً، والمغلب فيه جانب الذات ولذا كان اسماً.
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٤. ما الفرق بين المادة والهيئة في المشتق؟ ولمَ لم يحتج المشتق باعتبار مادته إلى الوضع الشخصي؟</summary>
+                <div class="quiz-answer">
+                    <strong>الجواب:</strong> <span class="term">المادة</span> هي الحروف الأصلية (نحو ض، ر، ب) غير مراعى فيها الحركات والسكنات والترتيب، و<span class="term">الهيئة</span> هي تلك الحركات والسكنات والترتيب. ولم يحتج المشتق باعتبار مادته إلى الوضع الشخصي لأن كل المشتقات متحدة في دلالة مادتها على مدلول واحد هو <span class="term">مبدأ الاشتقاق</span> (المصدر)، وأما اختلاف المعاني بين الضرب والنوم والأكل فقد تكفلت به أوضاع المصادر الشخصية مسبقاً.
+                </div>
+            </details>
+        </section>
+
+        <!-- القسم الثامن -->
+        <section id="sec-8">
+            <h2 class="section-title">
+                <span>ثامناً: خلاصة الدرس وخاتمته</span>
+                <span class="time-badge">62:27</span>
+            </h2>
+            <p>تلخص من هذا الدرس بيانُ المراد باسم الجنس في علم الوضع وتحريرُ إطلاقاته الأربعة عند علماء العربية، وبيانُ أن وضعه شخصي عام لموضوع له عام لاختلاف مدلولات ألفاظه، ثم الشروع في المشتق (ما عدا الفعل) وتحديد مدلولاته الثلاثة (الذات والحدث والنسبة التقييدية)، وبيان حقيقة مادته وهيئته، وتقرير أن وضعه باعتبار المادة نوعي عام لموضوع له عام لدلالته في كل المشتقات على مبدأ الاشتقاق. ونكتفي بهذا القدر لنكمل في الدرس القادم الكلام على بقية مسائل وضع المشتق.</p>
+
+            <div class="closing-box">
+                <p>وآخر دعوانا أن الحمد لله رب العالمين</p>
+                <p>وصلى الله وسلم على سيدنا محمد الأمين وعلى آله وأصحابه أجمعين</p>
+            </div>
+
+            <nav class="lesson-nav no-print" aria-label="التنقل بين الدروس">
+                <a href="07.html">→ الدرس السابق (السابع)</a>
+                <a href="#top">العودة لأعلى الدرس</a>
+                <a href="09.html">الدرس التالي (التاسع) ←</a>
+            </nav>
+        </section>
+    </main>
+    <footer>
+        <span>تفريغ علمي للدرس الثامن من شرح كتاب «الخلاصة الوضعية»</span>
+        <button type="button" class="btn no-print" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى</button>
+    </footer>
+</div>
+<script>
+    window.addEventListener('scroll', () => {
+        const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+        document.getElementById('progressBar').style.width = scrolled + '%';
+    });
+    function toggleTheme() {
+        const html = document.documentElement;
+        const btn = document.getElementById('btnTheme');
+        if (html.getAttribute('data-theme') === 'dark') {
+            html.removeAttribute('data-theme'); btn.textContent = 'الوضع الليلي ☾'; btn.classList.remove('active');
+        } else {
+            html.setAttribute('data-theme', 'dark'); btn.textContent = 'الوضع النهاري ☀'; btn.classList.add('active');
+        }
+    }
+    let currentFontSize = 19;
+    function changeFontSize(delta) {
+        currentFontSize = Math.min(26, Math.max(15, currentFontSize + delta));
+        document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+    }
+    function toggleCoreMode() {
+        const body = document.body;
+        const btn = document.getElementById('btnFilter');
+        body.classList.toggle('core-only-mode');
+        if (body.classList.contains('core-only-mode')) {
+            btn.classList.add('active'); btn.textContent = 'إظهار الدرس كاملاً';
+        } else {
+            btn.classList.remove('active'); btn.textContent = 'المتن والشرح فقط';
+        }
+    }
+</script>
+</body>
+</html>
