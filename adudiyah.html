@@ -1,0 +1,1871 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="sepia">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شرح القوشجيّ على الرسالة الوضعيّة العضديّة | تلخيص تحقيقيّ ووسائل تعليميّة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* 1. الوضع النهاري (أبيض ناصع ومحايد) */
+        :root {
+            --bg-paper: #F2F4F7;
+            --bg-card: #FFFFFF;
+            --bg-soft: #F8F9FB;
+            --bg-ex: #FDF8EE;
+            --bg-bad: #FDF3F3;
+            --bg-callout-navy: #EFF3F8;
+            --bg-callout-gold: #F6F0E3;
+            --bg-callout-sheikh: #EEF6F5;
+            --bg-method: #EEF6F5;
+            --bg-gold: #F6F0E3;
+            --bg-navy: #EFF3F8;
+            --bg-matn: #F8F5EC;
+            --bg-sharh: #F4F7FB;
+            --bg-quran: #EEF6F0;
+            --navy-deep: #1B365D;
+            --navy-medium: #2C4C7E;
+            --gold-muted: #B08A3C;
+            --gold-light: #DFC994;
+            --teal-sheikh: #1B5E5A;
+            --teal-method: #1B5E5A;
+            --border-sheikh: #BBD8D5;
+            --border-method: #BBD8D5;
+            --border-sharh: #CFDCEB;
+            --border-ex: #EDE0C4;
+            --border-bad: #ECCACA;
+            --border-quran: #CBE3D2;
+            --brown-ex: #7A4B1A;
+            --red-bad: #8E2828;
+            --green-quran: #184A35;
+            --text-main: #22252A;
+            --text-muted: #5C626D;
+            --border-subtle: #E2E5EB;
+            --bg-footer: #F6F7F9;
+            --shadow-soft: 0 8px 30px rgba(20, 35, 60, 0.06);
+            --font-size-base: 20px;
+            --line-height-base: 2.15;
+            --main-max-width: 54rem;
+        }
+
+        /* 2. الوضع الورقي الدافئ (شامواه تراثي مريح للعين — الأساس) */
+        [data-theme="sepia"] {
+            --bg-paper: #EAE0CC;
+            --bg-card: #FAF3E3;
+            --bg-soft: #F3EBD8;
+            --bg-ex: #F3E7CC;
+            --bg-bad: #F6E4E1;
+            --bg-callout-navy: #EAECEF;
+            --bg-callout-gold: #F2E6CC;
+            --bg-callout-sheikh: #E7EFEA;
+            --bg-method: #E7EFEA;
+            --bg-gold: #F2E6CC;
+            --bg-navy: #EAECEF;
+            --bg-matn: #F5EBD4;
+            --bg-sharh: #EDF1F3;
+            --bg-quran: #E7EFE6;
+            --navy-deep: #253B56;
+            --navy-medium: #365070;
+            --gold-muted: #9D762D;
+            --gold-light: #D5C195;
+            --teal-sheikh: #1D5752;
+            --teal-method: #1D5752;
+            --border-sheikh: #BDD1C7;
+            --border-method: #BDD1C7;
+            --border-sharh: #C6D1DB;
+            --border-ex: #DFCEA9;
+            --border-bad: #DFC0BA;
+            --border-quran: #C1D4C3;
+            --brown-ex: #6E3E12;
+            --red-bad: #842B27;
+            --green-quran: #1E543E;
+            --text-main: #352A1D;
+            --text-muted: #6C5D4B;
+            --border-subtle: #DED1B6;
+            --bg-footer: #EFE6D2;
+            --shadow-soft: 0 8px 30px rgba(65, 48, 24, 0.08);
+        }
+
+        /* 3. الوضع الليلي */
+        [data-theme="dark"] {
+            --bg-paper: #0E1218;
+            --bg-card: #161B24;
+            --bg-soft: #1C222D;
+            --bg-ex: #262015;
+            --bg-bad: #2E1D1E;
+            --bg-callout-navy: #1E2838;
+            --bg-callout-gold: #2A251B;
+            --bg-callout-sheikh: #162828;
+            --bg-method: #162828;
+            --bg-gold: #2A251B;
+            --bg-navy: #1E2838;
+            --bg-matn: #221E16;
+            --bg-sharh: #1B2330;
+            --bg-quran: #172B23;
+            --navy-deep: #94B6EA;
+            --navy-medium: #7EA5DC;
+            --gold-muted: #D4AE5C;
+            --gold-light: #6E592C;
+            --teal-sheikh: #66C2BD;
+            --teal-method: #66C2BD;
+            --border-sheikh: #2C4A49;
+            --border-method: #2C4A49;
+            --border-sharh: #2E3D54;
+            --border-ex: #4E402B;
+            --border-bad: #573133;
+            --border-quran: #284C3D;
+            --brown-ex: #E5B579;
+            --red-bad: #F28B8B;
+            --green-quran: #7BD9AC;
+            --text-main: #E4DFD4;
+            --text-muted: #9AA2AF;
+            --border-subtle: #2A3241;
+            --bg-footer: #12161F;
+            --shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.45);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--text-main);
+            font-family: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+            font-size: var(--font-size-base);
+            line-height: var(--line-height-base);
+            padding: 2rem 1rem 4rem;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        /* شريط التقدم الرفيع */
+        .progress-container {
+            position: fixed; top: 0; left: 0; width: 100%; height: 3px;
+            background: transparent; z-index: 1000;
+        }
+        .progress-bar {
+            height: 100%; width: 0%;
+            background: linear-gradient(to left, var(--gold-muted), #DFC47B);
+            transition: width 0.1s ease-out;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        /* الترويسة */
+        header.lesson-header {
+            background: linear-gradient(135deg, #1B365D 0%, #10213A 100%);
+            color: #FFFFFF;
+            padding: 2.6rem 2.25rem 2.1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--gold-muted);
+            border-radius: 13px 13px 0 0;
+        }
+        .series-badge {
+            display: inline-block;
+            background-color: rgba(184, 147, 66, 0.18);
+            border: 1px solid var(--gold-muted);
+            color: #E7D29E;
+            padding: 0.22rem 1.1rem;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            margin-bottom: 0.9rem;
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+        header.lesson-header h1 {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 2.25rem;
+            font-weight: 700;
+            line-height: 1.4;
+            margin-bottom: 0.65rem;
+            color: #FFFFFF;
+        }
+        .lesson-meta {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.75rem 1.5rem;
+            font-size: 0.94rem;
+            color: #DCE3EC;
+            margin-top: 1rem;
+            padding-top: 0.95rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+        .lesson-meta span strong { color: #E7D29E; font-weight: 600; }
+
+        /* شريط الأدوات المثبّت ومؤشّر الموضع */
+        .sticky-bar {
+            position: sticky;
+            top: 0;
+            z-index: 90;
+            background-color: var(--bg-soft);
+            border-bottom: 1px solid var(--border-subtle);
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.65rem;
+            padding: 0.68rem 1.75rem;
+        }
+        .toolbar-group { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
+
+        .btn {
+            background-color: var(--bg-card);
+            color: var(--navy-deep);
+            border: 1px solid var(--border-subtle);
+            padding: 0.3rem 0.78rem;
+            border-radius: 7px;
+            font-family: inherit;
+            font-size: 0.83rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.32rem;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .btn:hover, .btn.active {
+            background-color: #1B365D;
+            color: #FFFFFF;
+            border-color: #1B365D;
+        }
+        [data-theme="dark"] .btn:hover, [data-theme="dark"] .btn.active {
+            background-color: var(--gold-muted);
+            color: #12151C;
+            border-color: var(--gold-muted);
+        }
+        .font-indicator { font-size: 0.8rem; color: var(--text-muted); padding: 0 0.2rem; font-weight: 600; }
+
+        /* شريط الموضع الحالي الهادئ */
+        .location-strip {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            padding: 0.32rem 1.75rem;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
+            background-color: var(--bg-card);
+        }
+        .location-current {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .location-dot {
+            width: 7px; height: 7px;
+            border-radius: 50%;
+            background-color: var(--gold-muted);
+            flex-shrink: 0;
+        }
+        .location-label { color: var(--navy-deep); font-weight: 600; }
+
+        /* أزرار أوضاع القراءة الثلاثة ومبدّل العرض */
+        .theme-switcher {
+            display: inline-flex;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 2px;
+            gap: 2px;
+        }
+        .theme-btn {
+            background: transparent;
+            color: var(--text-muted);
+            border: none;
+            padding: 0.24rem 0.65rem;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 0.81rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+        .theme-btn:hover { color: var(--navy-deep); }
+        .theme-btn.active {
+            background-color: #1B365D;
+            color: #FFFFFF;
+        }
+        [data-theme="sepia"] .theme-btn.active {
+            background-color: #6E3E12;
+            color: #FAF3E3;
+        }
+        [data-theme="dark"] .theme-btn.active {
+            background-color: var(--gold-muted);
+            color: #12151C;
+        }
+
+        /* الفهرس التفاعلي: لوحة قابلة للفتح بترتيب رأسي شجري */
+        .toc-panel {
+            display: none;
+            background-color: var(--bg-soft);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 1.25rem 2rem 1.45rem;
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.89rem;
+            max-height: 62vh;
+            overflow-y: auto;
+        }
+        .toc-panel.open { display: block; animation: fadeIn 0.2s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+
+        .toc-header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 0.85rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .toc-title {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+        }
+
+        /* الشجرة الرأسية */
+        .toc-tree {
+            list-style: none;
+            max-width: 38rem;
+            margin: 0 auto;
+        }
+        .toc-tree ul {
+            list-style: none;
+            margin-right: 1.15rem;
+            padding-right: 0.85rem;
+            border-right: 1.5px solid var(--border-subtle);
+        }
+        .toc-tree li {
+            margin: 0.18rem 0;
+        }
+        .toc-tree a {
+            display: flex;
+            align-items: baseline;
+            gap: 0.45rem;
+            color: var(--text-main);
+            text-decoration: none;
+            padding: 0.24rem 0.65rem;
+            border-radius: 6px;
+            border-right: 2.5px solid transparent;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+        .toc-tree a:hover {
+            background-color: var(--bg-card);
+            color: var(--navy-deep);
+        }
+        .toc-tree a.active-toc {
+            background-color: var(--bg-ex);
+            border-right-color: var(--gold-muted);
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+        /* المستوى ١: الأبواب الرئيسة */
+        .toc-l1 > a {
+            font-weight: 700;
+            font-size: 0.94rem;
+            color: var(--navy-deep);
+            margin-top: 0.35rem;
+        }
+        .toc-l1 > a::before {
+            content: "◈";
+            font-size: 0.72rem;
+            color: var(--gold-muted);
+        }
+        /* المستوى ٢: التقاسيم والمباحث */
+        .toc-l2 > a {
+            font-weight: 600;
+            font-size: 0.87rem;
+            color: var(--brown-ex);
+        }
+        .toc-l2 > a::before {
+            content: "—";
+            color: var(--gold-muted);
+            font-weight: 400;
+        }
+
+        /* شريط متابعة القراءة المحفوظة */
+        .resume-banner {
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            background-color: var(--bg-ex);
+            border: 1px solid var(--border-subtle);
+            border-right: 4px solid var(--gold-muted);
+            border-radius: 8px;
+            padding: 0.65rem 1rem;
+            margin-bottom: 1.75rem;
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.86rem;
+        }
+        .resume-banner.show { display: flex; }
+        .resume-info strong { color: var(--navy-deep); }
+        .resume-actions { display: flex; gap: 0.45rem; align-items: center; }
+
+        /* متن الرسالة والشرح */
+        main {
+            max-width: var(--main-max-width);
+            margin: 0 auto;
+            padding: 2.5rem 2.25rem 3rem;
+            transition: max-width 0.25s ease;
+        }
+        [id] { scroll-margin-top: 105px; }
+
+        section { margin-bottom: 2.6rem; }
+        section:last-of-type { margin-bottom: 0; }
+
+        p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+
+        ul.content-list, ol.content-list { margin: 0.6rem 1.65rem 1.15rem 0; }
+        ul.content-list li, ol.content-list li { margin-bottom: 0.55rem; text-align: justify; }
+        ul.content-list ul, ol.content-list ul { margin: 0.35rem 1.4rem 0.4rem 0; list-style-type: circle; }
+        ul.content-list ul li, ol.content-list ul li { margin-bottom: 0.35rem; }
+
+        /* البسملة والزخرفة التراثية الخفيفة */
+        .basmala-wrap {
+            text-align: center;
+            margin-bottom: 1.75rem;
+        }
+        .matn-basmala {
+            font-size: 1.48rem;
+            font-weight: 700;
+            color: var(--teal-sheikh);
+            margin-bottom: 0.35rem;
+            text-align: center;
+        }
+        .ornament-svg {
+            display: block;
+            margin: 0 auto;
+            color: var(--gold-muted);
+            opacity: 0.78;
+        }
+
+        /* تدرّج العناوين مع الفاصل الزخرفي الرصين */
+        .section-head-wrap {
+            margin: 2.75rem 0 1.4rem;
+            text-align: center;
+        }
+        section:first-of-type .section-head-wrap {
+            margin-top: 1.2rem;
+        }
+        h2.matn-section {
+            font-size: 1.44rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 0.4rem;
+            line-height: 1.5;
+        }
+
+        h3.matn-subsection {
+            font-size: 1.22rem;
+            font-weight: 700;
+            color: var(--brown-ex);
+            margin: 2rem 0 0.95rem;
+            padding-right: 0.85rem;
+            border-right: 3px solid var(--gold-muted);
+        }
+
+        .matn-lead {
+            font-weight: 700;
+            color: var(--brown-ex);
+        }
+
+        .term-classical {
+            color: var(--navy-deep);
+            font-weight: 700;
+            border-bottom: 1.5px dashed var(--gold-muted);
+        }
+        .example {
+            color: var(--brown-ex);
+            font-weight: 700;
+            background-color: var(--bg-ex);
+            padding: 0.04rem 0.38rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-ex);
+        }
+        .example-bad {
+            color: var(--red-bad);
+            font-weight: 700;
+            background-color: var(--bg-bad);
+            padding: 0.04rem 0.38rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-bad);
+        }
+        .quran {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.08em;
+            color: var(--green-quran);
+            font-weight: 700;
+            background-color: var(--bg-quran);
+            padding: 0.05rem 0.42rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-quran);
+        }
+
+        /* اقتباسات المتن */
+        blockquote.quote-matn {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.12em;
+            font-weight: 700;
+            padding: 0.95rem 1.25rem;
+            margin: 1.1rem 0 1.35rem;
+            border-radius: 8px;
+            color: var(--navy-deep);
+            background-color: var(--bg-matn);
+            border: 1px solid var(--gold-light);
+            border-right: 4px solid var(--gold-muted);
+        }
+        blockquote.quote-matn p { line-height: 2.05; margin-bottom: 0.7rem; }
+        blockquote.quote-matn p:last-child { margin-bottom: 0; }
+        .quote-label {
+            display: inline-block;
+            font-size: 0.74em;
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            padding: 0.06rem 0.6rem;
+            border-radius: 5px;
+            margin-bottom: 0.45rem;
+            margin-left: 0.45rem;
+            background-color: var(--gold-muted);
+            color: #FFFFFF;
+            font-weight: 600;
+        }
+
+        /* الصناديق التوضيحية والفوائد */
+        .callout {
+            border-radius: 8px;
+            padding: 1.15rem 1.35rem;
+            margin: 1.45rem 0;
+        }
+        .callout-navy {
+            background-color: var(--bg-callout-navy);
+            border: 1px solid var(--border-sharh);
+            border-right: 4px solid var(--navy-deep);
+        }
+        .callout-gold {
+            background-color: var(--bg-callout-gold);
+            border: 1px solid var(--gold-light);
+            border-right: 4px solid var(--gold-muted);
+        }
+        .callout-method {
+            background-color: var(--bg-callout-sheikh);
+            border: 1px solid var(--border-sheikh);
+            border-right: 4px solid var(--teal-sheikh);
+        }
+        .callout-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        .callout-navy .callout-title { color: var(--navy-deep); }
+        .callout-gold .callout-title { color: var(--brown-ex); }
+        .callout-method .callout-title { color: var(--teal-sheikh); }
+        .callout p:last-child, .callout ul:last-child { margin-bottom: 0; }
+        .callout ul.content-list { margin-top: 0.35rem; }
+
+        /* بطاقات المقارنة والتفريع */
+        .visual-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+            gap: 0.85rem;
+            margin: 1.2rem 0 1.45rem;
+        }
+        .visual-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 0.95rem;
+            margin: 1.2rem 0 1.45rem;
+        }
+        .v-card {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-top: 3.5px solid var(--navy-deep);
+            border-radius: 8px;
+            padding: 0.95rem 1.1rem;
+        }
+        .v-card.accent-gold { border-top-color: var(--gold-muted); }
+        .v-card.accent-teal { border-top-color: var(--teal-sheikh); }
+        .v-card.accent-red { border-top-color: var(--red-bad); }
+        .v-tag {
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.77rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+        .v-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.14rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            display: block;
+            margin-bottom: 0.35rem;
+            line-height: 1.45;
+        }
+        .v-body {
+            font-size: 0.93rem;
+            line-height: 1.85;
+            color: var(--text-main);
+            text-align: justify;
+        }
+        .v-body ul.content-list { margin: 0.25rem 1.2rem 0.2rem 0; }
+        .v-body ul.content-list li { margin-bottom: 0.38rem; }
+        .v-body ul.content-list ul { margin: 0.25rem 1.15rem 0.25rem 0; }
+        .v-body ul.content-list ul li { margin-bottom: 0.25rem; }
+        .v-body ul.content-list:last-child { margin-bottom: 0; }
+
+        /* شريط المراحل والأركان */
+        .step-strip {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: stretch;
+            gap: 0.55rem;
+            margin: 1.15rem 0 1.45rem;
+        }
+        .step-box {
+            flex: 1 1 120px;
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 0.75rem 0.85rem;
+            text-align: center;
+        }
+        .step-box strong {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            color: var(--navy-deep);
+            font-size: 1.1rem;
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+        .step-box span {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+            display: block;
+        }
+
+        /* شجرة التقسيم */
+        .sharh-only.wadh-tree {
+            margin: 1.25em 0 1.5em;
+            padding: 1.05rem 1.25rem;
+            background: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+        }
+        .wadh-tree figcaption {
+            font-family: 'Amiri', serif;
+            color: var(--navy-deep);
+            font-weight: 700;
+            font-size: 1.16em;
+            margin-bottom: 0.55rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px dashed var(--border-subtle);
+        }
+        .wadh-tree ul { list-style: none; margin: 0; padding-inline-start: 0.7em; }
+        .wadh-tree li { position: relative; padding: 0.28em 1.05em 0.28em 0; text-align: justify; }
+        .wadh-tree li::before, .wadh-tree li::after { content: ""; position: absolute; inset-inline-start: 0; }
+        .wadh-tree li::before { inset-block: 0; border-inline-start: 1.5px solid var(--gold-muted); }
+        .wadh-tree li::after { top: 1.25em; width: 0.7em; border-block-start: 1.5px solid var(--gold-muted); }
+        .wadh-tree li:last-child::before { height: 1.25em; }
+        .wadh-tree strong { color: var(--navy-deep); }
+
+        /* الجدول التلخيصي الموجز */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 1.4rem 0;
+            border-radius: 8px;
+            border: 1px solid var(--border-subtle);
+        }
+        table.summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: right;
+            font-size: 0.91rem;
+        }
+        table.summary-table thead {
+            background-color: #1B365D;
+            color: #FFFFFF;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.08rem;
+        }
+        table.summary-table th, table.summary-table td {
+            padding: 0.78rem 0.85rem;
+            border-bottom: 1px solid var(--border-subtle);
+            vertical-align: middle;
+            line-height: 1.65;
+        }
+        table.summary-table tbody th[scope="row"] {
+            background-color: var(--bg-soft);
+            color: var(--navy-deep);
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.06rem;
+            white-space: nowrap;
+        }
+        table.summary-table tbody tr:nth-child(even) td {
+            background-color: var(--bg-soft);
+        }
+        table.summary-table tbody tr:hover td,
+        table.summary-table tbody tr:hover th[scope="row"] {
+            background-color: var(--bg-ex);
+        }
+        .row-ex {
+            display: block;
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--brown-ex);
+        }
+        .pill {
+            display: inline-block;
+            padding: 0.08rem 0.52rem;
+            border-radius: 999px;
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.79rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .pill-amm { background-color: var(--bg-callout-navy); color: var(--navy-deep); border: 1px solid var(--border-sharh); }
+        .pill-khass { background-color: var(--bg-callout-gold); color: var(--brown-ex); border: 1px solid var(--gold-light); }
+        .pill-nazar { background-color: var(--bg-callout-sheikh); color: var(--teal-sheikh); border: 1px solid var(--border-sheikh); }
+
+        /* الخاتمة والتنقل */
+        .closing-box {
+            background: linear-gradient(to bottom, var(--bg-soft), var(--bg-callout-gold));
+            border: 1px solid var(--gold-muted);
+            border-radius: 8px;
+            padding: 1.65rem 1.85rem;
+            text-align: center;
+            margin-top: 1.85rem;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            color: var(--navy-deep);
+        }
+        .closing-box p { text-align: center; margin-bottom: 0.55rem; }
+        .closing-box p:last-child { margin-bottom: 0; }
+
+        .lesson-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-top: 1.85rem;
+            padding-top: 1.35rem;
+            border-top: 1px solid var(--border-subtle);
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+        .lesson-nav a {
+            text-decoration: none;
+            color: var(--navy-deep);
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            padding: 0.42rem 0.95rem;
+            border-radius: 7px;
+            font-size: 0.86rem;
+            font-weight: 500;
+            transition: all 0.18s ease;
+        }
+        .lesson-nav a:hover {
+            border-color: var(--gold-muted);
+            background-color: var(--bg-ex);
+        }
+
+        /* التذييل */
+        footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.2rem 2.25rem;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            background-color: var(--bg-footer);
+            border-top: 1px solid var(--border-subtle);
+            border-radius: 0 0 13px 13px;
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+
+        /* تنسيق وضع المتن فقط: نص متصل أنيق ومستقل بلا صناديق (مطابق لجمالية الحرفية) */
+        .matn-only-item { display: none; }
+        body.matn-only-mode .matn-only-item { display: block; }
+        body.matn-only-mode .sharh-only,
+        body.matn-only-mode .quote-label,
+        body.matn-only-mode .quote-mark { display: none !important; }
+        body.matn-only-mode section { margin-bottom: 0; }
+        body.matn-only-mode .matn-heading {
+            text-align: center;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.34rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin: 2.1rem 0 1rem;
+            padding-bottom: 0.3rem;
+            border-bottom: 1px dashed var(--gold-light);
+        }
+        body.matn-only-mode blockquote.quote-matn {
+            background: transparent;
+            border: none;
+            border-radius: 0;
+            padding: 0;
+            margin: 0;
+            font-weight: 400;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.08em;
+            line-height: var(--line-height-base);
+            color: var(--text-main);
+        }
+        body.matn-only-mode blockquote.quote-matn p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+        body.matn-only-mode .matn-lead {
+            font-weight: 700;
+            color: var(--teal-sheikh);
+        }
+        body.matn-only-mode .matn-colophon {
+            margin-top: 2.2rem;
+            padding: 0.85rem 1.25rem;
+            border-top: 1px solid var(--border-subtle);
+            text-align: center;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--teal-sheikh);
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 0.65rem 0.4rem 3.5rem; }
+            header.lesson-header { padding: 1.85rem 1.25rem 1.5rem; }
+            header.lesson-header h1 { font-size: 1.7rem; }
+            .toolbar { padding: 0.6rem 0.85rem; }
+            .location-strip { padding: 0.3rem 0.85rem; }
+            .toc-panel { padding: 1.05rem 1.15rem; }
+            main { padding: 1.75rem 1.15rem 2.25rem; }
+            h2.matn-section { font-size: 1.28rem; }
+            footer { padding: 1rem 1.25rem; justify-content: center; text-align: center; }
+        }
+
+        @media print {
+            body, [data-theme="dark"], [data-theme="sepia"] {
+                background-color: #FFFFFF !important;
+                color: #000000 !important;
+                padding: 0;
+                font-size: 12pt;
+                line-height: 1.7;
+            }
+            .container { box-shadow: none; border: none; max-width: 100%; }
+            .sticky-bar, .progress-container, .resume-banner, .no-print, .lesson-nav { display: none !important; }
+            header.lesson-header {
+                background: #FFFFFF !important;
+                color: #000000 !important;
+                border-bottom: 2px solid #000000;
+                padding: 1rem 0;
+            }
+            header.lesson-header h1, .lesson-meta, .lesson-meta span strong, .series-badge {
+                color: #000000 !important;
+                border-color: #000000 !important;
+            }
+            main { max-width: 100%; padding: 1.25rem 0; }
+            .callout, blockquote, .closing-box, .table-wrapper, .v-card, .wadh-tree {
+                break-inside: avoid;
+                border-color: #666666 !important;
+                background: #FFFFFF !important;
+            }
+            .ornament-svg { color: #000000 !important; }
+        }
+    </style>
+</head>
+<body class="matn-only-mode">
+<div class="progress-container no-print"><div class="progress-bar" id="progressBar"></div></div>
+
+<div class="container" id="top">
+    <header class="lesson-header">
+        <div class="series-badge">تَلْخِيصٌ تَعْلِيمِيٌّ مُحَرَّرٌ مِنَ الشَّرْحِ وَحَوَاشِيهِ • علم الوضع</div>
+        <h1>شَرْحُ القُوشْجِيِّ عَلَى الرِّسَالَةِ الوَضْعِيَّةِ العَضُدِيَّةِ</h1>
+        <div class="lesson-meta">
+            <span><strong>المتن:</strong> متنُ الإمام عضد الحقّ والدّين عبد الرحمن بن أحمد الإيجيّ (ت ٧٥٦ هـ)</span>
+            <span><strong>الشرح والحواشي:</strong> شرح العلّامة القوشجيّ • مع حاشيتَي عصام الدّين والدسوقيّ وتعليقات المحقّق</span>
+        </div>
+    </header>
+
+    <div class="sticky-bar no-print">
+        <div class="toolbar">
+            <div class="toolbar-group">
+                <button type="button" class="btn sharh-only" id="btnToc" onclick="toggleToc()">فهرس الرسالة ☰</button>
+                <div class="theme-switcher" role="group" aria-label="وضع العرض">
+                    <button type="button" class="theme-btn active" id="btnMatnOnly" onclick="setMode('matn')" title="عرض متن الرسالة مكتملًا ومتصلًا دون شروح أو صناديق">المتن</button>
+                    <button type="button" class="theme-btn" id="btnMatnSharh" onclick="setMode('sharh')" title="عرض المتن مع الشرح التوضيحي ووسائل التعليم والتلخيص">المتن والشرح</button>
+                </div>
+                <div class="theme-switcher" role="group" aria-label="أوضاع القراءة">
+                    <button type="button" class="theme-btn" data-theme-choice="light" onclick="setTheme('light')">نهاري ☀</button>
+                    <button type="button" class="theme-btn active" data-theme-choice="sepia" onclick="setTheme('sepia')">ورقي 📜</button>
+                    <button type="button" class="theme-btn" data-theme-choice="dark" onclick="setTheme('dark')">ليلي ☾</button>
+                </div>
+            </div>
+            <div class="toolbar-group">
+                <button type="button" class="btn" onclick="changeFontSize(-1)" title="تصغير الخط">A-</button>
+                <span class="font-indicator" id="fontIndicator">٢٠</span>
+                <button type="button" class="btn" onclick="changeFontSize(1)" title="تكبير الخط">A+</button>
+                <button type="button" class="btn" id="btnLineHeight" onclick="cycleLineHeight()" title="تبديل تباعد الأسطر">التباعد: مريح</button>
+                <button type="button" class="btn" id="btnWidth" onclick="cycleWidth()" title="تبديل عرض العمود">العرض: عريض</button>
+                <button type="button" class="btn" onclick="window.print()">طباعة / PDF</button>
+            </div>
+        </div>
+
+        <div class="location-strip sharh-only">
+            <div class="location-current">
+                <span class="location-dot"></span>
+                <span>الموضع الحالي:</span>
+                <span class="location-label" id="currentLocationLabel">مُستهلّ الرسالة</span>
+            </div>
+        </div>
+
+        <nav class="toc-panel sharh-only" id="tocPanel" aria-label="فهرس محتويات الرسالة والشرح">
+            <div class="toc-header-row">
+                <span class="toc-title">فهرس محتويات الرسالة والشرح</span>
+                <button type="button" class="btn" onclick="toggleToc()">إغلاق ✕</button>
+            </div>
+            <ul class="toc-tree">
+                <li class="toc-l1">
+                    <a href="#sec-1" onclick="closeTocOnSelect()">أوّلًا: الفاتحة ومقدّمة الرسالة</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-1-1" onclick="closeTocOnSelect()">١. فاتحة الرسالة ومصطلحاتها التمهيديّة</a></li>
+                        <li class="toc-l2"><a href="#sec-1-2" onclick="closeTocOnSelect()">٢. المقدّمة: طريقتا وضع اللفظ للشخص المعيّن</a></li>
+                        <li class="toc-l2"><a href="#sec-1-3" onclick="closeTocOnSelect()">٣. تنبيه في لزوم القرينة المعيّنة</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-2" onclick="closeTocOnSelect()">ثانيًا: التقسيم</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-2-1" onclick="closeTocOnSelect()">١. القسم الأوّل: اللفظ ذو المدلول الكلّيّ</a></li>
+                        <li class="toc-l2"><a href="#sec-2-2" onclick="closeTocOnSelect()">٢. القسم الثاني: اللفظ ذو المدلول المشخّص</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-3" onclick="closeTocOnSelect()">ثالثًا: الخاتمة (التنبيهات الاثنا عشر)</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-3-1" onclick="closeTocOnSelect()">١. التنبيه الأوّل: اسميّة الضمير والإشارة والموصول</a></li>
+                        <li class="toc-l2"><a href="#sec-3-2" onclick="closeTocOnSelect()">٢. التنبيه الثاني: عدم إفادة الإشارة العقليّة للتشخّص</a></li>
+                        <li class="toc-l2"><a href="#sec-3-3" onclick="closeTocOnSelect()">٣. التنبيه الثالث: الفرق بين العَلَم والمُضمر والردّ على منقِصي الجزئي</a></li>
+                        <li class="toc-l2"><a href="#sec-3-4" onclick="closeTocOnSelect()">٤. التنبيه الرابع: تحقيق معنى الحرف ومقابلتُه بالاسم والفعل</a></li>
+                        <li class="toc-l2"><a href="#sec-4-1" onclick="closeTocOnSelect()">٥. التنبيه الخامس: خروج اسم الفاعل «ضاربًا» عن حدّ الفعل</a></li>
+                        <li class="toc-l2"><a href="#sec-4-2" onclick="closeTocOnSelect()">٦. التنبيه السادس: الفرق بين اسم الجنس وعَلَم الجنس</a></li>
+                        <li class="toc-l2"><a href="#sec-4-3" onclick="closeTocOnSelect()">٧. التنبيه السابع: الموصول عكس الحرف</a></li>
+                        <li class="toc-l2"><a href="#sec-4-4" onclick="closeTocOnSelect()">٨. التنبيه الثامن: اشتراك الفعل والحرف في امتناع الإخبار عنهما</a></li>
+                        <li class="toc-l2"><a href="#sec-5-1" onclick="closeTocOnSelect()">٩. التنبيه التاسع: سرّ جواز الإخبار بالفعل دون الحرف</a></li>
+                        <li class="toc-l2"><a href="#sec-5-2" onclick="closeTocOnSelect()">١٠. التنبيه العاشر: النظر في ضمير الغائب وكلّيّته</a></li>
+                        <li class="toc-l2"><a href="#sec-5-3" onclick="closeTocOnSelect()">١١. التنبيه الحادي عشر: كلّيّة «ذو» و«فوق» رغم الإضافة</a></li>
+                        <li class="toc-l2"><a href="#sec-5-4" onclick="closeTocOnSelect()">١٢. التنبيه الثاني عشر: تعاور الألفاظ لا يغيّر حكم الوضع</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-6" onclick="closeTocOnSelect()">رابعًا: الجدول التلخيصيّ الموجز (خلاصة الأساسيّات)</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <main id="mainContent">
+        <div class="resume-banner no-print" id="resumeBanner">
+            <div class="resume-info">توقفتَ في قراءتك السابقة عند: <strong id="resumeLabel">—</strong></div>
+            <div class="resume-actions">
+                <button type="button" class="btn active" onclick="resumeReading()">متابعة القراءة ↵</button>
+                <button type="button" class="btn" onclick="dismissResume()" title="إخفاء">✕</button>
+            </div>
+        </div>
+
+        <div class="basmala-wrap">
+            <p class="matn-basmala">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</p>
+            <svg class="ornament-svg" width="220" height="14" viewBox="0 0 220 14" aria-hidden="true">
+                <line x1="0" y1="7" x2="88" y2="7" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"/>
+                <path d="M110 2 L115 7 L110 12 L105 7 Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                <circle cx="96" cy="7" r="1.5" fill="currentColor"/>
+                <circle cx="124" cy="7" r="1.5" fill="currentColor"/>
+                <line x1="132" y1="7" x2="220" y2="7" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"/>
+            </svg>
+        </div>
+
+
+<!-- القسم الأول -->
+        <section>
+            <div class="section-head-wrap sharh-only">
+                <h2 class="matn-section" id="sec-1" data-section="أوّلًا: الفاتحة ومقدّمة الرسالة">أوّلًا: الفاتحة ومقدّمة الرسالة</h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <div class="callout callout-navy sharh-only">
+                <span class="callout-title">فوائد علميّة مستخلصة من خُطبة الشارح وحواشيها</span>
+                <ul class="content-list">
+                    <li><strong>الوضع الشخصيّ والنوعيّ وأصل الواضع:</strong>
+                        <ul>
+                            <li>المركّبُ موضوعٌ وضعًا نوعيًّا على الراجح، والمباني وضعًا شخصيًّا.</li>
+                            <li>وتخصيصُ الإنسان بمعرفة الأوضاع (مقابل الحيوانات العُجم لا الملائكة والجنّ) لا يستلزم القول المرجوح بأنّ الواضع غير الله تعالى.</li>
+                        </ul>
+                    </li>
+                    <li><strong>الحقّ والصدق:</strong> <strong>الحقّ</strong> مطابقة النسبة الخارجيّة للنسبة الكلاميّة، وعكسه <strong>الصدق</strong> (مطابقة الكلاميّة للخارجيّة).</li>
+                    <li><strong>الرسالة والمختصر والكتاب:</strong> بينها العموم والخصوص المطلق (الرسالة لمسائل قليلة من فنّ واحد، والمختصر من فنّ أو فنون، والكتاب لقليلة أو كثيرة من فنّ أو فنون).</li>
+                    <li><strong>التحقيق والتدقيق:</strong> <strong>التحقيق</strong>: ذكر الشيء على الوجه الحقّ أو إثباته بالدليل؛ و<strong>التدقيق</strong>: ذكر المسائل الدقيقة أو إثبات دليل المسألة بدليل آخر ينتهي إلى الضرورة.</li>
+                </ul>
+            </div>
+
+            <h3 class="matn-subsection sharh-only" id="sec-1-1" data-section="١. فاتحة الرسالة ومصطلحاتها التمهيديّة">١. فاتحة الرسالة ومصطلحاتها التمهيديّة</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span>هَذِهِ فَائِدَةٌ تَشْتَمِلُ عَلَى: مُقَدِّمَةٍ، وَتَقْسِيمٍ، وَخَاتِمَةٍ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <ul class="content-list sharh-only">
+                <li><strong>المُشار إليه بـ«هذه»:</strong> العباراتُ الذهنيّةُ (الكلامُ النفسيّ أو الألفاظ الذهنيّةُ المعينة) التي أراد المصنّف كتابتَها (أي كتابةَ دالّها وهو النقوشُ بواسطة الألفاظ الخارجيّة) وبيانَ أجزائها؛ وقد جعل الفوائدَ كالشيء الواحد لقرب تناولها وشدّة ارتباطها.</li>
+                <li>ولمّا كان اسم الإشارة «هذه» موضوعًا للمشاهد المحسوس، نزّل العبارات الذهنيّة منزلة المحسوس <span class="term-classical">بجامع الحضور والتمكّن</span> في كلّ منهما.</li>
+                <li>وقوله: «تشتمل» اشتمال الكلّ على الأجزاء (وهي خبرٌ بعد خبرٍ أو حال أو صفة)، وأمّا زيادة «وتنبيه» في بعض النسخ فسهوٌ من الكاتب لأن التنبيه جزءٌ من المقدّمة (بقياس من الشكل الأوّل).</li>
+                <li><strong>وجه صحّة الإخبار بالفائدة عن العبارات الذهنيّة:</strong> حملُ «فائدة» على العبارات الذهنيّة حقيقةٌ عقليّة:
+                    <ul>
+                        <li>أمّا في اللغة: فلأنّ الألفاظ الذهنيّة علمٌ محصّلٌ (بناءً على تعريف المناطقة للعلم بالصورة الحاصلة في الذهن).</li>
+                        <li>وأمّا في العرف: فلأنّها مصلحةٌ مترتّبةٌ على تصحيح حروفها في الحافظة وإخراجها إلى القوّة العاقلة ثمّ إلى الخارج.</li>
+                    </ul>
+                </li>
+                <li>ويجوز أن يكون مجازًا في الإسناد باعتبار أنّ لتلك العبارات مدخلًا في حصول الفائدة (المعاني).</li>
+                <li>وفي اشتقاق «الفائدة» إشارةٌ إلى مذهبي البصريّين (من المصدر) والكوفيّين (من الفعل)، وهي الآن اسمٌ جامدٌ علمًا على العبارات الذهنيّة.</li>
+            </ul>
+
+            <div class="visual-grid sharh-only" aria-label="الغاية والغرض والفائدة ووجه ترتيب الأجزاء">
+                <div class="v-card accent-gold">
+                    <span class="v-tag">المصلحة المترتّبة على الفعل</span>
+                    <span class="v-title">الفائدة والغاية والغرض</span>
+                    <div class="v-body">
+                        <ul class="content-list">
+                            <li><strong>الفائدة لغةً:</strong> ما حصّلته من علمٍ أو مال.</li>
+                            <li><strong>وعرفًا:</strong> المصلحة من حيث هي ثمرة الفعل.</li>
+                            <li><strong>وهي:</strong>
+                                <ul>
+                                    <li>من حيث كونها طرف الفعل: <strong>غاية</strong>.</li>
+                                    <li>ومن حيث طلب الفاعل لها: <strong>غرض</strong>.</li>
+                                    <li>ومن حيث بعثها للفاعل (والمعلول هو التوجّه الاختياريّ للفعل): <strong>علّة غائيّة</strong>.</li>
+                                </ul>
+                            </li>
+                            <li>والأولان متساويان (لتلازم حيثيّتيهما) وكذا الأخيران، والأولان أعمّ مطلقًا من الأخيرين (كمن يحفر للماء فيجد كنزًا).</li>
+                            <li>وعلاقات المفاهيم أربع: الترادف، التساوي، العموم المطلق، والعموم من وجه.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="v-card">
+                    <span class="v-tag">الفارق بالتباين</span>
+                    <span class="v-title">المقدّمة (علمًا وكتابًا)</span>
+                    <div class="v-body">
+                        <ul class="content-list">
+                            <li>مأخوذةٌ من قدّم اللازم (فتُكسر دالها فقط) أو المتعدّي (فيجوز الكسر والفتح، والفتح قليلٌ لإيهامه عدم استحقاق التقدّم بالذات).</li>
+                            <li><strong>مقدّمة العلم:</strong> معانٍ يتوقّف عليها الشروع في العلم.</li>
+                            <li><strong>ومقدّمة الكتاب:</strong> ألفاظٌ قُدّمت أمام المقصود لانتفاعٍ بها فيه.</li>
+                            <li>والنسبة بينهما <strong>التباين</strong>؛ لأن الأولى معانٍ والأخرى ألفاظ، وإطلاقها على هذه المقدّمة مجازٌ من إطلاق الكلّيّ على جزئيّه أو المدلول على دالّه.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="v-card accent-teal">
+                    <span class="v-tag">حصر أجزاء الرسالة</span>
+                    <span class="v-title">وجه ترتيب الأركان الثلاثة</span>
+                    <div class="v-body">
+                        <ul class="content-list">
+                            <li>ما يُذكر في الرسالة:</li>
+                            <li>إمّا لإفادة المقصود وهو <strong>التقسيم</strong> (بيان أوضاع الموصولات والإشارة والضمائر والحروف والفعل).</li>
+                            <li>وإمّا لما يتعلّق به:
+                                <ul>
+                                    <li>فإن أعان السابقُ على الشروع ببصيرةٍ فهو <strong>المقدّمة</strong> (تعين في التقسيم بالذات وفي الخاتمة بالواسطة).</li>
+                                    <li>وإن أكمل اللاحقُ السابقَ ووضّحه فهو <strong>الخاتمة</strong>.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <p class="matn-heading matn-only-item">المُقَدِّمَةُ</p>
+            <h3 class="matn-subsection sharh-only" id="sec-1-2" data-section="٢. المقدّمة: طريقتا وضع اللفظ للشخص المعيّن">٢. المقدّمة: طريقتا وضع اللفظ للشخص المعيّن</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span>اللَّفْظُ: قَدْ يُوضَعُ لِشَخْصٍ بِعَيْنِهِ.</p>
+                <p>وَقَدْ يُوضَعُ لَهُ بِاعْتِبَارِ أَمْرٍ عَامٍّ، وَذَلِكَ بِأَنْ يُتَعَقَّلَ أَمْرٌ مُشْتَرَكٌ بَيْنَ مُشَخَّصَاتٍ، ثُمَّ يُقَالُ: هَذَا اللَّفْظُ مَوْضُوعٌ لِكُلِّ وَاحِدٍ مِن هَذِهِ المُشَخَّصَاتِ بِخُصُوصِهِ، بِحَيْثُ لَا يُفَادُ وَلَا يُفْهَمُ مِنْهُ إِلَّا وَاحِدٌ بِخُصُوصِهِ، دُونَ القَدْرِ المُشْتَرَكِ.</p>
+                <p>فَتَعَقُّلُ ذَلِكَ الأَمْرِ المُشْتَرَكِ آلَةٌ لِلوَضْعِ، لَا أَنَّهُ المَوْضُوعُ لَهُ؛ فَالوَضْعُ: كُلِّيٌّ، وَالمَوْضُوعُ لَهُ: مُشَخَّصٌ، وَذَلِكَ: مِثْلُ اسْمِ الإِشَارَةِ، نَحْوُ: (هَذَا).</p>
+                <p>فَإِنَّ (هَذَا) مَثَلًا مَوْضُوعٌ، وَمُسَمَّاهُ: المُشَارُ إِلَيْهِ المُشَخَّصُ، بِحَيْثُ لَا يَقْبَلُ الشَّرِكَةَ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <p class="sharh-only"><strong>ضبط عنوان «المقدّمة»:</strong> مبتدأٌ خبره محذوفٌ (هذه التي تشرع فيها) أو بالعكس، ولا يُجعل ما بعدها إلى «التقسيم» خبرًا عنها لأنّها ترجمةٌ مقطوعةٌ عمّا بعدها ولئلا يسأم القارئ انتظار تمام الفائدة.</p>
+
+            <div class="callout callout-navy sharh-only">
+                <span class="callout-title">ضبط مصطلحَي «اللفظ» و«الوضع» من الشرح والحواشي</span>
+                <ul class="content-list">
+                    <li><strong>اللفظ:</strong>
+                        <ul>
+                            <li>لغةً: الرمي.</li>
+                            <li>وفي عرف اللغة: الصوت الصادر من الفم المعتمد على المخرج (فلا يُقال لفظة الله، بل كلمة الله، وقد ورد الإذن الشرعيّ بإسنادها إليه دفعًا للإيهام).</li>
+                            <li>وفي <strong>اصطلاح النحاة</strong> (وهو أعمّ مطلقًا والمراد هنا): ما من شأنه أن يصدر من الفم أو تجري عليه أحكام اللفظ كالعطف والإبدال، فتدخل كلمات الله تعالى والضمائر المستترة وجوبًا وجوازًا.</li>
+                            <li>و«أل» فيه للعهد الذهنيّ أو الخارجيّ (حصّة الموضوع) لا للاستغراق (لئلا يدخل المهمل) ولا للجنس (لئلا يكون جنس اللفظ موضوعًا له لا موضوعًا)؛ وحُمل «يُوضع» على العدول من الماضي إلى المضارع لاستحضار الصورة لغرابتها أو لتأخّر الوضع عن اللفظ ذاتًا.</li>
+                        </ul>
+                    </li>
+                    <li><strong>الوضع:</strong>
+                        <ul>
+                            <li>لغةً: جعل الشيء في موضع، واصطلاحًا: تعيين الشيء بإزاء المعنى للدلالة عليه (بنفسه على القول بعدم وضع المجاز).</li>
+                            <li>ووصفُه بالعموم أو الخصوص باعتبار <span class="term-classical">آلة الوضع</span> (متعلّق التصوّر) أو المعنى الموضوع له، لا باعتبار فعل الواضع فإنّه خاصّ دائمًا.</li>
+                            <li>ووصفُ المعنى بالكلّيّة والجزئيّة حقيقة، وبالعموم والخصوص مجازٌ (وعكسه في اللفظ).</li>
+                            <li>وإنّما عبّر في المتن بـ«ثمّ يُقال» لأنّ التعيين يظهر بالقول غالبًا (وقد يظهر بالكتابة أو الإشارة ندرةً).</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <p class="sharh-only"><strong>تقرير القسمة العقليّة للوضع:</strong> تنقسم احتمالات الوضع والموضوع له ابتداءً إلى أربعة أقسام (وبالنظر إلى التقسيم الخارجيّ ثلاثة فقط)، اقتصر المصنّف على الأوّلين منها؛ لأنّ الرابع محال، ولظهور الثالث (لاتّحاد الوضع والموضوع له في الكلّيّة) وعدم تعلّق غرضه به في المقصود الأصليّ (إذ لا خلاف بين العضد والسعد في المصدر والمشتقّ والفعل والعلمين واسم الجنس):</p>
+
+            <div class="visual-grid sharh-only" aria-label="الأقسام الأربعة العقليّة للوضع">
+                <div class="v-card">
+                    <span class="v-tag">١. خاصّ ← لخاصّ</span>
+                    <span class="v-title">الوضع الخاصّ والموضوع له الخاصّ</span>
+                    <p class="v-body">أن تتصوّر ذات <span class="example">زيد</span> بخصوصه (ملتبسًا بأمره الخاصّ) وتضع لفظ «زيد» بإزائه. فآلة الوضع هنا التعقّل بالخصوص.</p>
+                </div>
+                <div class="v-card accent-gold">
+                    <span class="v-tag">٢. عامّ ← لخاصّ (مقصد المقدّمة)</span>
+                    <span class="v-title">الوضع العامّ والموضوع له الخاصّ</span>
+                    <p class="v-body">لتعذّر استحضار الأفراد الكثيرة بذاتها، تتصوّر أمرًا عامًّا مشتركًا (اشتراكًا معنويًّا) <span class="term-classical">آلةً ومرآةً</span> لملاحظتها—سواء كان ذاتيًّا كالابتداء في الحروف أو عارضًا كالمشار إليه المفرد المذكّر في <span class="example">«هذا»</span>—كحكمك على «كلّ روميّ» بأنّه أبيض، ثم تضع اللفظ لكلّ فردٍ بخصوصه لا للقدر المشترك (فالوضع هنا عامّ باعتبار الآلة).</p>
+                </div>
+                <div class="v-card accent-teal">
+                    <span class="v-tag">٣. عامّ ← لعامّ</span>
+                    <span class="v-title">الوضع العامّ والموضوع له العامّ</span>
+                    <p class="v-body">تتصوّر معنى كلّيًّا كـ«الحيوان الناطق» وتضع لفظ <span class="example">«الإنسان»</span> بإزائه نفسه على عمومه (فالوضع عامّ باعتبار الآلة والموضوع له).</p>
+                </div>
+                <div class="v-card accent-red">
+                    <span class="v-tag">٤. خاصّ ← لعامّ (ممتنعٌ عقلًا)</span>
+                    <span class="v-title">الوضع الخاصّ والموضوع له العامّ</span>
+                    <p class="v-body"><span class="example-bad">محالٌ</span>؛ لأنّ الخصوصيّات لا تكون مرآة لملاحظة كلّيّاتها الممتدّة، كمن ينظر من <strong>ثقبٍ في حائطٍ</strong> إلى حائطٍ آخر ممتدٍّ من المشرق إلى المغرب، فلا يرى منه إلا ما حاذى الثقب فقط.</p>
+                </div>
+            </div>
+
+            <div class="callout callout-gold sharh-only">
+                <span class="callout-title">تحقيق خلافيّ ومباحث لفظيّة ونحويّة في المتن</span>
+                <ul class="content-list">
+                    <li><strong>شبهة التفتازاني والجواب عنها:</strong> ذهب السعد التفتازاني إلى أن الموضوع له في نحو «هذا» والضمائر والموصولات هو نفس الأمر العامّ، ولكن اشترط الواضع استعماله في الجزئيّ، زاعمًا أنّ الوضع لكلّ فرد يلزم منه تعدّد الوضع أو الترجيح بلا مرجّح. وأجاب الجمهور بالتزام الوضع لكلّ فرد مع وحدة الوضع؛ لأنّ <span class="term-classical">ملاحظة الواضع للأمر الكلّيّ الصادق على الجميع</span> تكفي في وحدة الوضع.</li>
+                    <li><strong>ملحوظات لفظيّة ونحويّة في المتن:</strong>
+                        <ul>
+                            <li>قوله «بعينه» إمّا صفةٌ كاشفة لـ«شخص»، أو في مقابلة «باعتبار أمرٍ عامّ».</li>
+                            <li>وقوله «دون القدر المشترك» حالٌ (أي: متجاوزًا القدر المشترك)، فلا يُفاد القدر المشترك بالوضع (وإن فُهم أحيانًا مجازًا، كما في إشارة المصنّف نفسه بـ«وذلك مثل اسم الإشارة» إلى الأمر العامّ استعارةً لكمال التميّز).</li>
+                            <li>وقوله «فتعقّلُ ذلك الأمر... لا أنّه الموضوع له»: إن قُرئ «تعقّلُ» مصدرًا عُطف «لا أنّه» على الخبر بتقدير اللام (لأجل كونه آلة)، وإن قُرئ مضارعًا مجهولًا فـ«آلةً» حالٌ و«لا أنّه» معطوفٌ عليه بلا تقدير.</li>
+                            <li>و«موضوعُه» في نسخة بإضافة الضمير على أنّه من قبيل الأسماء و«مسمّاه» حينئذٍ بيانٌ له، وفي أخرى بتاء التأنيث «موضوعةٌ» خبرًا لـ«هذا» بتأويل الكلمة.</li>
+                            <li>و«المشخّص» صفة لكلّ واحد من الأفراد لا لمفهوم «المشار إليه» الكلّيّ.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <p class="matn-heading matn-only-item">تَنْبِيهٌ</p>
+            <h3 class="matn-subsection sharh-only" id="sec-1-3" data-section="٣. تنبيه في لزوم القرينة المعيّنة">٣. تنبيه في لزوم القرينة المعيّنة</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span>مَا هُوَ مِن هَذَا القَبِيلِ لَا يُفِيدُ التَّشَخُّصَ إِلَّا بِقَرِينَةٍ مُعَيَّنَةٍ؛ لِاسْتِوَاءِ نِسْبَةِ الوَضْعِ إِلَى المُسَمَّيَاتِ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <ul class="content-list sharh-only">
+                <li><strong>«التنبيه»</strong> يُطلق على موضعين: ما كان حكمه بديهيًّا أوّليًّا (أيّ الذي يكفي تصوّر طرفيه مع النسبة في الجزم، فهو خاصّ بالتصديقات مقابل مطلق الضروريّ)، أو ما عُلم التزامًا ممّا سبق؛ وهنا للأوّل، ذُكر في صورة الاستدلال إزالةً للخفاء.</li>
+                <li>ووجه لزوم القرينة أن طريق إفادة اللفظ لجزئيٍّ بعينه هو الوضع له، والوضع واحدٌ متساوي النسبة لجميع الأفراد المندرجة تحت العنوان العامّ، فلا بدّ من ضميمةٍ تعيّن المراد (كالإشارة الحسيّة، أو العلم بالصلة، أو المتعلّق والمجرور، أو التكلّم والخطاب وتقدّم المرجع).</li>
+            </ul>
+
+            <div class="visual-grid-2 sharh-only" aria-label="فارقان أساسيان عن المشترك والمجاز">
+                <div class="v-card">
+                    <span class="v-tag">تمييز ١</span>
+                    <span class="v-title">الفرق عن المشترك اللفظيّ</span>
+                    <p class="v-body">القبيل المذكور موضوعٌ <strong>بوضعٍ واحدٍ</strong> ويلزم تعيينُ جميع معانيه (مشخّصات)؛ أمّا المشترك اللفظيّ فـ<strong>تتعدّد أوضاعه</strong> ولا يلزم تعيين معانيه دائمًا (فقد تتعيّن كـ«زيد» المشترك، أو لا تتعيّن كـ«عين» للباصرة والجارية).</p>
+                </div>
+                <div class="v-card accent-gold">
+                    <span class="v-tag">تمييز ٢</span>
+                    <span class="v-title">الفرق عن قرينة المجاز</span>
+                    <p class="v-body">قرينة المجاز <strong>مُصحّحة للاستعمال</strong> بصرف اللفظ عن الحقيقة، وقد يُستعمل المجاز دون تعيين المراد (نحو: <span class="example">رأيتُ بحرًا ماشيًا على قدميه</span>، فإرادة العلم أو الكرم لا يتوقّف عليها المجاز)؛ أمّا هنا فالقرينة <strong>مُعيّنة للمراد</strong> لدفع مزاحمة المعاني الحقيقيّة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- القسم الثاني -->
+        <section>
+            <div class="section-head-wrap sharh-only">
+                <h2 class="matn-section" id="sec-2" data-section="ثانيًا: التقسيم">ثانيًا: التقسيم</h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <ul class="content-list sharh-only">
+                <li><strong>معنى التقسيم وحقيقته:</strong> تقسيم الكلّيّ إلى جزئياته (بصحّة حمل المقسم على الأقسام، مقابل تقسيم الكلّ إلى أجزائه) ضمُّ قيدين أو أكثر إلى عامّ.</li>
+                <li>وهو إمّا <strong>حقيقيّ</strong> لتنافي القيود وعلامته عدم صحّة حمل بعض الأقسام على بعض (وهو المتبادر هنا، ولا ينتقض بنحو <span class="example">تَغْلِبَ ويَزِيدَ</span> لأنّهما منقولان عن الفعلية إلى الاسمية فلا تجتمع العلميّة والفعلية)، وإمّا <strong>اعتباريّ</strong> لتخالف القيود فقط مع صحّة الحمل.</li>
+            </ul>
+
+            <div class="step-strip sharh-only" aria-label="مراتب المعنى الخمس بالاعتبار">
+                <div class="step-box"><strong>١. معنى / معلوم</strong><span>من حيث حصوله في العقل</span></div>
+                <div class="step-box"><strong>٢. مفهوم</strong><span>من حيث انفهامه مطلقًا</span></div>
+                <div class="step-box"><strong>٣. مدلول</strong><span>من حيث انفهامه بالدالّ</span></div>
+                <div class="step-box"><strong>٤. موضوع له</strong><span>من حيث وضع اللفظ بإزائه</span></div>
+                <div class="step-box"><strong>٥. إفادة معنى</strong><span>من حيث القصد إليه من اللفظ</span></div>
+            </div>
+
+            <ul class="content-list sharh-only">
+                <li><strong>ضبط المشخّص:</strong> «المشخّص» (الجزئيّ الحقيقيّ، لا الإضافي الذي قد يكون كلّيًّا كالإنسان) ما يمتنع من <em>فرض</em> (فرضٍ انتزاعيّ لا اختراعيّ) صدقه وحمله على متعدّد؛ وعدل المصنّف عن «الجزئيّ» إلى «المشخّص» ليشمل التشخّص الشخصيّ كـ<span class="example">زيد</span> والنوعيّ كـ<span class="example">أُسامة</span>.</li>
+                <li><strong>ضبط الكلّيّ:</strong> «الكلّيّ» ما لا يمتنع ذلك فيه، سواء كان ممتنعًا كشريك الباري، أو ممكنًا كالعنقاء، أو واحدًا كالواجب، أو متعدّدًا محصورًا أو غير محصور، وسواء كان كلّيًّا منطقيًّا أو صنفًا كرجل وامرأة (ولا علاقة للكلّيّة والجزئيّة هنا بمفهوم النكرة والمعرفة عند النحويّين).</li>
+            </ul>
+
+            <p class="matn-heading matn-only-item">التَّقْسِيمُ</p>
+            <h3 class="matn-subsection sharh-only" id="sec-2-1" data-section="١. القسم الأوّل: اللفظ ذو المدلول الكلّيّ">١. القسم الأوّل: اللفظ ذو المدلول الكلّيّ</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span>اللَّفْظُ مَدْلُولُهُ: إِمَّا كُلِّيٌّ أَوْ مُشَخَّصٌ.</p>
+                <p>وَالأَوَّلُ: إِمَّا ذَاتٌ، وَهُوَ اسْمُ الجِنْسِ كـ(رَجُلٍ)، أَوْ حَدَثٌ، وَهُوَ المَصْدَرُ، أَوْ نِسْبَةٌ بَيْنَهُمَا؛ وَذَلِكَ: إِمَّا أَنْ تُعْتَبَرَ مِن طَرَفِ الذَّاتِ، وَهُوَ المُشْتَقُّ، أَوْ مِن طَرَفِ الحَدَثِ، وَهُوَ الفِعْلُ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <div class="callout callout-navy sharh-only">
+                <span class="callout-title">دفع اعتراضَين منطقيَّين على مطلع التقسيم</span>
+                <ul class="content-list">
+                    <li><strong>١. شبهة دخول مَوْرِد القسمة فيها:</strong>
+                        <ul>
+                            <li>قيل: مورد القسمة (اللفظ الموضوع) داخلٌ في قوله «كلّ لفظ مدلوله إمّا كلّيّ أو مشخص»، فيلزم تقسيم الشيء إلى نفسه ومقابله!</li>
+                            <li><strong>والجواب:</strong> مورد القسمة مأخوذٌ باعتبار طبيعته وحقيقته، وموضوع القسمة مأخوذٌ باعتبار أفراده، فلا يندرج فيها.</li>
+                        </ul>
+                    </li>
+                    <li><strong>٢. شبهة قياس المساواة:</strong>
+                        <ul>
+                            <li>قيل: الانقسام لازمٌ للمقسم، والمقسم لازمٌ للأقسام، ولازم اللازم لازمٌ، فيلزم انقسام كلّ قسم إلى نفسه ومقابله!</li>
+                            <li><strong>والجواب:</strong> جهة اللزوم مختلفة؛ فالانقسام لازم للمقسم بوجوده الذهنيّ، والمقسم لازم للأقسام بحصوله العينيّ، ولازم الشيء باعتبارٍ لا يلزم لملزومه باعتبارٍ آخر (كـ«الكليّة» اللازمة لمفهوم «الحيوان» اللازم لـ«زيد»).</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <ul class="content-list sharh-only">
+                <li>قوله «والأوّل إمّا ذات...» على تقدير «مدلوله»، أو على المجاز بإطلاق المدلول على الدالّ؛ وقد أعاد الشارح في إجماله حرف «إلى» قبل المشتقّ والفعل إشارةً إلى بساطة مدلول الأوّلين وتركّب الأخيرين.</li>
+                <li>وانقسامُ الكلّيّ إلى هذه الأربعة <strong>استقرائيّ لا عقليّ</strong> يرجع إلى ثلاثة تقسيمات ثنائيّة (ولذا لا يضرّ إرسال القسم الأخير عن التفصيل، ولا يمنع الانحصار انقسام بعضها إلى أقسام ثانويّة).</li>
+                <li>وقد أخرج المصنّف «المصدر» عن اسم الجنس ليبني عليه تقسيم الفعل والمشتقّ، وأطلق «النسبة» على المركّب من الطرفين والنسبة إطلاقًا للسبب على المسبّب (والمراد بالذات في الفعل ما يشمل الزمن).</li>
+            </ul>
+
+            <figure class="sharh-only wadh-tree"><figcaption>أقسام المدلول الكلّيّ الأربعة</figcaption>
+            <ul>
+                <li><strong>١. الذات (اسم الجنس) كـ«رَجُل» و«أَسَد»:</strong> غيرُ حدثٍ وحدَه (أي: ما لا يكون حدثًا ولا مركّبًا منه ومن غيره منسوبًا أحدهما للآخر، فقيد «وحده» للنفي لا للمنفيّ)؛ فيدخل فيه نحو <span class="example">السَّواد والبياض</span> ونحو <span class="example">الجِيد والمِنوال</span>. (و«رجل» باعتبار وضعه للماهيّة اسم جنس، وباعتبار الفرد المنتشر نكرة).</li>
+                <li><strong>٢. الحدث (المصدر) كـ«الضَّرْب» و«القَتْل»:</strong> أمرٌ قائم بغيره (أي متعلّق به باختصاص الناعت بالمنعوت وتبعيّته له في الإشارة الحسيّة في الماديّات أو العقليّة في المجرّدات)، يُعبّر عنه بالفارسية بما آخره دالّ ونون أو تاء ونون (فخرج السواد والبياض والجيد والمنوال).</li>
+                <li><strong>٣. النسبة من طرف الذات (المشتقّ):</strong> تُلاحظ الذاتُ أوّلًا ثم يُنسَب لها الحدث، ويشمل سبعةً: اسم الفاعل (الحدوث)، الصفة المشبّهة (الثبوت)، اسم المفعول (وقوع الحدث عليه)، اسم التفضيل (الزيادة على غيره)، واسم الآلة والظرفان (المكان والزمان) على قولٍ بأنّ المشتقّ ما دلّ على ذات وحدث مطلقًا، لا على ذات متّصفة بالحدث.</li>
+                <li><strong>٤. النسبة من طرف الحدث (الفعل):</strong> يُلاحظ الحدث أوّلًا ثم يُنسَب للذات في زمانٍ معيّن؛ وينقسم بالزمان إلى الماضي والحال والمستقبل، وبالطلب إلى الأمر وغيره.</li>
+            </ul></figure>
+
+            <h3 class="matn-subsection sharh-only" id="sec-2-2" data-section="٢. القسم الثاني: اللفظ ذو المدلول المشخّص">٢. القسم الثاني: اللفظ ذو المدلول المشخّص</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span>وَالثَّانِي: فَالوَضْعُ: إِمَّا مُشَخَّصٌ أَيْضًا، أَوْ كُلِّيٌّ.</p>
+                <p>وَالأَوَّلُ: العَلَمُ.</p>
+                <p>وَالثَّانِي: مَدْلُولُهُ: إِمَّا أَنْ يَكُونَ مَعنًى فِي غَيْرِهِ يَتَعَيَّنُ بِانْضِمَامِ ذَلِكَ الغَيْرِ إِلَيْهِ، وَهُوَ الحَرْفُ، كـ(مِن)، أَوْ: لَا يَكُونُ كَذَلِكَ؛ فَالْقَرِينَةُ: إِنْ كَانَتْ فِي الخِطَابِ فَالضَّمِيرُ، وَإِنْ كَانَتْ فِي غَيْرِهِ: فَإِمَّا حِسِّيَّةٌ، وَهُوَ اسْمُ الإِشَارَةِ، أَوْ عَقْلِيَّةٌ، وَهُوَ المَوْصُولُ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <figure class="sharh-only wadh-tree"><figcaption>أقسام المدلول المشخّص (وعلَم الشخص مقابل الأربعة)</figcaption>
+            <ul>
+                <li><strong>وضعٌ خاصٌّ وموضوعٌ له خاصّ:</strong> <strong>العَلَم الشخصيّ</strong> كـ<span class="example">«زيد»</span>. (وخَرَجَ عَلَمُ الجنس لأنّ معناه كلّيّ أو مشخّص ذهنيًّا).</li>
+                <li><strong>وضعٌ عامٌّ وموضوعٌ له خاصّ</strong> (وخالف السعد فزعم أن الأربعة موضوعة للكلّيّ، وهي مع ذلك معارف وضعًا واستعمالًا بخلاف «ذو» النكرة):
+                    <ul>
+                        <li><strong>معنًى في غيره لا يتحصّل في الذهن ولا الخارج بنفسه:</strong> <strong>الحرف</strong> كـ<span class="example">«مِن، إلى»</span> في <span class="example">«سرتُ من البصرة إلى الكوفة»</span> (الابتداء الجزئيّ المربوط بالمتعلّقين).</li>
+                        <li><strong>معنًى مستقلٌّ متحصلٌ في نفسه</strong> (يتعيّن بالقرينة):
+                            <ul>
+                                <li>قرينة <strong>في الخطاب</strong> (توجيه الكلام إلى حاضر محقّقًا أو مقدّرًا؛ فتدخل ضمائر المتكلّم والمخاطب والغائب): <strong>الضمير</strong> كـ<span class="example">«أنا، أنتَ، هُوَ»</span>.</li>
+                                <li>قرينة <strong>حسّيّة</strong> (الإشارة بعضوٍ محسوس): <strong>اسم الإشارة</strong> كـ<span class="example">«هذا، ذلك»</span>.</li>
+                                <li>قرينة <strong>عقليّة</strong> (انتساب مضمون صلةٍ معهودٍ بينهما، لا يُعيّن إلا بانضمام انحصار خارجي): <strong>الموصول</strong> كـ<span class="example">«الذي جاء من بغداد رجل فاضل»</span>.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul></figure>
+
+            <div class="callout callout-method sharh-only">
+                <span class="callout-title">◆ شبهتان في ختام التقسيم وجوابهما من الشرح</span>
+                <ul class="content-list">
+                    <li><strong>١. استعمال بعض هذه الأقسام في الكلّيّ والجنس:</strong> مثل عود ضمير الغائب إلى كلّيّ (<span class="example">الإنسانُ أكرمتُه</span>)، والإشارة إلى الجنس (<span class="example">إنّكم لتختضبون بهذا السّواد</span>)، وإرادة الكلّيّ بالموصول (<span class="example">الذي يصدق على كثيرين مفهوم الإنسان</span>)؛ فكلّ ذلك <strong>مجازٌ</strong> بتنزيل الكلّيّ منزلة المشخّص المشاهد (وأمّا ضمير الغائب فسيأتي تحقيقه في التنبيه العاشر).</li>
+                    <li><strong>٢. النقض على حصر الأربعة:</strong> اعترض بعضهم بنحو حروف المباني (<span class="example">الألف والباء</span>)، ولفظ <span class="example">التعيّن</span>، وأسماء الكتب (<span class="example">الكافية والشافية</span>) والعلوم (<span class="example">النحو والصرف</span>). وأُجيب عن الأولين بأنّهما من الوضع العامّ للموضوع له العامّ؛ وعن أسماء الكتب والعلوم بأنّها أعلام جنسيّة (لنوع الألفاظ الذهنيّة على القول بتعدّد الشيء بتعدّد محلّه) أو شخصيّة (على عدمه).</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- القسم الثالث -->
+        <section>
+            <div class="section-head-wrap sharh-only">
+                <h2 class="matn-section" id="sec-3" data-section="ثالثًا: الخاتمة (التنبيهات الاثنا عشر)">ثالثًا: الخاتمة (التنبيهات الاثنا عشر)</h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+            <ul class="content-list sharh-only">
+                <li><strong>تصدير الخاتمة:</strong> وضعها المصنّف لبيان ما به الاشتراك وما به الامتياز بين الأقسام؛ وتقدير إعرابها نظير المقدّمة والتقسيم (مبتدأٌ خبره محذوف أو بالعكس، سواء بعطف «وتشتمل» أو بجعل «تشتمل» حالًا).</li>
+                <li>والمراد باشتمالها على التنبيهات اشتمالُ المجمَل على المفصّل إن أُريد الألفاظ، أو اشتمال الظرف على المظروف إن أُريد المعاني.</li>
+                <li>وسمّيت <strong>تنبيهاتٍ</strong> لأنّ أحكامها عُلمت ممّا تقدّم في التقسيم إجمالًا.</li>
+            </ul>
+
+            <p class="matn-heading matn-only-item">الخَاتِمَةُ</p>
+            <h3 class="matn-subsection sharh-only" id="sec-3-1" data-section="١. التنبيه الأوّل: اسميّة الضمير والإشارة والموصول">١. التنبيه الأوّل: اسميّة الضمير والإشارة والموصول</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span>تَشْتَمِلُ عَلَى تَنْبِيهَاتٍ:</p>
+                <p><span class="matn-lead">الأَوَّلُ:</span> الثَّلَاثَةُ تَشْتَرِكُ فِي أَنَّ مَدْلُولَاتِهَا لَيْسَتْ مَعَانِيَ فِي غَيْرِهَا، وَإِنْ كَانَتْ تَتَحَصَّلُ بِالغَيْرِ؛ فَهِيَ أَسْمَاءٌ، لَا حُرُوفٌ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <ul class="content-list sharh-only">
+                <li><strong>«الثلاثة»</strong> هي الضمير واسم الإشارة والموصول؛ فمعانيها (إذ الاستقلال بالمفهوميّة وصف للمعاني لا الألفاظ) <strong>بتمامها</strong> مستقلّةٌ بالمفهوميّة، ملحوظةٌ قصدًا، وصالحةٌ للحكم عليها وبها.</li>
+                <li>وقيدُ <span class="term-classical">بتمامه</span> يُخرج الفعل (لأنّ جزأه الحدث مستقلّ، أمّا تمام معناه المطابقي ففيه النسبة غير المستقلّة).</li>
+                <li>وأمّا تحصل الثلاثة بالغير فمعناه <span class="term-classical">التعيّن والتميّز عند السامع</span> لا الوجود الذهنيّ كما في الحرف.</li>
+            </ul>
+
+            <h3 class="matn-subsection sharh-only" id="sec-3-2" data-section="٢. التنبيه الثاني: عدم إفادة الإشارة العقليّة للتشخّص">٢. التنبيه الثاني: عدم إفادة الإشارة العقليّة للتشخّص</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="matn-lead">الثَّانِي:</span> الإِشَارَةُ العَقْلِيَّةُ لَا تُفِيدُ التَّشَخُّصَ، فَإِنَّ تَقْيِيدَ الكُلِّيِّ بِالكُلِّيِّ لَا يُفِيدُ الجُزْئِيَّةَ، بِخِلَافِ قَرِينَةِ الخِطَابِ وَالحِسِّ؛ فَلِذَلِكَ كَانَا جُزْئِيَّيْنِ، وَهَذَا كُلِّيًّا.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <ul class="content-list sharh-only">
+                <li>عند إطلاق <span class="example">«الذي»</span> مجرّدًا مع صلته (مثل <span class="example">«قام أبوه»</span> الدالّة على ثبوت قيام الأب لذاتٍ ما)، ينضمّ المفهوم الكلّيّ (الآلة الكليّة) إلى قيد كلّيّ (انتساب مضمون الصلة)، فلا يفهم السامع مشخّصًا بمجرّد الصلة دون قيدٍ خارجيّ كالانحصار، بخلاف قرينتي الخطاب والحسّ المانعتين للشركة مباشرةً. ومن هنا وُصف الضمير والإشارة بالجزئية، والموصول بالكلّيّة.</li>
+                <li><strong>بحث الشارح وجوابه:</strong>
+                    <ul>
+                        <li>كيف حكم هنا بكلّيّة الموصول مع إدراجه في التقسيم تحت المشخّص؟</li>
+                        <li><strong>الجواب:</strong> عدّه هنا كلّيًّا مجازًا بالنظر إلى ما يظهر للسامع من <em>مجرّد الصلة</em> مع قطع النظر عن الانحصار الخارجيّ (بخلاف الضمير والإشارة فقرينتاهما معيّنتان قطعًا؛ وفي حاشية المحقّق: الكلّيّ في مصطلح علم الوضع هنا ما لا يستقلّ وضعه بتعيين فردٍ بعينه ما لم تنضمّ قرينة كاملة للتشخّص).</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h3 class="matn-subsection sharh-only" id="sec-3-3" data-section="٣. التنبيه الثالث: الفرق بين العَلَم والمُضمر والردّ على منقِصي الجزئي">٣. التنبيه الثالث: الفرق بين العَلَم والمُضمر والردّ على منقِصي الجزئي</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span><span class="matn-lead">الثَّالِثُ:</span> عَلِمْتَ مِن هَذَا: الفَرْقَ بَيْنَ العَلَمِ وَالمُضْمَرِ، وَأَيْضًا: فَسَادَ تَقْسِيمِ الجُزْئِيِّ إِلَيْهِمَا، دُونَ اسْمِ الإِشَارَةِ؛ ظَنًّا أَنَّ ذَلِكَ مَوْضُوعٌ لِأَمْرٍ عَامٍّ يَتَعَيَّنُ بِقَرِينَةِ الإِشَارَةِ الحِسِّيَّةِ، وَمَدْلُولُ الضَّمِيرِ بِالوَضْعِ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <ul class="content-list sharh-only">
+                <li>بان ممّا تقدّم <strong>أوّلًا:</strong> الفارق بين العَلَم والمضمر (العَلَم وضعه خاصّ ومعناه مخصوص، والمضمر وضعه عامّ ومعناه متعدّد يتعيّن بالقرينة).</li>
+                <li>و<strong>ثانيًا:</strong> فساد قصر الجزئيّ عليهما دون اسم الإشارة (ودون الموصول والحرف في أصل التقسيم) بناءً على ظنّ بعضهم أنّ اسم الإشارة موضوعٌ للقدر المشترك ويتعيّن بالإشارة الحسّيّة في الاستعمال؛ والحقّ أنّ التعيّن في كليهما وضعيّ، وكلّ منهما موضوع لجزئيّاتٍ بوضعٍ عامّ.</li>
+            </ul>
+
+            <h3 class="matn-subsection sharh-only" id="sec-3-4" data-section="٤. التنبيه الرابع: تحقيق معنى الحرف ومقابلتُه بالاسم والفعل">٤. التنبيه الرابع: تحقيق معنى الحرف ومقابلتُه بالاسم والفعل</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span><span class="matn-lead">الرَّابِعُ:</span> تَبَيَّنَ لَكَ مِن هَذَا أَنَّ مَعْنَى قَوْلِ النُّحَاةِ: (إِنَّ الحَرْفَ: مَا يَدُلُّ عَلَى مَعْنًى فِي غَيْرِهِ): أَنَّهُ لَا يُسْتَقَلُّ بِالمَفْهُومِيَّةِ، بِخِلَافِ الاسْمِ وَالفِعْلِ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <div class="callout callout-gold sharh-only">
+                <span class="callout-title">تشبيه «المرآة والصورة» للشارح القوشجيّ ومحلّ النسبة</span>
+                <p>إذا نظرت في <strong>مرآةٍ</strong> وشاهدت ما ارتسم فيها من <strong>الصورة</strong>:</p>
+                <ul class="content-list">
+                    <li>فإن قصدت مشاهدة <strong>الصورة</strong>، فهي مبصَرةٌ بالذات، والمرآة آلةٌ مبصَرةٌ تبعًا لا يُحكم عليها ولا بها.</li>
+                    <li>وإن قصدت مشاهدة <strong>المرآة نفسها</strong>، صارت مبصَرةً بالذات صالحةً للحكم عليها وبها، وصارت الصورة تبعًا.</li>
+                    <li>وعلى هذا القياس: معنى <strong>«الابتداء»</strong> (أو «الأخوّة» في حاشية المحقّق) إذا لاحظه العقل قصدًا استقلّ بالمفهوميّة وصحّ الحكم عليه وبِهِ (<span class="example">الابتداءُ معنى إضافيّ</span>، <span class="example">ما يُبحث عنه معنى الابتداء</span>، <span class="example">ابتداءُ سيري من البصرة</span>)، ولزم إدراكُ متعلّقه إجمالًا بالتبع.</li>
+                    <li>وإذا لاحظه العقل تبعًا وآلةً بين الطرفين (<span class="example">سرتُ من البصرة</span>) صار معنى الحرف <span class="example">«مِن»</span> غير مستقلّ بالمفهوميّة ولا صالحٍ للحكم عليه أو به. ومثله <span class="example">نسبةُ القيام إلى زيد</span> مقابل <span class="example">قام زيدٌ</span>.</li>
+                    <li>فـ<strong>مدار الاسميّة والحرفيّة على القصديّة لا على نسبيّة المعنى</strong>؛ وبه تندفع <strong>شائبة الدّور</strong>: إذ يتوقّف وجود معنى الحرف على <em>ذات</em> المتعلّق، وتتوقّف ملاحظة <em>حال</em> المتعلّق على معنى الحرف.</li>
+                </ul>
+            </div>
+
+            <div class="visual-grid-2 sharh-only" aria-label="نقد ابن الحاجب وحال الفعل مقارنة بالاسم والحرف">
+                <div class="v-card">
+                    <span class="v-tag">مناقشة في أصل احتياج الحرف</span>
+                    <span class="v-title">نقد الشارح لابن الحاجب في «الإيضاح»</span>
+                    <p class="v-body">نقل الشارح عن ابن الحاجب صحّةَ تفسير «في نفسه» و«في غيره» بالاعتبار، ثم ردّ عليه قوله بأنّ وجوب ذكر متعلّق الحرف إنّما هو لاشتراط الواضع لا لاستحالة الفهم دونه؛ فبيّن الشارح أن الاشتراط بلا طائلٍ وأنّه تحكّم في التفرقة بين الحرف وبين الأسماء الملازمة للإضافة كـ«ذو»؛ فالصواب أن الحرف <strong>يستحيل تعقّله دون متعلّقه</strong>.</p>
+                </div>
+                <div class="v-card accent-teal">
+                    <span class="v-tag">مقارنة ثلاثيّة</span>
+                    <span class="v-title">أحوال الاسم والفعل والحرف في الاستقلال</span>
+                    <div class="v-body">
+                        <ul class="content-list">
+                            <li><strong>الاسم:</strong> مستقلّ بالمفهوميّة بتمام معناه.</li>
+                            <li><strong>الحرف:</strong> غير مستقلّ بتمام معناه (مطلقًا).</li>
+                            <li><strong>الفعل («قامَ»):</strong> تمام معناه (الحدث + النسبة الحكميّة الجزئيّة إلى فاعلٍ ما + الزمن، دون دلالةٍ على الفاعل المعيّن) <em>غير مستقلّ</em>، لكنّ جزءه (<strong>الحدث</strong>) <em>مستقلّ بالمفهوميّة</em>؛ فامتنع الحكم عليه وبلغ صلاحيّة الحكم به دون الاسم (وفي الحاشية: إن قُصد جزؤه صحّ الحكم عليه وبه معًا).</li>
+                            <li>وذكرُ الفاعل لتخصيص الحدث المنسوب، بخلاف متعلّق الحرف فتحصل به أصل معناه.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="callout callout-navy sharh-only">
+                <span class="callout-title">ثلاثة مباحث دقيقة حرّرها الشارح في آخر التنبيه الرابع</span>
+                <ul class="content-list">
+                    <li><strong>١. لمَ ضُمّت النسبة إلى الحدث لا الفاعل؟</strong> لأنّ النسبة (الثبوت) قائمةٌ بالمنسوب (الحدث) ومتعلّقة بالمنسوب إليه (الفاعل)، كالأبوّة القائمة بالأب المتعلّقة بالابن؛ والضمّ إلى ما قام به أحقّ.</li>
+                    <li><strong>٢. لمَ يُحكم على الصفة (قائم) وبها، لا على مجموع (قام زيد)؟</strong> لأن النسبة في الفعل تامّة مقصودة بالإفادة فتقوّت على الطرفين، أمّا في الصفة فنسبةٌ تقييديّة ناقصة غير مقصودة بالإفادة (وخارجة عن مدلولها الوضعيّ)، فيُلاحظ فيها الذات أو الحدث ويُحكم عليهما.</li>
+                    <li><strong>٣. كيف وقع (قام أبوه) خبرًا في «زيدٌ قام أبوه»؟</strong> المقصود الحكم بكون «زيد قائمَ الأب» (مقيدًا)، وقد جُرّدت «قام أبوه» عن إيقاع النسبة التامّة بقرينة تقدّم زيد وإيراد الضمير؛ ولذا قال النحاة: <em>«قام أبوه جملةٌ، وليس بكلام»</em>.</li>
+                </ul>
+            </div>
+
+            <div class="callout callout-method sharh-only">
+                <span class="callout-title">◆ لطيفة منهجيّة وربط مصطلحيّ: سِلك التنبيهات الأربعة الأولى</span>
+                <p>التنبيهات الأربعة الأولى هي قاعدة التأسيس لأقسام القسم الثاني:</p>
+                <ul class="content-list">
+                    <li><strong>فالأوّل:</strong> أخرج الثلاثة من الحرفيّة بضابط «الاستقلال بتمام المعنى».</li>
+                    <li><strong>والثاني:</strong> فصّل حال «الموصول» بإبطال كفاية الإشارة العقليّة.</li>
+                    <li><strong>والثالث:</strong> سوّى بين «الإشارة والضمير» في الوضع العامّ للموضوع له الخاصّ وفصلهما عن «العَلَم».</li>
+                    <li><strong>والرابع:</strong> حسم حقيقة «الحرف» بعدم الاستقلال بالمفهوميّة ومهّد بمقابلة «الفعل» للتنبيهات التالية (٥، ٨، ٩).</li>
+                </ul>
+            </div>
+
+
+            <h3 class="matn-subsection sharh-only" id="sec-4-1" data-section="٥. التنبيه الخامس: خروج اسم الفاعل «ضاربًا» عن حدّ الفعل">٥. التنبيه الخامس: خروج اسم الفاعل «ضاربًا» عن حدّ الفعل</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span><span class="matn-lead">الخَامِسُ:</span> قَدْ عَرَفْتَ مِمَّا سَبَقَ مِنَ الفَرْقِ بَيْنَ الفِعْلِ وَالمُشْتَقِّ: أَنَّ (ضَارِبًا) لَا يَرِدُ عَلَى حَدِّ الفِعْلِ؛ فَإِنَّهُ: مَا دَلَّ عَلَى حَدَثٍ وَنِسْبَةٍ إِلَى مَوْضُوعٍ مَا، وَزَمَانِهَا.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <ul class="content-list sharh-only">
+                <li>حدّ النحويون الفعل بأنّه «ما دلّ على معنى في نفسه مقترن بأحد الأزمنة الثلاثة»، فاعترض عليهم باسم الفاعل <span class="example">ضاربًا</span> (لتوهّم دلالته على الحال بالوضع).</li>
+                <li><strong>ووجه الدفع من التقسيم:</strong> أنّ الفعل موضوعٌ للحدث ونسبته إلى موضوعٍ ما وزمانها، <strong>على أن الحدث أوّل ما اعتُبر فيه</strong> (والنحويون قيّدوا الحدّ بالوضع، فدلالة ضارب على الزمان بالالتزام لا بالوضع، وكونه حقيقة في الحال معناه في الحدث الواقع في الحال لا الزمن).</li>
+                <li>أمّا <span class="example">ضارب</span> فالملحوظ أوّلًا فيه هو <strong>الذات</strong> لا الحدث. (ويحتمل عود ضمير «فإنّه» إلى ضارب فتكون «ما» نافية).</li>
+            </ul>
+
+            <h3 class="matn-subsection sharh-only" id="sec-4-2" data-section="٦. التنبيه السادس: الفرق بين اسم الجنس وعَلَم الجنس">٦. التنبيه السادس: الفرق بين اسم الجنس وعَلَم الجنس</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span><span class="matn-lead">السَّادِسُ:</span> يُعْلَمُ مِنْهُ الفَرْقُ بَيْنَ اسْمِ الجِنْسِ، وَعَلَمِ الجِنْسِ؛ فَإِنَّ عَلَمَ الجِنْسِ كـ(أُسَامَةَ) وُضِعَ بِجَوْهَرِهِ لِلْجِنْسِ المُعَيَّنِ، وَأَنَّ اسْمَ الجِنْسِ كـ(ذِئْبٍ)، وَ(أَسَدٍ) وُضِعَ لِغَيْرِ مُعَيَّنٍ، ثُمَّ جَاءَ التَّعْيِينُ مِن نَحْوِ اللَّامِ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <ul class="content-list sharh-only">
+                <li><strong>لـ«اسم الجنس» مذهبان:</strong>
+                    <ul>
+                        <li>مذهب الأكثر (كابن الحاجب والزمخشري): أنّه موضوع للماهيّة مع وحدة لا بعينها (<span class="term-classical">الفرد المنتشر</span>).</li>
+                        <li>ومذهب المصنّف في التقسيم: أنّه للماهيّة من حيث هي هي.</li>
+                    </ul>
+                </li>
+                <li>ولمّا أُهمِل ذكر عَلَم الجنس في التقسيم لشهرته، أُسنِد العلم بالفارق إليه تأويلًا.</li>
+                <li><strong>والفارق:</strong> أنّ <span class="example">أُسامة</span> وُضعت <strong>بجوهرها</strong> للماهيّة الحاضرة المعيّنة عند المخاطب (كالأعلام الشخصيّة)، فالتعيين جزء مفهومه؛ بينما <span class="example">أسد</span> و<span class="example">ذئب</span> وُضعا للماهيّة التي لم يُقصد تعيينها (وإن تعيّنت عند الواضع إذ لا يُوضع لغير متصوّر، لكنّ التعيين غير معتبر جزءًا ولا قيدًا)، ثم يطرأ التعيين من خارجٍ بنحو اللام.</li>
+                <li>(ووجّهُوا قوله «تأمّل» بالإشارة إلى أنّ الفرق هنا مذكورٌ ضمنًا لا صريحًا، أو مأخوذٌ من العلم المسبق باستعمالهما).</li>
+            </ul>
+
+            <h3 class="matn-subsection sharh-only" id="sec-4-3" data-section="٧. التنبيه السابع: الموصول عكس الحرف">٧. التنبيه السابع: الموصول عكس الحرف</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span><span class="matn-lead">السَّابِعُ:</span> المَوْصُولُ عَكْسُ الحَرْفِ، فَإِنَّ الحَرْفَ يَدُلُّ عَلَى مَعْنًى فِي غَيْرِهِ، وَتَحَصُّلُهُ وَتَعَقُّلُهُ بِمَا هُوَ مَعنًى فِيهِ، وَالمَوْصُولُ أَمْرٌ مُبْهَمٌ عِنْدَ السَّامِعِ يَتَعَيَّنُ عِنْدَهُ بِمَعْنًى فِيهِ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <p class="sharh-only">هذا الفرق يُفهم التزامًا من التنبيه الرابع:</p>
+            <ul class="content-list sharh-only">
+                <li>فـ<strong>الحرف</strong> يدلّ على معنى في غيره، وتحصّله خارجًا وتعقّله ذهنًا بذلك الغير الذي معناه فيه (توقّف وجود وتحصّل).</li>
+                <li>و<strong>الموصول</strong> أمرٌ مبهم <em>عند السامع</em> (لا عند الواضع والمتكلّم)، يتعيّن عنده بمفهوم الصلة القائم به كوصفٍ فيه (توقّف تعيينٍ وإزالة إبهام).</li>
+            </ul>
+
+            <h3 class="matn-subsection sharh-only" id="sec-4-4" data-section="٨. التنبيه الثامن: اشتراك الفعل والحرف في امتناع الإخبار عنهما">٨. التنبيه الثامن: اشتراك الفعل والحرف في امتناع الإخبار عنهما</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span><span class="matn-lead">الثَّامِنُ:</span> الفِعْلُ وَالحَرْفُ يَشْتَرِكَانِ فِي أَنَّهُمَا يَدُلَّانِ عَلَى مَعنًى بِاعْتِبَارِ كَوْنِهِ ثَابِتًا لِلْغَيْرِ، وَمِن هَذِهِ الجِهَةِ لَا يَثْبُتُ لَهُ الغَيْرُ؛ فَامْتَنَعَ الخَبَرُ عَنْهُمَا.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <p class="sharh-only">لأن صحّة الحكم على الشيء تتوقّف على ثبوته في نفسه واستقلاله بالمفهوميّة، فالحرف (بتمام معناه) والفعل (بنسبته الحكميّة المخصوصة) يدلّان على معنى معرّف لحال الغير؛ ومن ثمّ لا يثبت لهما غيرٌ (بل زاد الشارح: ولا يثبتان لشيء أصلًا بتمام معناهما) ما داما <strong>مستعملين في معناهما</strong>.</p>
+
+            <div class="callout callout-gold sharh-only">
+                <span class="callout-title">مسألة إرادة اللفظ ومناظرة التفتازاني والسيّد الشريف</span>
+                <ul class="content-list">
+                    <li>تقييدُ الامتناع بحال «الاستعمال في معناهما» دفعَ النقض بنحو <span class="example">ضَرَبَ فعلٌ ماضٍ</span> و<span class="example">مِنْ حرفُ جرّ</span>، وكذا بنحو <span class="example">تَسْمَعُ بالمعيديّ خيرٌ من أن تراه</span> (حيث أُريد الحدث فقط، أو أُريد نفس اللفظ في الأوّلين).</li>
+                    <li>وقد زعم <strong>التفتازاني</strong> أنّ كلّ لفظ موضوعٍ لمعنى فهو موضوعٌ لنفسه «وضعًا ضمنيًّا» فيكون اسمًا حينئذٍ؛ فألزمه <strong>السيّد الشريف</strong> بوضع المهملات كقولهم: <span class="example">جَسَقٌ مهملٌ</span>، وقرّر أن الحكم على اللفظ يكفي فيه التلفّظ وإرادته دون احتياج للوضع.</li>
+                    <li>وحين سُئل عن قوله تعالى <span class="quran">﴿وَإِذَا قِيلَ لَهُمْ ءَامِنُوا﴾</span> مع قول النحاة «لا يتأتّى الكلام إلا في اسمين أو فعل واسم»، أُجيب بأنّه على الاسم وما يقوم مقامه، أو أن حصر النحاة وتعريفات الكلام والمبتدأ مبنيّة على الشائع دون النادر.</li>
+                </ul>
+            </div>
+
+            <div class="callout callout-method sharh-only">
+                <span class="callout-title">◆ لطيفة منهجيّة وربط مصطلحيّ: انتظام التنبيهات (٥–٨)</span>
+                <p>تواصل الخاتمة عملها التكميليّ بمراوحةٍ دقيقة:</p>
+                <ul class="content-list">
+                    <li><strong>التنبيهان الخامس والسادس:</strong> يضبطان أطراف المدلول الكلّيّ (المشتقّ مع الفعل، واسم الجنس مع عَلَم الجنس).</li>
+                    <li><strong>التنبيه السابع:</strong> يعاكس بين طرفي المشخّص (الموصول والحرف).</li>
+                    <li><strong>التنبيه الثامن:</strong> يضع القاعدة الأولى في الإسناد (امتناع الإخبار <em>عن</em> الفعل والحرف)، ليفتح الباب فورًا أمام قسيمتها في التنبيه التاسع (حكم الإخبار <em>بهما</em>).</li>
+                </ul>
+            </div>
+
+
+            <h3 class="matn-subsection sharh-only" id="sec-5-1" data-section="٩. التنبيه التاسع: سرّ جواز الإخبار بالفعل دون الحرف">٩. التنبيه التاسع: سرّ جواز الإخبار بالفعل دون الحرف</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span><span class="matn-lead">التَّاسِعُ:</span> الفِعْلُ مَدْلُولُهُ كُلِّيٌّ، قَدْ يَتَحَقَّقُ فِي ذَوَاتٍ مُتَعَدِّدَةٍ؛ فَجَازَ نِسْبَتُهُ إِلَى خَاصٍّ مِنْهُ؛ فَيُخْبَرَ بِهِ دُونَ الحَرْفِ؛ إِذْ تَحَصُّلُ مَدْلُولِهِ إِنَّمَا هُوَ بِمَا يَحْصُلُ لَهُ؛ فَلَا يَتَعَقَّلُ لِغَيْرِهِ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <p class="sharh-only">ذَكَرَ هنا جهة افتراق الفعل والحرف بعدما ذَكَرَ اشتراكهما في الثامن:</p>
+            <ul class="content-list sharh-only">
+                <li>ونبّه الشارح على أنّ كلّيّة الفعل واستقلاله إنّما هي باعتبار <strong>بعض معناه وهو الحدث</strong> (الذي يتحقّق في ذوات متعدّدة فيُخبر به باعتبار ذلك الحدث عن خاصٍّ منها؛ ويكون بهذا الاعتبار مسندًا دائمًا في ظاهر الشرح، وإن أشار المحقّق إلى صلاحيّة الحدث في نفسه للإسناد إليه أيضًا).</li>
+                <li>أمّا باعتبار تمام معناه فجزئيّ كالحرف (وعلى رأي المحقّقين: فالفعل والمشتقّات موضوعة بوضعين: نوعيّ للمادّة، وعامّ للمشخّصات بالهيئة).</li>
+                <li>وأمّا وجه تعبير المصنّف بالكلّيّة في الفعل وعدم الاستقلال في الحرف؛ فلأن الكلّيّة ملزومة للاستقلال بالمفهوميّة (فوجود الملزوم يستلزم وجود اللازم)، ونفي الاستقلال في الحرف مستلزم لنفي الكلّيّة (فإنّه لا يتحصّل ذهنًا ولا خارجًا إلّا بمتعلّقه فلا يُخبر به).</li>
+                <li>مع تنبيه المحقّق أنّه لا تلازم مطلقًا بين الكلّيّة والاستقلال بدليل العَلَم والضمير والحرف.</li>
+            </ul>
+
+            <h3 class="matn-subsection sharh-only" id="sec-5-2" data-section="١٠. التنبيه العاشر: النظر في ضمير الغائب وكلّيّته">١٠. التنبيه العاشر: النظر في ضمير الغائب وكلّيّته</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span><span class="matn-lead">العَاشِرُ:</span> فِي ضَمِيرِ الغَائِبِ، وَفِي كُلِّيَّتِهِ نَظَرٌ؛ فَتَأَمَّلْ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <p class="sharh-only">لخّص الشارح وجه «النظر» في أمرين:</p>
+            <ul class="content-list sharh-only">
+                <li><strong>على نسخة المتن:</strong> في توهّم كليّة ضمير الغائب (بأن يوضع «هو» لمفهوم الواحد الغائب المذكّر الكلّيّ) نظرٌ؛ لأنّ الضمير كلّه عند المصنّف موضوع للمشخّصات وضعًا عامًّا.</li>
+                <li><strong>على نسخة «وفي كلّيّته وجزئيّته نظر»:</strong>
+                    <ul>
+                        <li>لأنّ مرجع ضمير الغائب تارة يكون جزئيًّا نحو <span class="example">جاءني زيدٌ فأكرمتُه</span>، وتارة كلّيًّا نحو <span class="example">جاءني إنسانٌ فأكرمتُه</span> (أو الأدقّ في تعليق المحقّق بآية: <span class="quran">﴿يَسْـَٔلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ قُلْ فِيهِمَا إِثْمٌ﴾</span> للعهد الذهنيّ)، وحملُ أحدهما على المجاز بعيد لكثرته.</li>
+                        <li>فالحقّ عند الشارح أنّ ضمير الغائب قد يكون كلّيًّا وقد يكون جزئيًّا (مشتركًا)، والمصنّف إنّما عدّه جزئيًّا جريًا على أكثر أهل اللغة في عدّ المضمرات من المعارف.</li>
+                        <li>(وفي الحاشية تنبيه أن المعرفة تشمل التشخّص الشخصي والنوعي فلا ترادف الجزئي المنطقيّ الذي وقع فيه اشتباه السمرقنديّ، وأنّ الكلّيّ في علم الوضع يُراد به غيرُ المشخّص).</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h3 class="matn-subsection sharh-only" id="sec-5-3" data-section="١١. التنبيه الحادي عشر: كلّيّة «ذو» و«فوق» رغم الإضافة">١١. التنبيه الحادي عشر: كلّيّة «ذو» و«فوق» رغم الإضافة</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span><span class="matn-lead">الحَادِي عَشَرَ:</span> (ذُو) وَ(فَوْقَ) مَفْهُومُهُمَا كُلِّيٌّ؛ لِأَنَّهُمَا بِمَعْنَى: (صَاحِبٍ)، وَ(عُلُوٍّ)، وَإِنْ كَانَا لَا يَسْتَعْمِلَانِ إِلَّا فِي جُزْئِيَّيْنِ لِعُرُوضِ الإِضَافَةِ فَلَا يَكُونَانِ جُزْئِيَّيْنِ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <ul class="content-list sharh-only">
+                <li>المقصود التفرقةُ بين الحرف والأسماء المشابهة له في التزام ذكر المتعلّق؛ فمعنى <span class="example">ذو</span> (صاحب) و<span class="example">فوق</span> (علوّ) كلّيٌّ بحَسَب الوضع، بخلاف الحرف الذي معناه جزئيّ مشخّص وضعًا.</li>
+                <li>وأمّا استعمالهما في «جزئيّين إضافيّين» <span class="term-classical">لعُروض الإضافة</span> للتوصّل إلى الوصف، فقد يكون الجزئي الإضافي كلّيًّا نحو <span class="example">الإنسان ذو نُطق وذو حياة</span> و<span class="example">الإنسان فوق الأرض</span>، وقد يكون جزئيًّا حقيقيًّا نحو <span class="example">زيدٌ ذو نطق</span>؛ فلا يدلّ عروض الإضافة على الجزئيّة الوضعيّة.</li>
+            </ul>
+
+            <h3 class="matn-subsection sharh-only" id="sec-5-4" data-section="١٢. التنبيه الثاني عشر: تعاور الألفاظ لا يغيّر حكم الوضع">١٢. التنبيه الثاني عشر: تعاور الألفاظ لا يغيّر حكم الوضع</h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الرسالة</span>
+                <p><span class="quote-mark">«</span><span class="matn-lead">الثَّانِي عَشَرَ:</span> لَا يَرِيبُكَ تَعَاوُرُ الأَلْفَاظِ بَعْضِهَا مَكَانَ بَعْضٍ؛ إِذِ المُعْتَبَرُ الوَضْعُ.<span class="quote-mark">»</span></p>
+            </blockquote>
+
+            <ul class="content-list sharh-only">
+                <li><strong>«تعاور الألفاظ»</strong> أي تناوب بعضها مكان بعض (ومع القراءة بالضمّ: تناوبها واقعًا بعضُها مكان بعض، وهو حلّ معنى لا حلّ إعراب، على أن الجملة حالٌ مؤكّدة).</li>
+                <li>ختم الرسالة بدفع توهّم أن اتّحاد المراد الاستعماليّ يوحّد حكم الوضع: فلو قلتَ <span class="example">«جاءني ذو مالٍ»</span> مريدًا زيدًا، أو انحصر حفظ التوراة في زيدٍ فقلتَ <span class="example">«الذي حفظ التوراة في هذه البلدة حاضر»</span>، أو قلتَ <span class="example">«زيدٌ»</span>، فقد اتّحد الشخص المراد من الثلاثة في الخارج (وأطلق الشارح «هذه الألفاظ» على الاثنين بمعنى ما فوق الواحد).</li>
+                <li>ومع ذلك يبقى الأوّل كلّيًّا، والثاني جزئيًّا بوضع عامّ (على ظاهر التقسيم)، والثالث عَلَمًا شخصيًّا بوضع خاصّ؛ <span class="term-classical">إذ المعتبر حالُ الوضع لا حال الاستعمال</span>.</li>
+            </ul>
+
+            <div class="callout callout-method sharh-only">
+                <span class="callout-title">◆ لطيفة منهجيّة وربط مصطلحيّ: ختام التنبيهات (٩–١٢)</span>
+                <p>تحسم التنبيهات الأربعة الأخيرة ما بقي من إشكالات التركيب والاستعمال:</p>
+                <ul class="content-list">
+                    <li><strong>فالتاسع:</strong> يُتمّ حكم الإسناد بالفعل والحرف.</li>
+                    <li><strong>والعاشر:</strong> يقرّر محلّ الإشكال الدقيق في ضمير الغائب.</li>
+                    <li><strong>والحادي عشر:</strong> يفرز العوارض التركيبيّة كالإضافة عن أصل الوضع في «ذو» و«فوق».</li>
+                    <li><strong>والثاني عشر:</strong> يقرّر الضابط الجامع للرسالة كلّها: <strong>العبرة في التمييز بأصل الوضع لا باتّحاد المراد الاستعماليّ</strong>.</li>
+                </ul>
+            </div>
+        </section>
+
+        <p class="matn-colophon matn-only-item">تمّت الرسالة الوضعيّة العضديّة.</p>
+
+        <!-- القسم السادس: الجدول التلخيصي الموجز (الأساسيات فقط) -->
+        <section class="sharh-only">
+            <div class="section-head-wrap sharh-only">
+                <h2 class="matn-section" id="sec-6" data-section="رابعًا: الجدول التلخيصيّ الموجز (خلاصة الأساسيّات)">رابعًا: الجدول التلخيصيّ الموجز (خلاصة الأساسيّات)</h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+            <div class="table-wrapper">
+                <table class="summary-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">القسم والمثال</th>
+                            <th scope="col">الوضع</th>
+                            <th scope="col">المدلول</th>
+                            <th scope="col">القرينة</th>
+                            <th scope="col">الإخبار والتنبيه الأساسيّ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">اسم الجنس<span class="row-ex">رَجُل، أَسَد، ذِئْب</span></th>
+                            <td><span class="pill pill-amm">عامّ</span></td>
+                            <td><span class="pill pill-amm">كلّيّ (ذاتٌ)</span></td>
+                            <td>بلا قرينة (يتعيّن بنحو اللام)</td>
+                            <td>يُخبر عنه وبه • وُضع لغير معيّن</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">عَلَم الجنس<span class="row-ex">أُسامة</span></th>
+                            <td><span class="pill pill-khass">للجنس المعيّن</span></td>
+                            <td><span class="pill pill-nazar">الماهيّة المعيّنة</span></td>
+                            <td>تعيّنه بجوهره بلا أداة</td>
+                            <td>يُخبر عنه وبه • خارج عن التقسيم</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">المصدر<span class="row-ex">الضَّرْب، القَتْل</span></th>
+                            <td><span class="pill pill-amm">عامّ</span></td>
+                            <td><span class="pill pill-amm">كلّيّ (حدثٌ)</span></td>
+                            <td>بلا قرينة</td>
+                            <td>يُخبر عنه وبه • مستقلٌّ بالذات</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">المشتقّ<span class="row-ex">ضَارِب، قَائِم</span></th>
+                            <td><span class="pill pill-amm">عامّ</span></td>
+                            <td><span class="pill pill-amm">كلّيّ (نسبة من طرف الذات)</span></td>
+                            <td>بلا قرينة</td>
+                            <td>يُخبر عنه وبه • يخرج عن حدّ الفعل</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">الفعل<span class="row-ex">ضَرَبَ، قَامَ</span></th>
+                            <td><span class="pill pill-amm">عامّ</span></td>
+                            <td><span class="pill pill-amm">كلّيّ بحدثه (من طرف الحدث)</span></td>
+                            <td>الفاعل لتخصيص الحدث المنسوب</td>
+                            <td>يُخبر به (بحدثه) لا عنه</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">عَلَم الشخص<span class="row-ex">زَيْد</span></th>
+                            <td><span class="pill pill-khass">خاصّ</span></td>
+                            <td><span class="pill pill-khass">مشخّص (ذاتٌ بعينها)</span></td>
+                            <td>بلا قرينة</td>
+                            <td>يُخبر عنه وبه • اتّحد وضعه ومعناه</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">الحرف<span class="row-ex">مِن، إِلَى</span></th>
+                            <td><span class="pill pill-amm">عامّ</span></td>
+                            <td><span class="pill pill-khass">مشخّص (معنًى في غيره)</span></td>
+                            <td>انضمام المتعلّق والمجرور</td>
+                            <td>لا يُخبر عنه ولا به وحده</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">الضمير<span class="row-ex">أَنَا، أَنْتَ، هُوَ</span></th>
+                            <td><span class="pill pill-amm">عامّ</span></td>
+                            <td><span class="pill pill-khass">مشخّص (ذاتٌ مستقلّة)</span></td>
+                            <td>في الخطاب (بسبق الذكر في الغائب)</td>
+                            <td>يُخبر عنه وبه • في الغائب نظر</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">اسم الإشارة<span class="row-ex">هَذَا، ذَلِكَ</span></th>
+                            <td><span class="pill pill-amm">عامّ</span></td>
+                            <td><span class="pill pill-khass">مشخّص (ذاتٌ مستقلّة)</span></td>
+                            <td>حسّيّة (في غير الخطاب)</td>
+                            <td>يُخبر عنه وبه • جزئيّ كالضمير</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">الموصول<span class="row-ex">الَّذِي، الَّتِي</span></th>
+                            <td><span class="pill pill-amm">عامّ</span></td>
+                            <td>مشخّص وضعًا • <span class="pill pill-amm">كلّيّ بظاهر الصلة</span></td>
+                            <td>عقليّة (الصلة) + انحصار خارجيّ</td>
+                            <td>يُخبر عنه وبه • عكس الحرف</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">«ذو» و«فوق»<span class="row-ex">ذو مال، فوق الأرض</span></th>
+                            <td><span class="pill pill-amm">عامّ</span></td>
+                            <td><span class="pill pill-amm">كلّيّ (صاحب، علوّ)</span></td>
+                            <td>عُروض الإضافة</td>
+                            <td>يُخبر عنه وبه • الإضافة لا تقلب الوضع</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="closing-box">
+                <p>تمّ تلخيصُ شرح العلّامة القوشجيّ على الرسالة الوضعيّة العضديّة، منتقًى من الشرح وحاشيتي العصام والدسوقيّ وتعليقات المحقّق، مع الوسائل التعليميّة والجدول الموجز.</p>
+                <p>واللهُ أعلم بالصواب، وإليه المرجع والمآب.</p>
+            </div>
+
+            <nav class="lesson-nav no-print" aria-label="التنقل بين أقسام الرسالة">
+                <a href="#sec-3">→ الخاتمة (التنبيهات)</a>
+                <a href="#top">العودة لأعلى الصفحة</a>
+                <a href="#sec-1">بداية الرسالة ←</a>
+            </nav>
+        </section>
+    
+    </main>
+
+    <footer>
+        <span>شرح القوشجيّ على الرسالة الوضعيّة العضديّة • تلخيص من الشرح وحاشيتي العصام والدسوقيّ</span>
+        <button type="button" class="btn no-print" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى ↑</button>
+    </footer>
+</div>
+
+<script>
+    // الفهرس التفاعلي
+    function toggleToc() {
+        const panel = document.getElementById('tocPanel');
+        const btn = document.getElementById('btnToc');
+        const isOpen = panel.classList.toggle('open');
+        btn.classList.toggle('active', isOpen);
+    }
+
+    function closeTocOnSelect() {
+        document.getElementById('tocPanel').classList.remove('open');
+        document.getElementById('btnToc').classList.remove('active');
+    }
+
+    // وضع العرض (المتن / المتن والشرح) — الأساس: المتن
+    function setMode(mode) {
+        const body = document.body;
+        const btnMatn = document.getElementById('btnMatnOnly');
+        const btnSharh = document.getElementById('btnMatnSharh');
+        if (mode === 'matn') {
+            body.classList.add('matn-only-mode');
+            btnMatn.classList.add('active');
+            btnSharh.classList.remove('active');
+            closeTocOnSelect();
+        } else {
+            body.classList.remove('matn-only-mode');
+            btnSharh.classList.add('active');
+            btnMatn.classList.remove('active');
+        }
+        try { localStorage.setItem('adudiyya_mode', mode); } catch (e) {}
+    }
+
+    // أوضاع القراءة الثلاثة (نهاري / ورقي / ليلي) — الأساس: ورقي
+    function setTheme(theme) {
+        const html = document.documentElement;
+        if (theme === 'light') {
+            html.removeAttribute('data-theme');
+        } else {
+            html.setAttribute('data-theme', theme);
+        }
+        document.querySelectorAll('[data-theme-choice]').forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.themeChoice === theme);
+        });
+        try { localStorage.setItem('adudiyya_theme', theme); } catch (e) {}
+    }
+
+    // حجم الخط
+    let currentFontSize = 20;
+    function toArabicDigits(num) {
+        return String(num).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+    }
+    function changeFontSize(delta) {
+        currentFontSize = Math.min(28, Math.max(15, currentFontSize + delta));
+        document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+        const indicator = document.getElementById('fontIndicator');
+        if (indicator) indicator.textContent = toArabicDigits(currentFontSize);
+        try { localStorage.setItem('adudiyya_fontSize', currentFontSize); } catch (e) {}
+    }
+
+    // تباعد الأسطر
+    const lineHeights = [
+        { val: '1.95', label: 'التباعد: معتدل' },
+        { val: '2.15', label: 'التباعد: مريح' },
+        { val: '2.45', label: 'التباعد: واسع' }
+    ];
+    let lhIdx = 1;
+    function applyLineHeight(idx) {
+        lhIdx = idx;
+        document.documentElement.style.setProperty('--line-height-base', lineHeights[lhIdx].val);
+        document.getElementById('btnLineHeight').textContent = lineHeights[lhIdx].label;
+    }
+    function cycleLineHeight() {
+        applyLineHeight((lhIdx + 1) % lineHeights.length);
+        try { localStorage.setItem('adudiyya_lhIdx', lhIdx); } catch (e) {}
+    }
+
+    // عرض عمود القراءة (الأساس: عريض)
+    const colWidths = [
+        { val: '54rem', label: 'العرض: عريض' },
+        { val: '44.5rem', label: 'العرض: قياسي' }
+    ];
+    let widthIdx = 0;
+    function applyWidth(idx) {
+        widthIdx = idx;
+        document.documentElement.style.setProperty('--main-max-width', colWidths[widthIdx].val);
+        document.getElementById('btnWidth').textContent = colWidths[widthIdx].label;
+    }
+    function cycleWidth() {
+        applyWidth((widthIdx + 1) % colWidths.length);
+        try { localStorage.setItem('adudiyya_widthIdx', widthIdx); } catch (e) {}
+    }
+
+    // تتبّع الموضع الحالي وتحديث الفهرس + حفظ موضع القراءة
+    const sections = Array.from(document.querySelectorAll('[data-section]'));
+    const tocLinks = Array.from(document.querySelectorAll('.toc-tree a'));
+    const currentLocationLabel = document.getElementById('currentLocationLabel');
+    const mainBlocks = Array.from(document.querySelectorAll('#mainContent section > p, #mainContent section > h3, #mainContent section > .section-head-wrap, #mainContent section > blockquote, #mainContent section > .callout, #mainContent section > .visual-grid, #mainContent section > .visual-grid-2, #mainContent section > .step-strip, #mainContent section > .wadh-tree, #mainContent section > .table-wrapper'));
+
+    let saveTimer = null;
+
+    function updateReadingState() {
+        // شريط التقدم
+        const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+        document.getElementById('progressBar').style.width = scrolled + '%';
+
+        // القسم الحالي
+        let activeSec = null;
+        const threshold = 135;
+        for (const sec of sections) {
+            if (sec.offsetParent === null) continue;
+            const rect = sec.getBoundingClientRect();
+            if (rect.top <= threshold) {
+                activeSec = sec;
+            }
+        }
+
+        const label = activeSec ? activeSec.getAttribute('data-section') : 'مُستهلّ الرسالة';
+        currentLocationLabel.textContent = label;
+
+        tocLinks.forEach(a => {
+            const hrefId = a.getAttribute('href').slice(1);
+            a.classList.toggle('active-toc', activeSec && activeSec.id === hrefId);
+        });
+
+        // حفظ موضع الفقرة تلقائيًا
+        clearTimeout(saveTimer);
+        saveTimer = setTimeout(() => {
+            if (winScroll < 160) return;
+            let topIdx = mainBlocks.length - 1;
+            for (let i = 0; i < mainBlocks.length; i++) {
+                if (mainBlocks[i].offsetParent === null) continue;
+                if (mainBlocks[i].getBoundingClientRect().top >= 85) {
+                    topIdx = i;
+                    break;
+                }
+            }
+            if (topIdx > 1) {
+                try {
+                    localStorage.setItem('adudiyya_bookmark', JSON.stringify({ idx: topIdx, label: label }));
+                } catch (e) {}
+            }
+        }, 350);
+    }
+
+    window.addEventListener('scroll', updateReadingState, { passive: true });
+
+    let savedBookmark = null;
+    function resumeReading() {
+        if (savedBookmark && mainBlocks[savedBookmark.idx]) {
+            const el = mainBlocks[savedBookmark.idx];
+            const y = el.getBoundingClientRect().top + window.scrollY - 115;
+            window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+        }
+        dismissResume();
+    }
+    function dismissResume() {
+        document.getElementById('resumeBanner').classList.remove('show');
+    }
+
+    // استعادة التفضيلات وموضع القراءة عند التحميل (الأساس: المتن + الوضع الورقي)
+    (function initPreferences() {
+        try {
+            const savedMode = localStorage.getItem('adudiyya_mode');
+            setMode(savedMode === 'sharh' ? 'sharh' : 'matn');
+            const savedTheme = localStorage.getItem('adudiyya_theme');
+            setTheme((savedTheme === 'light' || savedTheme === 'dark') ? savedTheme : 'sepia');
+            const savedSize = parseInt(localStorage.getItem('adudiyya_fontSize'), 10);
+            if (savedSize >= 15 && savedSize <= 28) {
+                currentFontSize = savedSize;
+                document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+                const indicator = document.getElementById('fontIndicator');
+                if (indicator) indicator.textContent = toArabicDigits(currentFontSize);
+            }
+            const savedLh = parseInt(localStorage.getItem('adudiyya_lhIdx'), 10);
+            if (savedLh >= 0 && savedLh < lineHeights.length) {
+                applyLineHeight(savedLh);
+            }
+            const savedW = parseInt(localStorage.getItem('adudiyya_widthIdx'), 10);
+            if (savedW >= 0 && savedW < colWidths.length) {
+                applyWidth(savedW);
+            } else {
+                applyWidth(0);
+            }
+            const rawBm = localStorage.getItem('adudiyya_bookmark');
+            if (rawBm) {
+                const parsed = JSON.parse(rawBm);
+                if (parsed && parsed.idx > 2 && mainBlocks[parsed.idx]) {
+                    savedBookmark = parsed;
+                    document.getElementById('resumeLabel').textContent = parsed.label || 'موضع سابق';
+                    document.getElementById('resumeBanner').classList.add('show');
+                }
+            }
+        } catch (e) {}
+        updateReadingState();
+    })();
+</script>
+</body>
+</html>
