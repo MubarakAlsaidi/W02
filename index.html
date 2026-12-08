@@ -86,6 +86,11 @@
       box-shadow: 0 4px 12px rgba(15, 118, 110, 0.08);
     }
 
+    a.card.featured {
+      border-color: rgba(15, 118, 110, 0.35);
+      background-color: #f0fdfa;
+    }
+
     .title {
       font-weight: 600;
       font-size: 0.95rem;
@@ -99,12 +104,21 @@
   </header>
 
   <section>
+    <h2>المتن الرئيسي</h2>
+    <div class="treatises-grid">
+      <a class="card featured" href="khulasah.html">
+        <span class="title">الخلاصة الوضعية للدجوي</span>
+      </a>
+    </div>
+  </section>
+
+  <section>
     <h2>الدروس (15)</h2>
     <div class="lessons-grid" id="lessons"></div>
   </section>
 
   <section>
-    <h2>الرسائل والمتون (3)</h2>
+    <h2>رسائل ملحقة (2)</h2>
     <div class="treatises-grid" id="treatises"></div>
   </section>
 
@@ -122,9 +136,8 @@
       lessonsContainer.appendChild(link);
     }
 
-    // 2. بيانات الرسائل الثلاث بالأسماء المحدثة والترتيب السابق
+    // 2. الرسائل الملحقة بالأسفل
     const treatises = [
-      { title: "الخلاصة الوضعية للدجوي", slug: "khulasah" },
       { title: "الحرفية للسيد الشريف", slug: "harfiyah" },
       { title: "العضدية", slug: "adudiyah" }
     ];
