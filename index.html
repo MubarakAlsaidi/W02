@@ -1,61 +1,154 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My HTML Pages</title>
+  <title>فهرس الدروس والرسائل</title>
   <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --primary: #0f766e;
+      --border: #e2e8f0;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: #f4f4f9;
-      color: #333;
-      max-width: 600px;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      max-width: 680px;
       margin: 40px auto;
       padding: 0 20px;
+      line-height: 1.6;
     }
-    h1 {
+
+    header {
       text-align: center;
-      margin-bottom: 24px;
+      margin-bottom: 40px;
     }
-    .grid {
+
+    h1 {
+      font-size: 1.75rem;
+      margin: 0 0 8px 0;
+      color: var(--text);
+    }
+
+    header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      margin: 32px 0 16px 0;
+      font-weight: 600;
+    }
+
+    /* شبكة الرسائل */
+    .treatises-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+    }
+
+    /* شبكة الدروس */
+    .lessons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(115px, 1fr));
       gap: 12px;
     }
-    a {
-      display: block;
-      background: #ffffff;
-      padding: 16px;
+
+    a.card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: var(--card);
+      padding: 16px 12px;
       text-align: center;
       text-decoration: none;
-      color: #0969da;
-      font-weight: 600;
-      border-radius: 8px;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-      transition: transform 0.1s, box-shadow 0.1s;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      transition: all 0.2s ease;
     }
-    a:hover {
+
+    a.card:hover {
+      border-color: var(--primary);
+      color: var(--primary);
       transform: translateY(-2px);
-      box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+      box-shadow: 0 4px 12px rgba(15, 118, 110, 0.08);
+    }
+
+    .title {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .subtitle {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 4px;
+      font-family: monospace;
     }
   </style>
 </head>
 <body>
-  <h1>My Pages</h1>
-  <div class="grid" id="links"></div>
+
+  <header>
+    <h1>فهرس المتون والدروس</h1>
+    <p>مجموعة الرسائل الوضعية والدروس الملحقة</p>
+  </header>
+
+  <section>
+    <h2>الرسائل والمتون (3)</h2>
+    <div class="treatises-grid" id="treatises"></div>
+  </section>
+
+  <section>
+    <h2>الدروس (15)</h2>
+    <div class="lessons-grid" id="lessons"></div>
+  </section>
 
   <script>
-    // Change this number whenever you upload more HTML files!
-    const totalPages = 20;
+    // 1. بيانات الرسائل الثلاث (الاسم العربي + اسم الملف الإنجليزي)
+    const treatises = [
+      { title: "رسالة العضد في الوضع", slug: "adudiyah" },
+      { title: "الخلاصة الوضعية للدجوي", slug: "khulasah" },
+      { title: "رسالة الحرفية للسيد الشريف", slug: "harfiyah" }
+    ];
 
-    const container = document.getElementById('links');
-    for (let i = 1; i <= totalPages; i++) {
+    const treatisesContainer = document.getElementById('treatises');
+    treatises.forEach(item => {
+      const link = document.createElement('a');
+      link.className = 'card';
+      link.href = `${item.slug}.html`;
+      link.innerHTML = `
+        <span class="title">${item.title}</span>
+        <span class="subtitle">${item.slug}.html</span>
+      `;
+      treatisesContainer.appendChild(link);
+    });
+
+    // 2. الدروس الـ 15 (تولد تلقائياً من 01.html إلى 15.html)
+    const totalLessons = 15;
+    const lessonsContainer = document.getElementById('lessons');
+    
+    for (let i = 1; i <= totalLessons; i++) {
       const fileNum = String(i).padStart(2, '0');
       const link = document.createElement('a');
+      link.className = 'card';
       link.href = `${fileNum}.html`;
-      link.textContent = `Page ${fileNum}`;
-      container.appendChild(link);
+      link.innerHTML = `<span class="title">الدرس ${fileNum}</span>`;
+      lessonsContainer.appendChild(link);
     }
   </script>
+
 </body>
 </html>
