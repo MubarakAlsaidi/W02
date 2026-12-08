@@ -90,53 +90,26 @@
       font-weight: 600;
       font-size: 0.95rem;
     }
-
-    .subtitle {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-top: 4px;
-      font-family: monospace;
-    }
   </style>
 </head>
 <body>
 
   <header>
-    <h1>فهرس المتون والدروس</h1>
-    <p>مجموعة الرسائل الوضعية والدروس الملحقة</p>
+    <h1>فهرس دروس الخلاصة الوضعية</h1>
   </header>
-
-  <section>
-    <h2>الرسائل والمتون (3)</h2>
-    <div class="treatises-grid" id="treatises"></div>
-  </section>
 
   <section>
     <h2>الدروس (15)</h2>
     <div class="lessons-grid" id="lessons"></div>
   </section>
 
+  <section>
+    <h2>الرسائل والمتون (3)</h2>
+    <div class="treatises-grid" id="treatises"></div>
+  </section>
+
   <script>
-    // 1. بيانات الرسائل الثلاث (الاسم العربي + اسم الملف الإنجليزي)
-    const treatises = [
-      { title: "رسالة العضد في الوضع", slug: "adudiyah" },
-      { title: "الخلاصة الوضعية للدجوي", slug: "khulasah" },
-      { title: "رسالة الحرفية للسيد الشريف", slug: "harfiyah" }
-    ];
-
-    const treatisesContainer = document.getElementById('treatises');
-    treatises.forEach(item => {
-      const link = document.createElement('a');
-      link.className = 'card';
-      link.href = `${item.slug}.html`;
-      link.innerHTML = `
-        <span class="title">${item.title}</span>
-        <span class="subtitle">${item.slug}.html</span>
-      `;
-      treatisesContainer.appendChild(link);
-    });
-
-    // 2. الدروس الـ 15 (تولد تلقائياً من 01.html إلى 15.html)
+    // 1. الدروس الـ 15 (تولد تلقائياً من 01.html إلى 15.html)
     const totalLessons = 15;
     const lessonsContainer = document.getElementById('lessons');
     
@@ -148,6 +121,22 @@
       link.innerHTML = `<span class="title">الدرس ${fileNum}</span>`;
       lessonsContainer.appendChild(link);
     }
+
+    // 2. بيانات الرسائل الثلاث بالأسماء المحدثة والترتيب السابق
+    const treatises = [
+      { title: "الخلاصة الوضعية للدجوي", slug: "khulasah" },
+      { title: "الحرفية للسيد الشريف", slug: "harfiyah" },
+      { title: "العضدية", slug: "adudiyah" }
+    ];
+
+    const treatisesContainer = document.getElementById('treatises');
+    treatises.forEach(item => {
+      const link = document.createElement('a');
+      link.className = 'card';
+      link.href = `${item.slug}.html`;
+      link.innerHTML = `<span class="title">${item.title}</span>`;
+      treatisesContainer.appendChild(link);
+    });
   </script>
 
 </body>
