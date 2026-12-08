@@ -1,0 +1,1686 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="sepia">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خلاصة علم الوضع | النص المحقّق</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* 1. الوضع النهاري (أبيض ناصع ومحايد) */
+        :root {
+            --bg-paper: #F2F4F7;
+            --bg-card: #FFFFFF;
+            --bg-soft: #F8F9FB;
+            --bg-qa-q: #FDF9EE;
+            --bg-qa-a: #F2F9F8;
+            --bg-ex: #FDF8EE;
+            --bg-callout-sheikh: #EEF6F5;
+            --navy-deep: #1B365D;
+            --gold-muted: #B08A3C;
+            --teal-sheikh: #1B5E5A;
+            --brown-ex: #7A4B1A;
+            --text-main: #22252A;
+            --text-muted: #5C626D;
+            --border-subtle: #E2E5EB;
+            --bg-footer: #F6F7F9;
+            --shadow-soft: 0 8px 30px rgba(20, 35, 60, 0.06);
+            --font-size-base: 20px;
+            --line-height-base: 2.15;
+            --main-max-width: 44.5rem;
+        }
+
+        /* 2. الوضع الورقي الدافئ (شامواه تراثي مريح للعين) */
+        [data-theme="sepia"] {
+            --bg-paper: #EAE0CC;
+            --bg-card: #FAF3E3;
+            --bg-soft: #F3EBD8;
+            --bg-qa-q: #F4E9CF;
+            --bg-qa-a: #EAEFE8;
+            --bg-ex: #F3E7CC;
+            --bg-callout-sheikh: #E7EFEA;
+            --navy-deep: #253B56;
+            --gold-muted: #9D762D;
+            --teal-sheikh: #1D5752;
+            --brown-ex: #6E3E12;
+            --text-main: #352A1D;
+            --text-muted: #6C5D4B;
+            --border-subtle: #DED1B6;
+            --bg-footer: #EFE6D2;
+            --shadow-soft: 0 8px 30px rgba(65, 48, 24, 0.08);
+        }
+
+        /* 3. الوضع الليلي */
+        [data-theme="dark"] {
+            --bg-paper: #0E1218;
+            --bg-card: #161B24;
+            --bg-soft: #1C222D;
+            --bg-qa-q: #221D14;
+            --bg-qa-a: #142221;
+            --bg-ex: #262015;
+            --bg-callout-sheikh: #162828;
+            --navy-deep: #94B6EA;
+            --gold-muted: #D4AE5C;
+            --teal-sheikh: #66C2BD;
+            --brown-ex: #E5B579;
+            --text-main: #E4DFD4;
+            --text-muted: #9AA2AF;
+            --border-subtle: #2A3241;
+            --bg-footer: #12161F;
+            --shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.45);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--text-main);
+            font-family: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+            font-size: var(--font-size-base);
+            line-height: var(--line-height-base);
+            padding: 2rem 1rem 4rem;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        /* شريط التقدم الرفيع */
+        .progress-container {
+            position: fixed; top: 0; left: 0; width: 100%; height: 3px;
+            background: transparent; z-index: 1000;
+        }
+        .progress-bar {
+            height: 100%; width: 0%;
+            background: linear-gradient(to left, var(--gold-muted), #DFC47B);
+            transition: width 0.1s ease-out;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        /* الترويسة */
+        header.lesson-header {
+            background: linear-gradient(135deg, #1B365D 0%, #10213A 100%);
+            color: #FFFFFF;
+            padding: 2.6rem 2.25rem 2.1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--gold-muted);
+            border-radius: 13px 13px 0 0;
+        }
+        .series-badge {
+            display: inline-block;
+            background-color: rgba(184, 147, 66, 0.18);
+            border: 1px solid var(--gold-muted);
+            color: #E7D29E;
+            padding: 0.22rem 1.1rem;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            margin-bottom: 0.9rem;
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+        header.lesson-header h1 {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 2.3rem;
+            font-weight: 700;
+            line-height: 1.4;
+            margin-bottom: 0.65rem;
+            color: #FFFFFF;
+        }
+        .lesson-meta {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+            font-size: 0.94rem;
+            color: #DCE3EC;
+            margin-top: 1rem;
+            padding-top: 0.95rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+        .lesson-meta span strong { color: #E7D29E; font-weight: 600; }
+
+        /* شريط الأدوات المثبّت ومؤشّر الباب */
+        .sticky-bar {
+            position: sticky;
+            top: 0;
+            z-index: 90;
+            background-color: var(--bg-soft);
+            border-bottom: 1px solid var(--border-subtle);
+            font-family: 'Noto Naskh Arabic', serif;
+            transition: transform 0.28s ease;
+        }
+        .sticky-bar.hidden {
+            transform: translateY(-100%);
+        }
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.65rem;
+            padding: 0.68rem 1.75rem;
+        }
+        .toolbar-group { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
+
+        .btn {
+            background-color: var(--bg-card);
+            color: var(--navy-deep);
+            border: 1px solid var(--border-subtle);
+            padding: 0.3rem 0.78rem;
+            border-radius: 7px;
+            font-family: inherit;
+            font-size: 0.83rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.32rem;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .btn:hover, .btn.active {
+            background-color: #1B365D;
+            color: #FFFFFF;
+            border-color: #1B365D;
+        }
+        [data-theme="dark"] .btn:hover, [data-theme="dark"] .btn.active {
+            background-color: var(--gold-muted);
+            color: #12151C;
+            border-color: var(--gold-muted);
+        }
+
+        /* شريط الموضع الحالي الهادئ */
+        .location-strip {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            padding: 0.32rem 1.75rem;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
+            background-color: var(--bg-card);
+        }
+        .location-current {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .location-dot {
+            width: 7px; height: 7px;
+            border-radius: 50%;
+            background-color: var(--gold-muted);
+            flex-shrink: 0;
+        }
+        .location-label { color: var(--navy-deep); font-weight: 600; }
+
+        /* أزرار أوضاع القراءة الثلاثة */
+        .theme-switcher {
+            display: inline-flex;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 2px;
+            gap: 2px;
+        }
+        .theme-btn {
+            background: transparent;
+            color: var(--text-muted);
+            border: none;
+            padding: 0.24rem 0.65rem;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 0.81rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+        .theme-btn:hover { color: var(--navy-deep); }
+        .theme-btn.active {
+            background-color: #1B365D;
+            color: #FFFFFF;
+        }
+        [data-theme="sepia"] .theme-btn.active {
+            background-color: #6E3E12;
+            color: #FAF3E3;
+        }
+        [data-theme="dark"] .theme-btn.active {
+            background-color: var(--gold-muted);
+            color: #12151C;
+        }
+
+        /* الفهرس التفاعلي: لوحة قابلة للفتح بترتيب رأسي شجري */
+        .toc-panel {
+            display: none;
+            background-color: var(--bg-soft);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 1.25rem 2rem 1.45rem;
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.89rem;
+            max-height: 62vh;
+            overflow-y: auto;
+        }
+        .toc-panel.open { display: block; animation: fadeIn 0.2s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+
+        .toc-header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 0.85rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .toc-title {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+        }
+
+        /* الشجرة الرأسية */
+        .toc-tree {
+            list-style: none;
+            max-width: 36rem;
+            margin: 0 auto;
+        }
+        .toc-tree ul {
+            list-style: none;
+            margin-right: 1.15rem;
+            padding-right: 0.85rem;
+            border-right: 1.5px solid var(--border-subtle);
+        }
+        .toc-tree li {
+            margin: 0.18rem 0;
+        }
+        .toc-tree a {
+            display: flex;
+            align-items: baseline;
+            gap: 0.45rem;
+            color: var(--text-main);
+            text-decoration: none;
+            padding: 0.24rem 0.65rem;
+            border-radius: 6px;
+            border-right: 2.5px solid transparent;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+        .toc-tree a:hover {
+            background-color: var(--bg-card);
+            color: var(--navy-deep);
+        }
+        .toc-tree a.active-toc {
+            background-color: var(--bg-ex);
+            border-right-color: var(--gold-muted);
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+        /* المستوى ١: الأبواب الرئيسة */
+        .toc-l1 > a {
+            font-weight: 700;
+            font-size: 0.94rem;
+            color: var(--navy-deep);
+            margin-top: 0.35rem;
+        }
+        .toc-l1 > a::before {
+            content: "◈";
+            font-size: 0.72rem;
+            color: var(--gold-muted);
+        }
+        /* المستوى ٢: التقاسيم والمباحث */
+        .toc-l2 > a {
+            font-weight: 600;
+            font-size: 0.87rem;
+            color: var(--brown-ex);
+        }
+        .toc-l2 > a::before {
+            content: "—";
+            color: var(--gold-muted);
+            font-weight: 400;
+        }
+        /* المستوى ٣: الفروع الدقيقة */
+        .toc-l3 > a {
+            font-size: 0.83rem;
+            color: var(--text-muted);
+        }
+        .toc-l3 > a::before {
+            content: "◆";
+            font-size: 0.55rem;
+            color: var(--teal-sheikh);
+        }
+
+        /* شريط متابعة القراءة المحفوظة */
+        .resume-banner {
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            background-color: var(--bg-ex);
+            border: 1px solid var(--border-subtle);
+            border-right: 4px solid var(--gold-muted);
+            border-radius: 8px;
+            padding: 0.65rem 1rem;
+            margin-bottom: 1.75rem;
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.86rem;
+        }
+        .resume-banner.show { display: flex; }
+        .resume-info strong { color: var(--navy-deep); }
+        .resume-actions { display: flex; gap: 0.45rem; align-items: center; }
+
+        /* متن الرسالة */
+        main {
+            max-width: var(--main-max-width);
+            margin: 0 auto;
+            padding: 2.5rem 2.25rem 3rem;
+            transition: max-width 0.25s ease;
+        }
+        [id] { scroll-margin-top: 105px; }
+
+        p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+
+        /* البسملة والزخرفة التراثية الخفيفة */
+        .basmala-wrap {
+            text-align: center;
+            margin-bottom: 1.75rem;
+        }
+        .matn-basmala {
+            font-size: 1.48rem;
+            font-weight: 700;
+            color: var(--teal-sheikh);
+            margin-bottom: 0.35rem;
+        }
+        .ornament-svg {
+            display: block;
+            margin: 0 auto;
+            color: var(--gold-muted);
+            opacity: 0.78;
+        }
+
+        .author-sign {
+            text-align: end;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-top: -0.25rem;
+            margin-bottom: 1.75rem;
+        }
+
+        /* تدرّج العناوين مع الفاصل الزخرفي الرصين */
+        .section-head-wrap {
+            margin: 2.75rem 0 1.4rem;
+            text-align: center;
+        }
+        h2.matn-section {
+            font-size: 1.44rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 0.4rem;
+            line-height: 1.5;
+        }
+
+        h3.matn-subsection {
+            font-size: 1.24rem;
+            font-weight: 700;
+            color: var(--brown-ex);
+            margin: 2rem 0 0.95rem;
+            padding-right: 0.85rem;
+            border-right: 3px solid var(--gold-muted);
+        }
+
+        h4.matn-topic {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--teal-sheikh);
+            margin: 1.65rem 0 0.7rem;
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+        h4.matn-topic::before {
+            content: "◆";
+            font-size: 0.65rem;
+            color: var(--gold-muted);
+        }
+
+        .matn-lead {
+            font-weight: 700;
+            color: var(--brown-ex);
+        }
+
+        /* تمييز الأمثلة والأوزان برفق ومواءمته في كل الرسالة */
+        .ex {
+            color: var(--brown-ex);
+            font-weight: 700;
+        }
+
+        /* خط هادئ للتنبيه والفائدة دون تشتيت */
+        .matn-soft-note {
+            border-right: 2.5px solid var(--border-subtle);
+            padding-right: 1.1rem;
+            margin: 1.35rem 0;
+        }
+
+        /* بطاقتا الأول والثاني في الفائدة الثالثة */
+        .principle-item {
+            border-right: 2.5px solid var(--gold-muted);
+            padding-right: 1rem;
+            margin: 1rem 0 1.25rem;
+        }
+
+        /* الشبهات وأجوبتها */
+        .matn-qa-q {
+            background-color: var(--bg-qa-q);
+            padding: 0.85rem 1.2rem;
+            border-right: 3.5px solid var(--gold-muted);
+            border-radius: 0 8px 8px 0;
+            margin-top: 1.45rem;
+            margin-bottom: 0.65rem;
+        }
+        .matn-qa-a {
+            background-color: var(--bg-qa-a);
+            padding: 0.85rem 1.2rem;
+            border-right: 3.5px solid var(--teal-sheikh);
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 1.45rem;
+        }
+        .matn-qa-a p:last-child { margin-bottom: 0; }
+        .matn-qa-a .matn-lead { color: var(--teal-sheikh); }
+
+        /* القوائم المرقمة الهادئة */
+        .matn-list {
+            margin: 0.85rem 0 1.35rem;
+            padding-right: 0.35rem;
+        }
+        .matn-item {
+            display: flex;
+            align-items: baseline;
+            gap: 0.7rem;
+            margin-bottom: 0.55rem;
+            text-align: justify;
+        }
+        .num-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 1.55rem;
+            height: 1.55rem;
+            border: 1px solid var(--gold-muted);
+            color: var(--navy-deep);
+            background-color: var(--bg-soft);
+            border-radius: 50%;
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            flex-shrink: 0;
+            line-height: 1;
+        }
+
+        /* الأقسام السبعة في الخلاصة البديعة */
+        .summary-list { margin: 1rem 0 1.35rem; }
+        .summary-row {
+            padding: 0.75rem 0;
+            border-bottom: 1px dashed var(--border-subtle);
+        }
+        .summary-row:last-child { border-bottom: none; }
+        .summary-head {
+            display: flex;
+            align-items: baseline;
+            gap: 0.7rem;
+            text-align: justify;
+        }
+        .summary-head .matn-lead { color: var(--navy-deep); }
+        .summary-subnote {
+            margin-top: 0.5rem;
+            margin-right: 2.25rem;
+            color: var(--text-muted);
+            font-size: 0.96em;
+            text-align: justify;
+        }
+
+        /* قائمة فرعية منسّقة */
+        .sub-bullets {
+            list-style: none;
+            padding-right: 1.1rem;
+            margin: 0.5rem 0 1.3rem;
+        }
+        .sub-bullets li {
+            position: relative;
+            padding-right: 1.05rem;
+            margin-bottom: 0.45rem;
+            text-align: justify;
+        }
+        .sub-bullets li::before {
+            content: "•";
+            position: absolute;
+            right: 0;
+            color: var(--gold-muted);
+            font-weight: 700;
+        }
+
+        /* الخاتمة */
+        .matn-closing {
+            margin-top: 2.1rem;
+            padding-top: 1.4rem;
+            border-top: 1px solid var(--border-subtle);
+        }
+        .matn-colophon {
+            margin-top: 1.65rem;
+            padding: 0.85rem 1.25rem;
+            text-align: center;
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--teal-sheikh);
+        }
+
+        /* إحالات الهوامش وقسم الهوامش */
+        a.fn-ref {
+            display: inline-block;
+            font-size: 0.74em;
+            line-height: 1;
+            vertical-align: super;
+            color: var(--teal-sheikh);
+            font-weight: 700;
+            text-decoration: none;
+            padding: 0.1rem 0.22rem;
+            margin: 0 0.08rem;
+            border-radius: 4px;
+            font-family: 'Noto Naskh Arabic', serif;
+            transition: background-color 0.2s ease, color 0.2s ease;
+            scroll-margin-top: 6.5rem;
+        }
+        a.fn-ref:hover {
+            background-color: var(--bg-callout-sheikh);
+            color: var(--brown-ex);
+        }
+        a.fn-ref:target {
+            background-color: var(--bg-ex);
+            outline: 1px solid var(--gold-muted);
+        }
+
+        section.footnotes-section {
+            margin-top: 2.75rem;
+            padding-top: 1.75rem;
+            border-top: 2px solid var(--gold-muted);
+        }
+        section.footnotes-section h2.footnotes-title {
+            text-align: center;
+            font-size: 1.32rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 1.25rem;
+        }
+        ol.footnotes-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 0.9em;
+            line-height: 1.95;
+            color: var(--text-main);
+        }
+        ol.footnotes-list li {
+            position: relative;
+            padding: 0.55rem 0.85rem;
+            margin-bottom: 0.45rem;
+            border-radius: 6px;
+            border-right: 3px solid transparent;
+            text-align: justify;
+            scroll-margin-top: 6.5rem;
+            transition: background-color 0.25s ease, border-color 0.25s ease;
+        }
+        ol.footnotes-list li:target {
+            background-color: var(--bg-ex);
+            border-right-color: var(--gold-muted);
+        }
+        .fn-num {
+            font-weight: 700;
+            color: var(--brown-ex);
+            margin-left: 0.35rem;
+        }
+        a.fn-back {
+            display: inline-block;
+            margin-right: 0.45rem;
+            font-size: 0.85em;
+            color: var(--teal-sheikh);
+            text-decoration: none;
+            font-family: 'Noto Naskh Arabic', serif;
+            padding: 0 0.3rem;
+            border-radius: 4px;
+        }
+        a.fn-back:hover {
+            background-color: var(--bg-callout-sheikh);
+            color: var(--navy-deep);
+        }
+
+        /* بطاقة معاينة الهامش الفورية دون مغادرة الموضع */
+        .fn-popover {
+            position: fixed;
+            bottom: 1.25rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(120%);
+            width: min(760px, calc(100% - 2rem));
+            background-color: var(--bg-card);
+            border: 1px solid var(--gold-muted);
+            border-right: 4px solid var(--teal-sheikh);
+            border-radius: 10px;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+            padding: 0.9rem 1.2rem;
+            z-index: 200;
+            opacity: 0;
+            pointer-events: none;
+            transition: transform 0.22s ease, opacity 0.22s ease;
+        }
+        .fn-popover.visible {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .fn-popover-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.4rem;
+            padding-bottom: 0.35rem;
+            border-bottom: 1px solid var(--border-subtle);
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.82rem;
+        }
+        .fn-popover-label { font-weight: 700; color: var(--teal-sheikh); }
+        .fn-popover-actions { display: flex; align-items: center; gap: 0.5rem; }
+        .fn-popover-link {
+            color: var(--navy-deep);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+        }
+        .fn-popover-link:hover { border-color: var(--gold-muted); }
+        .fn-popover-close {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            cursor: pointer;
+            padding: 0.1rem 0.4rem;
+            border-radius: 4px;
+            line-height: 1;
+        }
+        .fn-popover-close:hover { background-color: var(--bg-soft); color: var(--text-main); }
+        .fn-popover-body {
+            font-size: 0.9em;
+            line-height: 1.9;
+            text-align: justify;
+            max-height: 36vh;
+            overflow-y: auto;
+        }
+
+        /* التذييل */
+        footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.2rem 2.25rem;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            background-color: var(--bg-footer);
+            border-top: 1px solid var(--border-subtle);
+            border-radius: 0 0 13px 13px;
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 0.65rem 0.4rem 3.5rem; }
+            header.lesson-header { padding: 1.85rem 1.25rem 1.5rem; }
+            header.lesson-header h1 { font-size: 1.75rem; }
+            .toolbar { padding: 0.6rem 0.85rem; }
+            .location-strip { padding: 0.3rem 0.85rem; }
+            .toc-panel { padding: 1.05rem 1.15rem; }
+            main { padding: 1.75rem 1.15rem 2.25rem; }
+            h2.matn-section { font-size: 1.28rem; }
+            footer { padding: 1rem 1.25rem; justify-content: center; text-align: center; }
+        }
+
+        @media print {
+            body, [data-theme="dark"], [data-theme="sepia"] {
+                background-color: #FFFFFF !important;
+                color: #000000 !important;
+                padding: 0;
+                font-size: 12pt;
+                line-height: 1.7;
+            }
+            .container { box-shadow: none; border: none; max-width: 100%; }
+            .sticky-bar, .progress-container, .fn-popover, .resume-banner, .no-print, a.fn-back { display: none !important; }
+            header.lesson-header {
+                background: #FFFFFF !important;
+                color: #000000 !important;
+                border-bottom: 2px solid #000000;
+                padding: 1rem 0;
+            }
+            header.lesson-header h1, .lesson-meta, .lesson-meta span strong, .series-badge {
+                color: #000000 !important;
+                border-color: #000000 !important;
+            }
+            main { max-width: 100%; padding: 1.25rem 0; }
+            .matn-qa-q, .matn-qa-a, .principle-item {
+                break-inside: avoid;
+                border-color: #666666 !important;
+                background: #FFFFFF !important;
+            }
+            .num-badge { background: #FFFFFF !important; color: #000000 !important; border-color: #000000; }
+            a.fn-ref, .fn-num, .ex, .ornament-svg, section.footnotes-section h2.footnotes-title { color: #000000 !important; }
+            section.footnotes-section { border-top: 1px solid #000000; }
+            ol.footnotes-list { font-size: 10pt; line-height: 1.55; }
+            ol.footnotes-list li { padding: 0.25rem 0; margin-bottom: 0.25rem; background: transparent !important; border: none !important; }
+        }
+    </style>
+</head>
+<body>
+<div class="progress-container no-print"><div class="progress-bar" id="progressBar"></div></div>
+
+<div class="container" id="top">
+    <header class="lesson-header">
+        <div class="series-badge">النّصّ المحقَّق • علم الوضع</div>
+        <h1>خلاصة علم الوضع</h1>
+        <div class="lesson-meta">
+            <span><strong>الرسالة:</strong> خلاصة علم الوضع — تأليف الشيخ: يوسف نصر الدجوي</span>
+        </div>
+    </header>
+
+    <div class="sticky-bar no-print">
+        <div class="toolbar">
+            <div class="toolbar-group">
+                <button type="button" class="btn" id="btnToc" onclick="toggleToc()">فهرس الرسالة ☰</button>
+                <div class="theme-switcher" role="group" aria-label="أوضاع القراءة">
+                    <button type="button" class="theme-btn" data-theme-choice="light" onclick="setTheme('light')">نهاري ☀</button>
+                    <button type="button" class="theme-btn active" data-theme-choice="sepia" onclick="setTheme('sepia')">ورقي 📜</button>
+                    <button type="button" class="theme-btn" data-theme-choice="dark" onclick="setTheme('dark')">ليلي ☾</button>
+                </div>
+                <a href="#footnotes" class="btn">الهوامش (٤٠)</a>
+            </div>
+            <div class="toolbar-group">
+                <button type="button" class="btn" onclick="changeFontSize(-1)" title="تصغير الخط">A-</button>
+                <button type="button" class="btn" onclick="changeFontSize(1)" title="تكبير الخط">A+</button>
+                <button type="button" class="btn" id="btnLineHeight" onclick="cycleLineHeight()" title="تبديل تباعد الأسطر">التباعد: مريح</button>
+                <button type="button" class="btn" id="btnWidth" onclick="cycleWidth()" title="تبديل عرض العمود">العرض: قياسي</button>
+                <button type="button" class="btn" onclick="window.print()">طباعة / PDF</button>
+            </div>
+        </div>
+
+        <div class="location-strip">
+            <div class="location-current">
+                <span class="location-dot"></span>
+                <span>الموضع الحالي:</span>
+                <span class="location-label" id="currentLocationLabel">مُستهلّ الرسالة</span>
+            </div>
+        </div>
+
+        <nav class="toc-panel" id="tocPanel" aria-label="فهرس الرسالة">
+            <div class="toc-header-row">
+                <span class="toc-title">فهرس الرسالة</span>
+                <button type="button" class="btn" onclick="toggleToc()">إغلاق ✕</button>
+            </div>
+            <ul class="toc-tree">
+                <li class="toc-l1"><a href="#intro" onclick="closeTocOnSelect()">مُقَدِّمَةٌ</a></li>
+                <li class="toc-l1">
+                    <a href="#divisions" onclick="closeTocOnSelect()">أقسام الوَضْعِ</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#div-1" onclick="closeTocOnSelect()">التقسيمُ الأَوَّلُ (الشخصي والنوعي)</a></li>
+                        <li class="toc-l2"><a href="#div-2" onclick="closeTocOnSelect()">التقسيم الثاني (التحقيقي والتأويلي)</a></li>
+                        <li class="toc-l2">
+                            <a href="#div-3" onclick="closeTocOnSelect()">التقسيمُ الثَّالث (الخاص والعام)</a>
+                            <ul>
+                                <li class="toc-l3"><a href="#div-3-note" onclick="closeTocOnSelect()">إيضاح وتتميم</a></li>
+                                <li class="toc-l3"><a href="#div-3-summary" onclick="closeTocOnSelect()">نتيجة مختصرة لمجموع ما تقدم</a></li>
+                            </ul>
+                        </li>
+                        <li class="toc-l2">
+                            <a href="#div-4" onclick="closeTocOnSelect()">التقسيم الرابع (الكلي والجزئي)</a>
+                            <ul>
+                                <li class="toc-l3"><a href="#div-4-event" onclick="closeTocOnSelect()">ما يدل على الحدث</a></li>
+                                <li class="toc-l3"><a href="#div-4-generic" onclick="closeTocOnSelect()">الكلام على اسم الجنس</a></li>
+                                <li class="toc-l3"><a href="#div-4-derived" onclick="closeTocOnSelect()">الكلام على المُشْتَقِّ</a></li>
+                                <li class="toc-l3"><a href="#div-4-verb-diff" onclick="closeTocOnSelect()">فروق بين الفعل وغيره</a></li>
+                                <li class="toc-l3"><a href="#div-4-particular" onclick="closeTocOnSelect()">ما يدل على الجزئي</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#definites" onclick="closeTocOnSelect()">الكلام على المعارفِ والنَّكِراتِ</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#pronouns" onclick="closeTocOnSelect()">الضمائر والأعلام والمحلّى والمنادى والإضافي</a></li>
+                        <li class="toc-l2"><a href="#indefinite" onclick="closeTocOnSelect()">الكلام على النَّكِرَةِ</a></li>
+                        <li class="toc-l2"><a href="#derived-forms" onclick="closeTocOnSelect()">المثنى والمجموع والمُصغَّر والمنسوب</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1"><a href="#particles" onclick="closeTocOnSelect()">الكلام على الحروف</a></li>
+                <li class="toc-l1"><a href="#summary" onclick="closeTocOnSelect()">خلاصة بديعة (الأقسام السبعة)</a></li>
+                <li class="toc-l1">
+                    <a href="#benefits" onclick="closeTocOnSelect()">فَوائِدُ مُتمِّمَةٌ</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#f-1" onclick="closeTocOnSelect()">الفائدة الأولى: الفرق بين اسم الجنس وعلم الجنس</a></li>
+                        <li class="toc-l2"><a href="#f-2" onclick="closeTocOnSelect()">الفائدة الثانية: الخلاف في أسماء العلوم</a></li>
+                        <li class="toc-l2"><a href="#f-3" onclick="closeTocOnSelect()">الفائدة الثالثة: أسماء الكتب والعلوم والتراجم</a></li>
+                        <li class="toc-l2"><a href="#f-4" onclick="closeTocOnSelect()">الفائدة الرابعة: المعارف والنكرات للخارجي والذهني</a></li>
+                        <li class="toc-l2"><a href="#f-5" onclick="closeTocOnSelect()">الفائدة الخامسة: وضع الألفاظ لأنفسها عند السعد والسيد</a></li>
+                        <li class="toc-l2"><a href="#f-6" onclick="closeTocOnSelect()">الفائدة السادسة: الواضع للغات</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1"><a href="#footnotes" onclick="closeTocOnSelect()">الهوامش والتعليقات (٤٠)</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main id="mainContent">
+        <div class="resume-banner no-print" id="resumeBanner">
+            <div class="resume-info">توقفتَ في قراءتك السابقة عند: <strong id="resumeLabel">—</strong></div>
+            <div class="resume-actions">
+                <button type="button" class="btn active" onclick="resumeReading()">متابعة القراءة ↵</button>
+                <button type="button" class="btn" onclick="dismissResume()" title="إخفاء">✕</button>
+            </div>
+        </div>
+
+        <div class="basmala-wrap">
+            <p class="matn-basmala">بسم الله الرحمن الرحيم</p>
+            <svg class="ornament-svg" width="220" height="14" viewBox="0 0 220 14" aria-hidden="true">
+                <line x1="0" y1="7" x2="88" y2="7" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"/>
+                <path d="M110 2 L115 7 L110 12 L105 7 Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                <circle cx="96" cy="7" r="1.5" fill="currentColor"/>
+                <circle cx="124" cy="7" r="1.5" fill="currentColor"/>
+                <line x1="132" y1="7" x2="220" y2="7" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"/>
+            </svg>
+        </div>
+
+        <p>الحمد لله، والصلاة والسلام على رسول الله وآله وأصحابه...</p>
+
+        <p><span class="matn-lead">وبعد:</span> فهذا ملخص في علم الوضع لطلبة المعاهد الدينية، عُنِيتُ فيه بكثرة الإيضاح والتحقيق؛ حبًّا في أن يعرف الطالب أسرار المسائل ورُوحَ القواعد، فيصبح وقد عرف مبناها فلا تذهب من نفسه طول حياته، ولم أُقيِّده بعبارة مخصوصة؛ تعليمًا له أن يستمد من المعنى المفهوم لا من العبارات المحفوظة، مُراعيًا في ذلك ما قالوه بميزان عادلٍ، مع شرح بديع في كثير من المواضع، جعلته تبصرةً للمتعلّم وذكرى للمعلم ينظر فيه من شاء؛ ليكون مُؤلَّفًا نافعًا لجميع الطلبة على اختلاف طبقاتهم إن شاء الله، وقد سِرتُ فيه على منهاج الدراسة بالمعاهد الدينية، والله ولي الهداية والتوفيق.</p>
+
+        <p class="author-sign">— الشيخ: يوسف نصر الدجوي</p>
+
+        <div class="section-head-wrap">
+            <h2 class="matn-section" id="intro" data-section="مُقَدِّمَةٌ">مُقَدِّمَةٌ</h2>
+            <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+            </svg>
+        </div>
+
+        <p><span class="matn-lead">الوضع في اللغة:</span> مصدرُ وَضَعَ الشيءَ في كذا؛ أي: جعل كذا حيزًا له، ويُطلق على معانٍ أخرى، كـ: <span class="ex">وضعت المرأة وضعًا</span>، و<span class="ex">وَضَعَ الدَّيْنَ عن غريمه وضعًا</span>... إلى غير ذلك<a href="#fn-1" id="fnref-1" class="fn-ref" title="عرض الهامش (١)">(١)</a>.</p>
+
+        <p><span class="matn-lead">وفي الاصطلاح:</span> هو تعيين اللفظ بإزاء المعنى بحيث يُفهم منه هذا المعنى عند العلم بذلك التعيين.</p>
+
+        <p><span class="matn-lead">وأما علم الوضع:</span> فهو علم يبحث عن أحوال اللفظ العربي من حيث ما يُعرَف به شخصيّة الوضع ونوعيته وخصوصه وعمومه إلى غير ذلك.</p>
+
+        <p><span class="matn-lead">وفائدته:</span> هي تلك المعرفة<a href="#fn-2" id="fnref-2" class="fn-ref" title="عرض الهامش (٢)">(٢)</a>، وهو من العلوم العربية؛ لأنه باحث عن أحوال اللفظ العربي، وكلُّ ما هو كذلك فهو من العلوم العربية.</p>
+
+        <div class="section-head-wrap">
+            <h2 class="matn-section" id="divisions" data-section="أقسام الوَضْعِ">أقسام الوَضْعِ</h2>
+            <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+            </svg>
+        </div>
+
+        <p>ينقسم الوضع إلى أقسام كثيرة باعتبارات مختلفة.</p>
+
+        <h3 class="matn-subsection" id="div-1" data-section="التقسيمُ الأَوَّلُ">التقسيمُ الأَوَّلُ</h3>
+
+        <p>ينقسم باعتبار اللفظ الموضوع إلى: شخصي ونوعي.</p>
+
+        <p><span class="matn-lead">فالشخصي:</span> ما كان اللفظ الموضوع فيه ملحوظًا بخصوصه بحيث يعمدُ الواضع إلى لفظ بعينه فيضعه لمعنى من المعاني أيًّا كان<a href="#fn-3" id="fnref-3" class="fn-ref" title="عرض الهامش (٣)">(٣)</a>، نحو <span class="ex">«زيد وإنسان»</span> فالوضع فيهما شخصي؛ لأنَّ اللفظ الموضوع قد لُحظ بخصوصه، وبذلك تعلم أنه لا علاقة بين شخصية الوضع وشخصية المعنى الموضوع له، فإنَّ شخصية الوضع لا ترجع إلا لتعيُّن اللفظ الموضوع وعدم لحظه بقانون كلي من غير نظر إلى المعنى.</p>
+
+        <p><span class="matn-lead">وأما الوضع النوعي:</span> فهو يُقابل هذا، وهو ألا يكون اللفظ الموضوع ملاحظًا بخصوصه، بل يكون داخلًا تحت قاعدة كلية بحيث تكون الجزئيات الكثيرة المندرجة تحتها موضوعة كلها بوضع واحد في وقت واحد، بمقتضى تلك القاعدة الكلية كما في وضع المشتقات؛ فإنَّ الواضع لم يضع <span class="ex">(ضاربًا)</span> بخصوصه و<span class="ex">(آكلًا)</span> بخصوصه و<span class="ex">(قائمًا)</span> بخصوصه إلى غير ذلك بحيث يكون منه أوضاع كثيرة بعدد أسماء الفاعلين مثلًا، بل وضع تلك الجزئيات كلها بوضع واحد، فقال: وضعت كل ما كان على زنة <span class="ex">(فاعل)</span> للدلالة على ذات وحدث منسوب إليها قائمًا بها أو صادرًا عنها، ووضعتُ كل ما كان على زنة <span class="ex">(مفعول)</span> للدلالة على ذات وحدث واقع عليها، إلى آخر المشتقات.</p>
+
+        <p>فأنت تراه قد استغنى بتلك القاعدة الكلية عن أن يستحضر كل جزئي من جزئيات أسماء الفاعلين والمفعولين، فيَضَعَهُ وضعًا خاصًّا به، بل رأى أن جميع جزئيات النوع لا تختلف دلالتها، فاكتفى بوضع واحد كلي لنوعها، عالمًا أنه لا يشذ عنه شيء من الجزئيات.</p>
+
+        <p>فتستخلص من هذا أنَّ الوضع النوعي هو أن يُؤخذ الموضوع عامًّا كليًّا غير منظور فيه إلى لفظ بخصوصه، وإن شئت قلت: الوضع النوعي: ما يُلحظ فيه الموضوع بوجه كليّ عام، والشخصي: ما يُلحظ فيه بعينه وشخصه، وإن شئت قلت: ما لا يُلاحظ فيه الموضوع بقانون كلي أو ما يدخُل تحت قاعدة عامة... إلى غير ذلك من العبارات.</p>
+
+        <p>كما تستخلص أيضًا أنه إنما سُمِّيَ الوضع شخصيًّا؛ لنسبته إلى شخص اللفظ الموضوع؛ فإنَّ اللفظ قد لُحِظ فيه بشخصه وعينه، وفي القسم الثاني سُمِّي الوضع نوعيًّا؛ لأنَّ الألفاظ الموضوعة فيه لم تُلْحَظْ بشخصها، وإنما لُحظت بنوعها.</p>
+
+        <p>هذا؛ ويدخل في الوضع النوعي وضع المشتقات كلها على ما ستسمع بعد، ووضع المجازات، والكنايات، والمركبات؛ إذ لا حاجة لتعدد الوضع فيها بتعدد جزئياتها، فإنها لا تختلف من تلك الحيثية، ففي وضع المجاز – مثلًا – يكفي الواضع أنْ يقول: وضعتُ كلَّ لفظ ليدل على المعنى الذي يكون بينه وبين معناه الأصلي علاقة من العلاقات المعتبرة، بشرط أن يكون معه قرينة مانعة من إرادة ذلك المعنى الأصلي في المجاز، أو غير مانعة في الكناية، كما يكفيه أن يقول: وضعتُ كلَّ مُسنَدٍ ومُسند إليه ليدل ذلك المُركَّب على انتساب المسند للمسند إليه على وجه الثبوت له أو الانتفاء عنه، ولا حاجة إلى وضع جزئي من جزئيات المُركّب أو المجاز أو الكناية؛ لأنها لا تختلفُ في الدلالة.</p>
+
+        <p>ثم لك أن تعتبر المجاز موضوعًا بوضع واحد لا يتعدد بتعدد العلاقات كما في عبارتنا السابقة، ولكَ أَنْ تَعتبرَهُ مُتعدِّدًا بتعددها، بأن يقول الواضع: وضعتُ كل سبب ليدل على مُسبّبه، وكلَّ مُسبّب للدلالة على سببه إذا لُحِظَتْ العلاقة والقرينة، وهكذا إلى آخر العلاقات.</p>
+
+        <p>ويقول الواضع في وضع المركبات على ذلك النحو:</p>
+        <ul class="sub-bullets">
+            <li>وضعتُ كل فعل وفاعل ليدل على ثبوت الفعل للفاعل على وجه قيامه به أو صدوره عنه.</li>
+            <li>وكل مبتدأ وخبر ليدل على ثبوت الخبر للمبتدأ كذلك.</li>
+            <li>وكل فعل غُيِّر إلى صيغة المبني لما لم يُسَمَّ فاعله مع مرفوعه ليدل على إسناده إليه على وجه الوقوع عليه<a href="#fn-4" id="fnref-4" class="fn-ref" title="عرض الهامش (٤)">(٤)</a>.</li>
+        </ul>
+        <p>وإن شئت اعتبرته وضعًا واحدًا بحيث يقول: وضعت كل مُركَّب إسنادي ليدل على ثبوت المُسند للمسند إليه، كما تقدم، والوضع نوعي على كل حال؛ لأنه يندرج تحته جزئيات كثيرة.</p>
+
+        <h3 class="matn-subsection" id="div-2" data-section="التقسيم الثاني">التقسيم الثاني</h3>
+
+        <p>ينقسم الوضع باعتبار آخر إلى: تحقيقي وتأويلي.</p>
+
+        <p><span class="matn-lead">فالتحقيقي:</span> ما لا يحتاج في دلالته على المعنى الموضوع له إلى قرينة، بل يدل عليه بنفسه.</p>
+
+        <p><span class="matn-lead">والتأويلي:</span> ما لا يدلُّ بنفسه، بل بوساطة القرينة، فتعلم من هذا أنَّ وضع المجازات كلّها تأويلي، وكذا الكنايات، وأن وضع الحقائق تحقيقي.</p>
+
+        <p>ومما ينبغي أنْ تَعرِفَهُ أنَّ الوضع متى كان تأويليًّا كان نوعيًّا لا محالة.</p>
+
+        <p>وأما إن كان تحقيقيًّا فقد يكون نوعيًّا، كما في وضع المشتقات لمعانيها الحقيقية، وكما في وضع المركبات كذلك. وقد يكون شخصيًّا، كما في أعلام الأشخاص وأسماء الأجناس المستعملة في حقيقتها.</p>
+
+        <p>فتلخص من هذا: أنَّ المُركَّبات وضعها نوعي سواء كانت حقائق أو مجازات أو كنايات، وأن المشتقات كذلك. وأما مفردات تلك المُركَّبات فقد يكون وضعها نوعيًّا، وقد يكون شخصيًّا، كما أنه قد يكون تحقيقيًّا، وقد يكون تأويليًّا.</p>
+
+        <p>وبعد أن علمت أنَّ هذه التقاسيم ليست من وجه واحد وإنما هي باعتبارات مختلفة؛ لم يشكل عليك ما شرحناه.</p>
+
+        <h3 class="matn-subsection" id="div-3" data-section="التقسيمُ الثَّالث">التقسيمُ الثَّالث</h3>
+
+        <p>ينقسم الوضع أيضًا إلى ثلاثة أقسام: وضع خاص لخاص، ووضع عام لعام، ووضع عام لخاص.</p>
+
+        <p><span class="matn-lead">أما الوضع الخاص للخاص:</span> فهو أنْ يُلحظ فيه المعنى الموضوع له من حيث خصوصه، سواءً كان موجودًا في الخارج كـ <span class="ex">زيد وعمرو</span>، أو مُقدَّرَ الوجود فيه كما في العلم الذي يَضَعُهُ الأبُ لِمَنْ سيُولد له، أو كان تعينه ذهنيًّا لا خارجيًّا كأعلام الأجناس على ما استظهره المحققون؛ نظرًا إلى تعينه الذهني، وسيَمُرُّ بك فرق لطيف بينه وبين اسم الجنس يُقرب إليك هذا<a href="#fn-5" id="fnref-5" class="fn-ref" title="عرض الهامش (٥)">(٥)</a>.</p>
+
+        <p><span class="matn-lead">وأما الوضع العام لموضوع له عام:</span> فهو أن يكون الموضوع له كليًّا ملحوظًا من حيث كلّيَّته، كوضع <span class="ex">الإنسان والحيوان والقيام والقعود</span> وسائر أسماء الأجناس لمعانيها الكلية.</p>
+
+        <p><span class="matn-lead">وأما الوضع العام لموضوع له خاص:</span> فهو أن يكون الموضوع له جزئيات كثيرة قد لوحظت بوجه كلي عام بدون أن يكون ذلك الكلي موضوعًا له ولكنه الوساطة والآلة في استحضار تلك الجزئيات الموضوع لها، كأسماء الإشارة والضمائر والأسماء الموصولة والحروف؛ فإنَّها كلها من قبيل الوضع العام لموضوع له خاص، فالموضوع له في اسم الإشارة مثلًا كـ <span class="ex">(هذا)</span> هو <span class="ex">زيد وعمرو وبكر والكتاب والفرس</span> ونحو ذلك من جزئيات المشار إليه المحسوس.</p>
+
+        <p>وقد أمكن الواضع أن يستحضر تلك الجزئيات الفائتة الحصر بوساطة اندراجها تحت أمر كليّ يُلحظه الواضع ويجعله آلة في الوضع، وهو في مثالنا هذا مطلق مفرد مذكّر مُشار إليه محسوس، فالكلي المذكور ليس هو الموضوع له عند المحققين، وإنما الموضوع له جزئيات ذلك المطلق، فالوضع هنا عام باعتبار آلته، كما أنه في القسم الذي قبله عام باعتبار الموضوع له. والفرق بين هذا والقسم الأول الذي هو وضع الخاص للخاص مع اشتراكهما في كون الموضوع له جزئيًّا مُعيَّنًا؛ هو أنَّ الموضوع له هناك واحد وهنا متعدد.</p>
+
+        <h4 class="matn-topic" id="div-3-note" data-section="التقسيم الثالث ← إيضاح وتتميم">إيضاح وتتميم</h4>
+
+        <p>مذهب المتقدمين، ومعهم السَّعْدُ: أنَّ هذا القسم لا وجود له؛ فَاسْمُ الإشارة والضمير والحروفُ والموصولات عندهم من القسم الثاني؛ أي من الوضع العام لموضوع له عام، فلا فرق عندهم بين اسم الإشارة ولفظ <span class="ex">(إنسان)</span> مثلًا، فـ <span class="ex">(إنسان)</span> موضوع لمطلق الحيوان الناطق، واسم الإشارة موضوع لمطلق مشار إليه محسوس.</p>
+
+        <p>وغاية الأمر: أنَّ أسماء الإشارة وما معها شَرَطَ فيها الواضعُ أَلَّا تُستعمَلَ إلا في جزئي خاص؛ ولذلك تسمعهم يقولون: إنها عند المتقدمين – أي ومعهم السعد وقد اشتهر ذلك عنه – كليات وضعًا جزئيات استعمالًا؛ لا يَعنُونَ أنَّ الواضع وضعها لتلك المُطلقات، ولكن اشترط أَلَّا تُستعمَلَ إِلَّا في الجزئيات، وعلى ذلك يكون الوضع عندهم منقسمًا قسمين لا إلى ثلاثة.</p>
+
+        <p>فلما جاء العضد والسيد وغيرهما من المتأخرين رأوا أن مذهب المتقدمين يلزم عليه أن تكون تلك الكلماتُ مُستعملة دائمًا في غير ما وُضِعَتْ له<a href="#fn-6" id="fnref-6" class="fn-ref" title="عرض الهامش (٦)">(٦)</a>، وأن الحروف لو كانت معانيها كليَّةً – كما يقول المُتقدمون – لكانت أسماء، وكانت مدلولاتها مستقلة بالمفهومية، فلم يكن هناك وجه لِجَعْلِها حروفًا، وأيضًا لا معنى لكون الشيء موضوعًا له مع عدم صحة الاستعمال فيه؛ فإنَّ أقل ما يترتب على الوضع صحة الاستعمال، ولو في بعض الأحوال<a href="#fn-7" id="fnref-7" class="fn-ref" title="عرض الهامش (٧)">(٧)</a>.</p>
+
+        <p>وأيضًا كان يجب على مذهبهم أن تكون الضمائر وأسماء الإشارة والموصولات نكرات لا معارف؛ لأنَّ المُعتبَر إنما هو حالة الوضع، والوضع فيها – على هذا الرأي الذي ذهب إليه المُتقدِّمون – إنما هو للكلي الذي لا تعيُّن فيه، فلما رأوا ذلك كله عدلوا عن مذهب المتقدمين وإن كان أقل كلفة.</p>
+
+        <p>وقالوا: بإثبات هذا القسم – أعني الوضع العام للموضوع له الخاص – فتكون أسماء الإشارة والموصولات والحروف والضمائر على مذهب العضد والسيد جزئيات وضعًا واستعمالًا، وعلى مذهب السعد ومن معه كليات وضعًا جزئيات استعمالًا.</p>
+
+        <p>وقد شَرَحْنَا لك ذلك وبَيَّنَّا لك وجهه بما لا تحتاج معه إلى غيره.</p>
+
+        <p>هذا؛ ولا شبهة في وجود تلك الأقسام الثلاثة التي هي الوضع الخاص للخاص، والوضع العام للعام، والوضع العام للخاص، في الوضع الشخصي كـ <span class="ex">زيد ورجل والذي</span>.</p>
+
+        <p>وأما الوضع النوعي: فلا يكاد يذكر فيه المتقدمون إلا قسمًا واحدًا، وهو الوضع العام لموضوع له عام، كأن يقول الواضع: وضعتُ كلَّ مُركَّب من المسند والمسند إليه ليدل على مُطلق ثبوت المُسند للمسند إليه، ولكن أثبت فيه المتأخرون القسمين الآخرين أيضًا على ضرب من التكلف وطريق من التعسف على عادتهم.</p>
+
+        <p>وجوزوا في وضع المُركَّب الخبري<a href="#fn-8" id="fnref-8" class="fn-ref" title="عرض الهامش (٨)">(٨)</a> مثلًا الذي جعله المتقدمون لمطلق الثبوت أن يُقال فيه: إنه موضوع لجزئيات ذلك الثبوت لا لذلك المطلق، وأن يكون وضع صيغة الماضي للدلالة على جزئيات الزمان الماضي والنسبة لا على مطلق الزمان والنِّسبة، فيكون من قبيل الوضع النوعي العام لموضوع له خاص.</p>
+
+        <p>وقد ازدادوا اعتسافًا في إثبات القسم الثالث فيه، وهو الوضع الخاص لموضوع له خاص، ومَثَّلُوا له بمثال فرضي لا يكاد يتحقق في الوجود؛ بأن يقول القائل: وضعتُ كلَّ مُركَّب من <span class="ex">(حاء) و(سين) و(نون)</span> على أي هيئة للدلالة على الذات المخصوصة، بحيث يكون علم تلك الذات هو تلك الحروف مكيفة بأي كيفيَّةٍ من الكيفيات، فالوضع نوعي؛ لأنَّ الواضع لم يعمد فيه إلى لفظ مخصوص، بل وَضَعَ جملة ألفاظ أدخلها تحت قانون كلي بوضع واحد، فكان نوعيًّا لذلك، وكان خاصًّا لخاص؛ لأنَّ الموضوع له قد لُحظ بخصوصه<a href="#fn-9" id="fnref-9" class="fn-ref" title="عرض الهامش (٩)">(٩)</a>.</p>
+
+        <h4 class="matn-topic" id="div-3-summary" data-section="التقسيم الثالث ← نتيجة مختصرة">نتيجة مختصرة لمجموع ما تقدم</h4>
+
+        <p>عُلِمَ مِمَّا تقدم، أنَّ شخصية الوضع بتشخص الموضوع ونوعيته بعمومه، وأنَّ خصوص الوضع بلحظ الموضوع له بشخصه وعمومه بلحظه بوجه كلي أو ملاحظته بعمومه، وأن كونه تحقيقيًّا يرجع إلى دلالته على معناه بنفسه، وكونه تأويليًّا يرجع إلى دلالته عليه لا بنفسه بل بالقرينة على ما مر بيانه وتفصيله.</p>
+
+        <h3 class="matn-subsection" id="div-4" data-section="التقسيم الرابع">التقسيم الرابع</h3>
+
+        <p><span class="matn-lead">اللفظ:</span> ينقسم باعتبار مدلوله إلى: كلي وجزئي.</p>
+
+        <p><span class="matn-lead">فالكلي:</span> هو ما تعرفه في المنطق، وهو ما لا يمنع نفس تصوره من وقوع الشركة فيه، وخاصته أنه يفهم الاشتراك.</p>
+
+        <p><span class="matn-lead">والجزئي:</span> بالعكس، فلك أن تحدَّه بأنه ما يمنع نفس تصوره من وقوع الشركة فيه أو ترسمه بأنه ما لا يفهم الاشتراك.</p>
+
+        <p><span class="matn-lead">اللفظ الذي مدلوله كلي<a href="#fn-10" id="fnref-10" class="fn-ref" title="عرض الهامش (١٠)">(١٠)</a>:</span></p>
+        <div class="matn-list">
+            <div class="matn-item"><span class="num-badge">١</span><span>ما يدل على حدث.</span></div>
+            <div class="matn-item"><span class="num-badge">٢</span><span>أو على ذات.</span></div>
+            <div class="matn-item"><span class="num-badge">٣</span><span>أو على مركب منهما.</span></div>
+            <div class="matn-item"><span class="num-badge">٤</span><span>أو ما يلتحق بذلك المركب.</span></div>
+        </div>
+
+        <p>وسنبين لك كلًّا منها أتم بيان<a href="#fn-11" id="fnref-11" class="fn-ref" title="عرض الهامش (١١)">(١١)</a>.</p>
+
+        <h4 class="matn-topic" id="div-4-event" data-section="التقسيم الرابع ← ما يدل على الحدث">ما يدل على الحدث</h4>
+
+        <p>الألفاظ التي تدل على الأحداث: هي المصادر كـ <span class="ex">القيام والقعود</span>، ووضع تلك المصادر من قبيل الوضع العام الشخصي لموضوع له عام، ولا بد أن تكون قد عرفت معنى ذلك مما قدمناه، ولكن لا بأس أن نبين لك وجهه؛ ليكون تطبيقًا على ما عرفت، فنقول:</p>
+
+        <p>«أما كونه عامًّا فلعموم الموضوع له<a href="#fn-12" id="fnref-12" class="fn-ref" title="عرض الهامش (١٢)">(١٢)</a>، وأما كون وضع تلك المصادر لموضوع له عام فلما علمت من أنها موضوعة للمدلول الكلي الملحوظ من حيث عمومه<a href="#fn-13" id="fnref-13" class="fn-ref" title="عرض الهامش (١٣)">(١٣)</a>، وأما كونه شخصيًّا فلأنَّ الواضع عمد إلى كل لفظ من ألفاظ المصادر بعينه ووَضَعه لحدثِهِ الذي يدل عليه، وهو مضطر لأن يضع <span class="ex">الضرب</span> لمدلوله بوضع يخصه، و<span class="ex">الأكل</span> لمدلوله بوضع يخصه، وهكذا فهناك أوضاع بعدد مواد المصادر، ولا يُمكنه جمعها في وضع واحد؛ لضرورة اختلاف مدلولاتها».</p>
+
+        <h4 class="matn-topic" id="div-4-generic" data-section="التقسيم الرابع ← اسم الجنس">الكلام على اسم الجنس<a href="#fn-14" id="fnref-14" class="fn-ref" title="عرض الهامش (١٤)">(١٤)</a></h4>
+
+        <p>المراد باسم الجنس هنا: ما يُقابل المصدر والمشتق مما دلَّ على كلي، كـ <span class="ex">رجل وأسد</span>، ووضع اسم الجنس مِن قبيل الوضع الشخصي العام لموضوع له عام، أما شخصيَّتُه فَلِتَتَبُّع الواضع مواد الألفاظ ووضعها لمدلولاتها مادةً مادةً؛ لضرورة اختلاف المدلولات، وعدم إمكان جمعها في وضع واحد نوعي؛ لأنَّ ذلك لا يكون إلا عند اتحاد الدلالة، «فكُنْ ممَّن يفهم أسرار المسائل، ولا تكن مُقلِّدًا يحكي ما سَمِعَ منها».</p>
+
+        <p>وأما كونه عامًّا لعام فلكون الموضوع له كليًّا ملحوظًا من جهة عمومه.</p>
+
+        <h4 class="matn-topic" id="div-4-derived" data-section="التقسيم الرابع ← المشتق والفعل">الكلام على المُشْتَقِّ</h4>
+
+        <p>المشتق ما عدا الفعل: يدلُّ على ذات وحدث ونسبة بينهما يُقصد بها ربط ذلك الحدث بتلك الذات، ونعني بالذات ما يشمل المكان في اسم المكان والزمان في اسم الزمان، ولهذا صح الحكم عليه؛ نظرًا إلى ما فيه من الذات، والحكم به؛ نظرًا إلى ما فيه من الحدث.</p>
+
+        <p>أما وضعه فيجب أنْ يَلْحَظ فيه الواضع مادته، وأنْ يُلاحظ هيئته؛ لأنَّ لكل منهما دلالة تغاير دلالة الآخر، وَلْنُقدِّم لك كلامًا على المادة والهيئة أولًا، ثم نتبع ذلك بالكلام على وضعهما، فنقول:</p>
+
+        <p><span class="matn-lead">أما المادة:</span> فهي عبارةٌ عن الحروف غير مُراعى فيها الحركات والسكنات والترتيب.</p>
+
+        <p><span class="matn-lead">وأما الهيئة:</span> فهي عبارة عن تلك الحركات والسكنات وذلك الترتيب.</p>
+
+        <p>أما وضعه باعتبار المادة بشرط أن تكون معروضة للهيئة: فهو من قبيل الوضع العام النوعي لموضوع له عام؛ بأن يقول الواضع: وضعتُ كلَّ مُشتق ليدل على مدلول مبدأ اشتقاقه، ولا حاجة لأن يضع كل مادة من مواد المشتقات على حدتها؛ فإنَّ ذلك الوضع كافٍ فيها، وكلُّها مُتحدة في تلك الدلالة.</p>
+
+        <p>وأما اختلاف المدلولات من <span class="ex">الضرب والأكل والشرب</span> ونحوها: فقد تكفلت به أوضاع المصادر المختلفة التي هي بعدد تلك المدلولات<a href="#fn-15" id="fnref-15" class="fn-ref" title="عرض الهامش (١٥)">(١٥)</a>، فلا حاجة بعد ذلك إلى كثرة الأوضاع الشخصية في المشتقات<a href="#fn-16" id="fnref-16" class="fn-ref" title="عرض الهامش (١٦)">(١٦)</a>.</p>
+
+        <p>هذا؛ وإنما قلنا: (بشرط أن تكون معروضة للهيئة)؛ دفعًا لِمَا يُقال: إِنَّ المادة قد توجد ولا دلالة لها على الحدث، كما إذا قَدَّمْتَ <span class="ex">(الراء)</span> أو <span class="ex">(الباء)</span> على <span class="ex">(الضاد)</span> في <span class="ex">(ضرب)</span>، أو ضَمَمْتَ <span class="ex">(الضاد)</span> وسكنتَ <span class="ex">(الراء)</span> مثلًا.</p>
+
+        <p>وأما وضعه باعتبار الهيئة العارضة للمادة<a href="#fn-17" id="fnref-17" class="fn-ref" title="عرض الهامش (١٧)">(١٧)</a> فهو من قبيل الوضع العام النوعي لموضوع له عام؛ بأن يقول الواضع:</p>
+        <ul class="sub-bullets">
+            <li>وضعتُ كل ما كان على زنة <span class="ex">(فاعل)</span> ليدل على ذات وحدث ينتسب إليها بالقيام بها أو الصدور عنها.</li>
+            <li>وكل ما كان على زنة <span class="ex">(مِفْعال)</span> ليدل على ذات وحدث ينتسب إليها كذلك على وجه الكثرة والتكرار.</li>
+            <li>وكلَّ ما كان على زنة <span class="ex">(مِفْعَل)</span> – بكسر الميم – ليدل على ذات وهي آلة الفعل، وحدث ينتسب إليها على وجه أنها آلة فيه.</li>
+            <li>وكل ما على زنة <span class="ex">(مَفْعَل)</span> – بفتح الميم – ليدل على مكان أو زمان وحدث ينتسب إلى ذلك بالوقوع فيه... إلخ.</li>
+        </ul>
+
+        <p><span class="matn-lead">فالخلاصة:</span> أنَّ المُشتق يدلُّ على الحدث بمادته، وعلى ما عدا ذلك بهيئته، والوضع فيهما نوعي، وهو من قبيل الوضع العام لموضوع له عام فيهما جميعًا على التحقيق المعقول، ولا بأسَ أَنْ نَزِيدَكَ إيضاحًا بالكلام على خصوص الفعل<a href="#fn-18" id="fnref-18" class="fn-ref" title="عرض الهامش (١٨)">(١٨)</a>، فنقول:</p>
+
+        <p>«الفعل يدل على الحدث والزمان والنسبة». وقد سَبَقَ لك أنَّ المُشتق ما عدا الفعل مُركب من الذات والحدث والنسبة<a href="#fn-19" id="fnref-19" class="fn-ref" title="عرض الهامش (١٩)">(١٩)</a>.</p>
+
+        <p><span class="matn-lead">أما الكلام على وضعه باعتبار مدلولاته الثلاثة:</span> فهو بالنظر إلى حدثه الدال عليه بمادته من قبيل الوضع العام النوعي لموضوع له عام، كما سبق نظيره في الكلام على المشتقات، ولا فرق بينه وبينها في هذا.</p>
+
+        <p>وأما وضعه للزَّمانِ والنِّسبة اللذين يدلُّ عليهما بهيئته وصيغته: فهو من الوضع العام لموضوع له خاص «على ما يقولون»؛ بأن يقول الواضع مثلًا<a href="#fn-20" id="fnref-20" class="fn-ref" title="عرض الهامش (٢٠)">(٢٠)</a>: وضعتُ كلَّ ما كان على هيئة <span class="ex">فعل</span> للدلالة على كل جزئي من جزئيات الزمان الماضي<a href="#fn-21" id="fnref-21" class="fn-ref" title="عرض الهامش (٢١)">(٢١)</a>، وكلَّ جزئي من جزئيات النسبة إلى آحاد الفاعلين، فيكون الموضوع له هو جزئيات الزمان والنسبة شأن الوضع العام للموضوع له الخاص.</p>
+
+        <p>وليس يخفى عليك أنَّ الغرض لم يتعلق بجزئيات الزمان والنسبة، ولا دلالة للفعل وضعًا ولا استعمالًا على شيء خاص من تلك الجزئيات، فالأوجه أنه موضوع لمطلق الزمان والنسبة، فيكون من قبيل الوضع العام لموضوع له عام، وحينئذ يلتحق بأخواته من المشتقات، ولا يكون بينه وبينها فرق أصلًا لا في المادة ولا في الهيئة. ولعلَّكَ لم تَنْسَ ما سبق لك من أنَّ المتقدمين لا يكادون يعرفون في الوضع النوعي إلا ذلك القسم.</p>
+
+        <h4 class="matn-topic" id="div-4-verb-diff" data-section="التقسيم الرابع ← فروق بين الفعل وغيره">فروق بين الفعل وغيره</h4>
+
+        <p>الفرق بين الفعل وغيره من المشتقات: أنَّ النِّسبة تُعتَبَرُ أولًا من جانب الحدث في الفعل، ومن جانب الذات في غيره من المشتقات، بمعنى أنَّ الواضع لحظ الذات أولًا ثمَّ نَسَب إليها الحدث في غير الفعل، ولحظ الحدث أولًا ثمَّ نَسَبه إلى الفاعل، وأنَّ طرفي النِّسبة مدلولان لما عدا الفعل من المشتقات.</p>
+
+        <p><span class="matn-lead">وأما الفعل:</span> فإنه لا يدلُّ وضعًا إلا على أحد طرفيها، وهو المنسوب.</p>
+
+        <p><span class="matn-lead">وأما الطرف الثاني:</span> فإنَّما يدل عليه التزامًا فقط، ويُفرق بين الفعل والمشتق أيضًا بأنَّ الفعل لا يقع إلا محكومًا به؛ لأنَّ وضعه على أن يدل على حدث يقصد انتسابه إلى غيره.</p>
+
+        <p><span class="matn-lead">وأما غيره من المشتقات:</span> فهو صالح لأن يحكم عليه نظرًا إلى ما فيه من الذات، وبه نظرًا إلى ما فيه من الوصف<a href="#fn-22" id="fnref-22" class="fn-ref" title="عرض الهامش (٢٢)">(٢٢)</a>.</p>
+
+        <div class="matn-soft-note">
+            <p><span class="matn-lead">تنبيه:</span> ما قرَّرناه في وضع المشتقات هو مذهب الجمهور، وذهب بعضهم إلى أنَّ الوضع النوعي كلَّه مِن قبيل الوضع العام للموضوع له الخاص؛ بأن يُلْحَظ معانٍ غير محصورة بمفهوم إجمالي، ويُعين بإزائها ألفاظ غير محصورةٍ ملحوظة بمفهوم إجمالي آخر تعيينًا إجماليًّا على انقسام الآحاد إلى الآحاد؛ بأن يُعين لفظ منها لمعنى من تلك المعاني، ولفظ آخر لمعنى آخر، وثالث لثالث... وهكذا، وليس هذا إلا وضعًا عامًّا للموضوع له الخاص، فإذا رأيت في مباحث الوضع النوعي الذي ستراه في كثير من المواضع ما يُخالف هذا فَاعْلَمْ أَنَّنا قد اقتصرنا على أحد الرأيين، وليس يَضِيرُكَ ذلك بعد هذا البيان.</p>
+        </div>
+
+        <h4 class="matn-topic" id="div-4-particular" data-section="التقسيم الرابع ← ما يدل على الجزئي">ما يدل على الجزئي</h4>
+
+        <p><span class="matn-lead">الذي يدل على الجزئي:</span></p>
+        <div class="matn-list">
+            <div class="matn-item"><span class="num-badge">١</span><span>هو الأعلام الشخصية.</span></div>
+            <div class="matn-item"><span class="num-badge">٢</span><span>وأسماء الإشارة.</span></div>
+            <div class="matn-item"><span class="num-badge">٣</span><span>والضمائر.</span></div>
+            <div class="matn-item"><span class="num-badge">٤</span><span>والموصولات.</span></div>
+            <div class="matn-item"><span class="num-badge">٥</span><span>والحروف.</span></div>
+        </div>
+
+        <p>فتلخص أنَّ الذي يدلُّ على الكلي أربعة أشياء، وهي: المصدر واسم الجنس والفعل والمُشتق، وأنَّ الذي يدلُّ على الجزئي خمسة أشياء، وهي ما علمت<a href="#fn-23" id="fnref-23" class="fn-ref" title="عرض الهامش (٢٣)">(٢٣)</a>.</p>
+
+        <h4 class="matn-topic">فَائِدَةٌ</h4>
+        <div class="matn-soft-note">
+            <p>هذه الثلاثة – أعني اسم الإشارة والموصول والضمير – تُشارك الحرف في أن معانيها جزئيَّةٌ، وأنَّ الوضع لها من قبيل الوضع العام للموضوع له الخاص مثل الحروف، وتُفارقها في أنَّ معانيها مُستقلة بالمفهومية غير مُتوقفة على انضمام غيرها إليها؛ ولذلك كانت صالحة لأن يُحكم عليها وبها.</p>
+            <p style="margin-bottom: 0;">وأما احتياجها إلى قرينة، كالتكلم والإشارة الحسية والصلة المعهودة، فلتعيُّن الجزئي المراد؛ لِمَا علمت أنها موضوعة للجزئيات الكثيرة، فهي صالحة بمقتضى وضعها لكل جزئي من تلك الجزئيات لولا القرينة<a href="#fn-24" id="fnref-24" class="fn-ref" title="عرض الهامش (٢٤)">(٢٤)</a>.</p>
+        </div>
+
+        <div class="section-head-wrap">
+            <h2 class="matn-section" id="definites" data-section="الكلام على المعارفِ والنَّكِراتِ">الكلام على المعارفِ والنَّكِراتِ</h2>
+            <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+            </svg>
+        </div>
+
+        <p>لسنا نتكلم الآن على أحكام جديدة وقواعد مجهولة لم تسبق لك، وإنما نريد بذلك تمرينك بكثرة التطبيق على ما علمت.</p>
+
+        <h3 class="matn-subsection" id="pronouns" data-section="المعارف ← الضمائر والأعلام والمنادى والإضافي">الضمائر والأعلام والمحلّى بأل والمنادى والإضافي</h3>
+
+        <p><span class="matn-lead">أما الضمائر:</span> فوضعها من قبيل الوضع العام لموضوع له خاص، فمدلولها جزئي لا كلي على ما رآه كثير من المحققين، كالعضد والسيد، وإن كانت آلة الوضع كليَّةً، بأن يقول الواضع: وضعت لفظة <span class="ex">(أنا)</span> لكل جزئي من جزئيات مطلق مفرد مُتكلّم، و<span class="ex">(أنت)</span> لكل جزئي من جزئيات مطلق مفرد مُخاطَب مُذكَّر، و<span class="ex">(هو)</span> لكل جزئي من جزئيات مطلق مفرد غائب مُذكَّر، فالموضوع له هو تلك الجزئيَّاتُ المُعيَّنة، وآلة الوضع هو ذلك المطلق الذي استحضرت به تلك الجزئيات، وليس يغيب عنك أنَّ هذا المطلق هو الذي يجعله السعد ومن معه هو الموضوع له، واسم الإشارة والموصول مثل الضمير في كل ذلك.</p>
+
+        <p><span class="matn-lead">وأما العَلَمُ الشخصي:</span> فظاهر أنه من قبيل الوضع الخاص لموضوع له خاص.</p>
+
+        <p><span class="matn-lead">وكذلك العلم الجنسي:</span> نظرًا إلى تعينه الذهني.</p>
+
+        <p><span class="matn-lead">وأَمَّا المُحلَّى بأل والمُنادى:</span> فهُمَا مِن قبيل الوضع النوعي العام لموضوع له خاص؛ بأن يقول الواضع: وضعتُ كلَّ مُحلَّى باللام ليدل على كل جزئي من جزئيات مطلق معهود بين المُتكلّم والمُخاطب، أو مُطلَق مُستغرق لجميع أفراده، أو مُطلَق حقيقةٍ لم يقصد وجودها في ضمن الأفراد<a href="#fn-25" id="fnref-25" class="fn-ref" title="عرض الهامش (٢٥)">(٢٥)</a>.</p>
+
+        <p>ويقول في وضع المُنادى: وضعتُ كلَّ مُنادى مقصود ليدل على كل جزئي من جزئيات المطلوب إقباله.</p>
+
+        <p>هذا؛ ولا يشتبه عليكَ أنَّ للمُحلَّى باللام قبل دخولها عليه وضعًا آخر كوضع أسماء الأجناس في نحو <span class="ex">الرَّجُل</span> أو المشتقات في نحو <span class="ex">الضارب</span>، وللمنادى وضعًا آخر قبل دخول حرف النداء عليه كذلك، نحو: <span class="ex">يا رجل</span> و<span class="ex">يا ضارب</span>، فكُنْ مِن المستبصرين المتيقظين.</p>
+
+        <p><span class="matn-lead">وأما المُركَّبُ الإضافي:</span> فهو من قبيل الوضع النوعي العام لموضوع له عام؛ بأن يقول الواضع: وضعتُ كلَّ مُركَّب إضافي ليدل على مطلق تقييد الأول بالثاني، فهو نوعي لوضعه جميع المركبات الإضافية بوضع واحد، وكان عامًّا لعام لوضعه لمطلق التقييد<a href="#fn-26" id="fnref-26" class="fn-ref" title="عرض الهامش (٢٦)">(٢٦)</a>.</p>
+
+        <p>هذا؛ وغير خاف عليك أنَّ هذا الوضع لمجموع المركب الإضافي من حيث هو مُركب إضافي.</p>
+
+        <p>وأما المضاف والمضاف إليه فلكل منهما وضع يخصه، وهو:</p>
+        <ul class="sub-bullets">
+            <li><span class="matn-lead">إما شخصي:</span> كما في: <span class="ex">غلام زيد</span>.</li>
+            <li><span class="matn-lead">وإما نوعي:</span> كما في: <span class="ex">ضارب الجاني</span>.</li>
+            <li><span class="matn-lead">وإِمَّا مُختلِفٌ:</span> كما في: <span class="ex">ضارب زيد</span>، فتفطن ولا تغفل.</li>
+        </ul>
+
+        <h3 class="matn-subsection" id="indefinite" data-section="الكلام على النَّكِرَةِ">الكلام على النَّكِرَةِ<a href="#fn-27" id="fnref-27" class="fn-ref" title="عرض الهامش (٢٧)">(٢٧)</a></h3>
+
+        <p>وأما وضع النكرة: فمن قبيل الوضع الشخصي العام لموضوع له عام؛ بأن يقول الواضع: وضعت <span class="ex">رجلًا</span> لِيَدُلَّ على الذكر البالغ من بني آدم، وكذا <span class="ex">(شَجَر وحَجَر وحيوان وإنسان)</span> إلى غير ذلك، فهو شخصي؛ لكونه قد تعلق بالألفاظ بأعيانها، وعام لعام لكون المدلول فيه كليًّا ملحوظًا من حيث كليته<a href="#fn-28" id="fnref-28" class="fn-ref" title="عرض الهامش (٢٨)">(٢٨)</a>.</p>
+
+        <h3 class="matn-subsection" id="derived-forms" data-section="المثنى والمجموع والمصغّر والمنسوب">الكلام على المثنى والمجموع والمُصغَّرِ والمنسوب</h3>
+
+        <p><span class="matn-lead">وضع المثنى:</span> الوضع في هذه الأربعة من قبيل الوضع العام النوعي لموضوع له خاص؛ بأن يقول الواضع: وضعتُ كل اسم في آخره ألف ونون مزيدتان أو ياء ونون كذلك لِيَدُلَّ على اثنين من مُسمَّى مُفرده<a href="#fn-29" id="fnref-29" class="fn-ref" title="عرض الهامش (٢٩)">(٢٩)</a>، ثم يعتبر توزيع ألفاظ المثنيات كـ <span class="ex">رجلين وامرأتين وضاربين وقائمين</span> إلخ على تلك المدلولات بحيث يكون لكل اثنين واحد من تلك المثنيات.</p>
+
+        <p><span class="matn-lead">ووضع الجمع:</span> ويقول في وضع الجمع: وضعت كل ما كان آخره «واوًا ونونًا» في حالة الرفع أو ياء ونونًا في حالتي النصب والجر، أو تغير مُفرده إلى وزن من أوزان جمع التكسير المخصوصة، أو كان آخره «ألفًا وتاءً» مزيدتين لِيَدُلَّ على كل جزئي من جزئيات مطلق الجمع؛ أي جزئيات ذلك المفهوم الكلي «وهو أكثر من اثنين»، ثم يرتكب التوزيع، بأن تُعطى كل صيغة من صيغ الجموع لكل جزئي من جزئيات ذلك المفهوم على قياس المثنى.</p>
+
+        <p><span class="matn-lead">ووضع المنسوب:</span> ويقول في وضع المنسوب: وضعتُ كلَّ ما اتَّصلَتْ به «ياءٌ» مُشدَّدةٌ زائدة لِيَدلَّ على كل جزئي من جزئيات المنسوب إلى الخالي منها، ثم يرتكب التوزيع.</p>
+
+        <p><span class="matn-lead">ووضع المصغّر:</span> ويقول في وضع المُصغَّرِ: وضعتُ كلَّ ما كان على زِنَةِ <span class="ex">(فُعَيْل)</span> أو <span class="ex">(فُعَيْعِل)</span> أو <span class="ex">(فُعَيْعِيل)</span> لِيَدُلَّ على كلّ جزئي من جزئيات مفهوم الحقير أو الصغير، فالجميع على نمط واحد<a href="#fn-30" id="fnref-30" class="fn-ref" title="عرض الهامش (٣٠)">(٣٠)</a>، وبيان نوعيَّةِ الوضع وعمومه واضح مما تقدم مرارًا.</p>
+
+        <div class="section-head-wrap">
+            <h2 class="matn-section" id="particles" data-section="الكلام على الحروف">الكلام على الحروف</h2>
+            <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+            </svg>
+        </div>
+
+        <p><span class="matn-lead">الحرف:</span> لفظ موضوع لمعنى غير مستقل بالمفهومية، وشرح هذا أنَّ معاني الحروف ليست مقصودةً لذاتها، وإنما يُؤتى بها لتعرف حال الغير، مثلًا: إذا قلت: <span class="ex">سرتُ من البصرة إلى الكوفة</span> أو <span class="ex">قطعتُ بالسكين</span>؛ لم تُرِدْ بذلك إلا تبيين حالٍ من أحوال البصرة، وهو أنها مبتدأ منها، وحال من أحوال السير، وهو أنه قد ابتدئ من البصرة، وكذلك أتيت بـ <span class="ex">«إلى»</span> لتبيين حال من أحوال الكوفة بأنها قد انتهى إليها السير، وحال من أحوال السير، وهو أنه قد انتهى عند الوصول إلى الكوفة، وأتيتَ <span class="ex">«بالباء»</span> في قولك: <span class="ex">«قطعتُ بالسكين»</span> لتبيين حال من أحوال السكين، وهو أنها كانت مقطوعًا بها<a href="#fn-31" id="fnref-31" class="fn-ref" title="عرض الهامش (٣١)">(٣١)</a>، وحال من أحوال القطع، وهو أنه كان بالسكين.</p>
+
+        <p>وقس على ذلك، فأنت ترى الحرف لم يُؤْتَ به إلَّا لتعرف حال غيره؛ ولهذا كان لا بدَّ من انضمام غيره إليه، وليس يُعقل له معنى إلَّا بوساطة ذلك الغير، فمعنى الحرفِ مُتوقِّفٌ في استفادته على غيره؛ ولذلك يجعلون <span class="ex">(في)</span> سببية في قولهم: الحرف كلمة دلت على معنى في غيرها<a href="#fn-32" id="fnref-32" class="fn-ref" title="عرض الهامش (٣٢)">(٣٢)</a>.</p>
+
+        <p>وإذا دقَّقْتَ النَّظر وجدت ذلك المعنى في الغير أيضًا؛ لأنه حال من أحواله، وشأن من شؤونه، ولهذا كان الحرف غير صالح للحكم عليه ولا به<a href="#fn-33" id="fnref-33" class="fn-ref" title="عرض الهامش (٣٣)">(٣٣)</a>؛ لأنه كالمرآة التي لم تُقصد لذاتها، وإنما قُصِدَتْ ليتراءى فيها غيرها، وما دمت ناظرًا إليها من أجل غيرها فمحال أن تكون محكومًا عليها أو بها؛ لأن وجهة النفس لما يتراءى في المرآة لا للمرآة، وإلا كانت مقصودة بالحكم، وهو خلاف الفرض.</p>
+
+        <p>وبهذا تبين غاية البيان أنَّ معاني الحروف غير مستقلة بالمفهومية وغير مقصودة لذاتها، وبذلك يُرَدُّ قولُ المُتقدّمين إنها موضوعة للأمور الكلية، كالابتداء المطلق في <span class="ex">(من)</span> والاستعلاء المطلق في <span class="ex">(على)</span>... إلخ؛ لِما يلزم ذلك من أنها تكون أسماء كلفظة <span class="ex">الابتداء والاستعلاء</span> لا حروفًا، وهو غير المجمع عليه.</p>
+
+        <p>ويَلزَمُ عليه أيضًا أن تكون تلك الحروف موضوعة للكليات مع عدم صحة استعمالها فيها ووجوب استعمالها في غير ما وضعت له، وهو بعيد، إن لم يكن باطلًا، ويَلزَمُ عليه أيضًا أنها مجازات لا حقائق لها، وفيه خلاف، وإن كان الحق صحتَه. وبيان ذلك أنَّ <span class="ex">(من)</span> – مثلًا – لا تُستعمَلُ إِلَّا في الابتداء الجزئي الذي يُقصد به ابتداء شيء مخصوص من شيء مخصوص، ولم يُؤتَ بها إلا لتبيين حال هذين الشيئين، وهو – على رأي السعد – غير الموضوع له الذي هو معنى الابتداء الكلي<a href="#fn-34" id="fnref-34" class="fn-ref" title="عرض الهامش (٣٤)">(٣٤)</a>.</p>
+
+        <p>وقد ألف العضد رسالته في الوضع لتحقيق ما وضع له الحرف واسم الإشارة والضمير والموصول، واختار أنَّها كلها موضوعة بالوضع العام لموضوع له خاص؛ بِجَعْل الموضوع له فيها هو الجزئيات، وجعل آلة الوضع كلية، كما هو قانون ذلك القسم، فالموضوع له في <span class="ex">(على)</span> – مثلًا – هو الاستعلاءات الجزئية كاستعلاء <span class="ex">زيد على الفرس</span> و<span class="ex">عمرو على السطح</span> وهَلُمَّ جرًّا<a href="#fn-35" id="fnref-35" class="fn-ref" title="عرض الهامش (٣٥)">(٣٥)</a>. وآلة الوضع التي أمكن الواضع أن يستحضر بها تلك الجزئيات الكثيرة هو مطلق استعلاء.</p>
+
+        <p>وَلْنُتَمِّمْ لكَ الموضوع بذكر بقية الأقسام الأربعة التي اعتنى بها العضد في رسالته غاية الاعتناء؛ زيادةً في تمرينك، وحرصًا على تمكين العلم من نفسك، فنقول:</p>
+        <ul class="sub-bullets">
+            <li>الموضوع له في <span class="ex">(الموصول)</span> هو كل جزئي من جزئيات مفهوم من عُهد انتساب الصلة إليه، وآلة الوضع فيه هي ذلك المفهوم الكلي.</li>
+            <li>والموضوع له في <span class="ex">(اسم الإشارة)</span> هو جزئيات المشار إليه المحسوس، وآلة الوضع فيه هي مُطلَقُ مُشار إليه محسوس.</li>
+            <li>والموضوع له في <span class="ex">(ضمير المخاطب)</span> هو جزئياتُ المُخاطَب المُذكَّر، وآلة الوضع مُطلَق مُخاطَب مُذكَّر... وهَلُمَّ جَرَّا.</li>
+        </ul>
+
+        <p>وليس يغيب عنك بعد ما سَبَقَ لك مكان الخلاف والوفاق بين السعد والسيد في ذلك<a href="#fn-36" id="fnref-36" class="fn-ref" title="عرض الهامش (٣٦)">(٣٦)</a>، وقد أطَلْنَا في هذا المقام اعتناء بما يعتني به الناس.</p>
+
+        <p>وأما أسماء حروف التهجي فليست من هذا القبيل رأسًا، وكان ينبغي ألا يشتبه في ذلك؛ فإنَّ لفظة <span class="ex">«باء أو تاء أو جيم»</span> – مثلًا – لا تدل في أصل وضعها على شيءٍ مُعيَّن، وإنما تدلُّ على المفهوم الكلي الصادق على كل <span class="ex">«باء وتاء وجيم»</span> فكيف تكون موضوعة للجزئيات كحروف المعاني من نحو: <span class="ex">«من وعلى»</span>، وهو واضح لا يحتاج إلى الإطالة فيه؛ بل ولا إلى النص عليه، لولا أنَّ بعض الأكابر قد توقف فيه كالسمرقندي وغيره.</p>
+
+        <p>وإلى هنا انتهى منهاج دراستك – أيُّها الطالب – غير أنَّنا رَأَيْنَا أَنْ نُقرِّبَ لك الطريق، ونأخذ بك عن مظان التفريق، ونذكر لك خلاصة بديعة فيها روح التقسيمات ولبابها، فنقول:</p>
+
+        <div class="section-head-wrap">
+            <h2 class="matn-section" id="summary" data-section="خلاصة بديعة">خلاصة بديعة<a href="#fn-37" id="fnref-37" class="fn-ref" title="عرض الهامش (٣٧)">(٣٧)</a></h2>
+            <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+            </svg>
+        </div>
+
+        <p><span class="matn-lead">الوضع ينقسم سبعة أقسام:</span></p>
+
+        <div class="summary-list">
+            <div class="summary-row">
+                <div class="summary-head">
+                    <span class="num-badge">١</span>
+                    <div><span class="matn-lead">وضع شخصي تحقيقي خاص لخاص:</span> وليس يدخل في هذا القسم إلا الأعلام الشخصية، وكذا الأعلام الجنسية على رأي.</div>
+                </div>
+            </div>
+
+            <div class="summary-row">
+                <div class="summary-head">
+                    <span class="num-badge">٢</span>
+                    <div><span class="matn-lead">وضع تحقيقي شخصي عام لعام:</span> ويدخل في هذا القسم وضع المصادر وأسماء المصادر وأسماء الأجناس، وكذا أعلام الأجناس على رأي.</div>
+                </div>
+            </div>
+
+            <div class="summary-row">
+                <div class="summary-head">
+                    <span class="num-badge">٣</span>
+                    <div><span class="matn-lead">وضع تحقيقي شخصي عام لموضوع له خاص:</span> ويدخل في هذا القسم أسماء الإشارة والموصولات والضمائر والحروف.</div>
+                </div>
+                <div class="summary-subnote">وأما النكرات فلا وجه لدخولها في هذا القسم؛ بل هي داخلة في قسم العام للعام، وقد علمت وجهَهُ فيما قدَّمْنَاه.</div>
+            </div>
+
+            <div class="summary-row">
+                <div class="summary-head">
+                    <span class="num-badge">٤</span>
+                    <div><span class="matn-lead">وضع نوعي تحقيقي خاص لخاص:</span> وقد سبق لك أنه لا يكادُ يُوجَدُ، ولم يُمثلوا له إلا بالأمثلة الفرضية أو التعسفية، وأظهر شيء لهم في ذلك هو وضعُ الرَّجُلِ أعلامًا كثيرةً لابنه المُشخّص بقاعدة كلية، كأن يقول: وضعتُ كل ما كان مُركّبًا من كذا وكذا لِيَدُلَّ على ابني هذا.</div>
+                </div>
+            </div>
+
+            <div class="summary-row">
+                <div class="summary-head">
+                    <span class="num-badge">٥</span>
+                    <div><span class="matn-lead">وضع نوعي تحقيقي عام لعام:</span> ويدخل فيه وضع المشتقات مادةً وهيئة ما عدا هيئة الفعل، كما يدخل فيه المُركَّبات التوصيفية والإضافية والخبرية والإنشائية بجميع أنواعها.</div>
+                </div>
+            </div>
+
+            <div class="summary-row">
+                <div class="summary-head">
+                    <span class="num-badge">٦</span>
+                    <div><span class="matn-lead">وضع نوعي تحقيقي عام لخاص:</span> ويدخل فيه وضع هيئات الأفعال لجزئيات الزمان والنسبة، كما يدخل فيه المحلى بـ <span class="ex">«أل»</span> والمنادى والمثنى والمجموع والمُصغَّرُ والمنسوب كما تقدم.</div>
+                </div>
+            </div>
+
+            <div class="summary-row">
+                <div class="summary-head">
+                    <span class="num-badge">٧</span>
+                    <div><span class="matn-lead">وضع تأويلي عام، ولا يكون إلا نوعيًّا:</span> وهو وضع المجازات والكنايات.</div>
+                </div>
+            </div>
+        </div>
+
+        <p>وقد جَرَيْنَا في هذه الخلاصة على رأي المتأخرين، وعلى الطريقة المشهورة فيما بينهم، وليس يَغِيبُ عنكَ أنَّ المُتقدمين يجعلون كل ما رأيته داخلًا في وضع العام للخاص من الوضع العام للعام؛ لأنهم لا يَرَوْنَ وضع العام للخاص.</p>
+
+        <p>والله يتولَّى هُدَاكَ فِي عِلْمِكَ وعَمَلِك.</p>
+
+        <p>وهذه فوائد أَهْدَيْنَاهَا إليك، فَأَلْقِ سَمْعَكَ لِمَا سَيُلْقَى عليك، وستنتفع بها كلها إن شاء الله.</p>
+
+        <div class="section-head-wrap">
+            <h2 class="matn-section" id="benefits" data-section="فَوائِدُ مُتمِّمَةٌ">فَوائِدُ مُتمِّمَةٌ</h2>
+            <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+            </svg>
+        </div>
+
+        <h3 class="matn-subsection" id="f-1" data-section="الفوائد ← الأولى: اسم الجنس وعلم الجنس">الفائدة الأولى</h3>
+
+        <p>الفرق بين اسم الجنس وعلم الجنس مع كون كل منهما كليًّا صادقًا على كثيرين؛ هو ما اختارَهُ المُحقِّقُ الصبان، وهو أحسن ما قيل في هذا الموضوع.</p>
+
+        <p>وحاصله بإيضاح واختصار: أنَّ للماهية جهة تعيين في نفسها، ووحدة في ذاتها، وجهة عموم من حيث كليتها وصدقها على كثيرين.</p>
+
+        <p>وقد نظر الواضع إلى الجهة الأولى في علم الجنس، ونظر إلى الجهة الثانية في اسم الجنس، وأرْشَدَنا إلى ذلك بإجراء أحكام المعارف على علم الجنس، فجَعَله مبتدأ بلا مُسوّغ، ومَنَعه الصرف عند وجود علة أخرى، وجاء منه الحال، ولم يَفْعَلْ ذلك في اسم الجنس؛ بل أجْرَى عليه أحكام النكرات.</p>
+
+        <h3 class="matn-subsection" id="f-2" data-section="الفوائد ← الثانية: أسماء العلوم">الفائدة الثانية</h3>
+
+        <p>وَقَعَ الخلاف في أسماء العلوم.</p>
+        <ul class="sub-bullets">
+            <li><span class="matn-lead">فقيل:</span> إنَّها من قبيل أسماء الأجناس.</li>
+            <li><span class="matn-lead">وقيل:</span> إنَّها مِن قبيل أعلام الأجناس؛ لِشُبَه يَذكرونها، وأكبرُ شُبَهِهِمْ فِي ذلك شبهتان:</li>
+        </ul>
+
+        <div class="matn-qa-q">
+            <p style="margin-bottom: 0;"><span class="matn-lead">الشبهة الأولى:</span> أنَّ مُسمَّيات العلوم غير موجودة في الخارج عند الوضع؛ فإنَّها لا تزال تتزايد ما بقيت الأيام، فكيف تكون أعلامًا شخصية مع كون مُسمَّاها غير متحقق في الوجود ولا معلوم للواضع عند الوضع.</p>
+        </div>
+        <div class="matn-qa-a">
+            <p><span class="matn-lead">والجواب عن تلك الشبهة:</span> أنَّ العلم الإجمالي كافٍ في وضع الأعلام الشخصية، كما في وضع الرجل عَلَمًا لابنه الذي سيولد.</p>
+            <p>وهنا تعين الموضوع له عند الواضع بالجهة التي تضبطه؛ بحيث لا يخرج عنها شيء من مسائله التي وجدت والتي ستُوجد، وهي وَحدَة الموضوع ووَحدَةُ الغاية، بل التشخص ها هنا بمقتضى تلك الجهة «جهة وحدة مسائله الكثيرة» أتم من التشخص الذي يُلحظ في مثل: <span class="ex">زيد وعمرو</span> بمقتضى تلك المشخّصات الحسية؛ فإنَّها تتبدل وتتغير عند الطوارئ التي تطرأ عليه من الأمراض والحوادث، بخلاف مُشخّصات العلوم؛ فإنَّها لا تتبدل ولا تتغير.</p>
+        </div>
+
+        <div class="matn-qa-q">
+            <p style="margin-bottom: 0;"><span class="matn-lead">الشبهة الثانية:</span> هو أنَّ العِلْمَ يكون مدركًا لأشخاص كثيرة في وقت واحد، وبالضرورة ما أدركه <span class="ex">زيدٌ</span> غير ما أدركه <span class="ex">عمرو</span>؛ لأنَّ الواحد بالشخص لا يقوم بمحلين في آن واحد، فلا بُدَّ أن يكون أسماء العلوم من قبيل أعلام الأجناس أو أسماء الأجناس للقطع بإطلاقها على كل واحد من تلك المتعدّدات الفائتة الحصر.</p>
+        </div>
+        <div class="matn-qa-a">
+            <p><span class="matn-lead">والجواب عن تلك الشبهة:</span> هو أنَّ الواضع للعلوم لم يُلْحَظ عند الوضع تعلق الإدراكات بها، ولا اعتبر جهة تعدُّدها من حيث تلك الإدراكات، وإنَّما لحظ شيئًا معينًا؛ هو تلك المسائل المضبوطة بجهة وحدة الموضوع أو الغاية، ثم وضع لها ما أراد من الأسماء، ولا شك أَنَّ مُسمَّى العلوم مُعيَّنٌ في نفسه بقطع النظر عن تعلق تلك الإدراكات، والوضع لم يكن إلا من حيث ذلك التعين، على أن تعلق تلك الإدراكات بشيء لو أوجب أن لا يكون داله علمًا شخصيًّا لوجب أن لا يكون <span class="ex">زيد وعمرو</span> من الأعلام الشخصية أيضًا؛ فإنهما متعلقان لما لا يُحصى من الإدراكات، ولا قائل بذلك.</p>
+            <p>ومعلوم أن قيام العلوم بالنفوس ليس كقيام الأعراض الحسية بمعروضاتها، ولا كقيام الأجسام بمحالها، كما هو مبين في محله.</p>
+        </div>
+
+        <h3 class="matn-subsection" id="f-3" data-section="الفوائد ← الثالثة: الكتب والتراجم">الفائدة الثالثة</h3>
+
+        <p>وَقَعَ الخلاف في أسماء الكتب والعلوم والتراجم، واشتهر بين الناس ما اختاره المُحقِّقُ الصبان من أنها من قبيل الأعلام الشخصية، وهو مُسلَّم في أسماء العلوم والكتب؛ لأنه لا فرق بين أنْ تَضَعَ لابنك اسمًا أو لكتابك اسمًا، ولا يقلُّ تعين العلوم التي أرادها الواضع من أسمائها عن ذلك.</p>
+
+        <p>وأما أسماء التراجم فلا يظهر أصلًا أنَّها من قبيل الأعلام. وشُبهة أرباب ذلك الرأي أنها أُريد منها الألفاظ المخصوصة الدالة على المعاني المخصوصة، وهي شبهة رائجة في المنقول غير مُعتد بها في نظر أرباب العقول، وقبل أن تعرف وجه ذلك يَلْزَمُكَ أَنْ تَعْلَمَ أَمْرَيْن:</p>
+
+        <div class="principle-item">
+            <p style="margin-bottom: 0;"><span class="matn-lead">الأَوَّلُ:</span> أَنْ تَعْلَمَ أنَّ الواضع لا يضع لفظًا من الألفاظ إلا لمعنى متميز عما عداه، وإن كان لذلك المعنى أفراد كثيرةٌ يُوجد فيها، ومُحالٌ أن يضع لغير المتميز عنده، وإلا فلا دلالة، فلا وضع.</p>
+        </div>
+
+        <div class="principle-item">
+            <p style="margin-bottom: 0;"><span class="matn-lead">الثاني:</span> أنَّ كلَّ موجود في الخارج يجب أن يكون مُتعينًا، ويستحيل أن يكون شائعًا، فكلُّ ما وُجِدَ في الخارج مِن <span class="ex">حَجَرٍ وشَجَرٍ وحيوان وإنسان</span> فهو مُشخّص مُعيَّن، فليس يُوجَدُ فيه إلا الأشخاص من كل نوع.</p>
+        </div>
+
+        <p>فإذا عرفت ذلك عرفت أن تميز معنى <span class="ex">«مسألة»</span> – مثلًا – عن <span class="ex">«باب»</span> و<span class="ex">«فصل»</span> لا دخل له في التعريف والتنكير؛ لأن معنى كل لفظ مُتميِّز عن معنى غيره بمقتضى الوضع كما عَرَفْتَ، وإن كان منشأ الشبهة أنَّ <span class="ex">«المسألة»</span> – مثلًا – عبارة عن ألفاظ مخصوصة دالة على معانٍ مخصوصةٍ، فهو كذلك، ولكن هذه غفلة عن أنَّ الموجودات الخارجية لا بُدَّ أن تكونَ مُعيَّنةً مُشخّصةً، ولا يتأتى أن تكون مبهمة شائعة، ولا دخل لذلك في التعريف والتنكير، وإنَّما مرجع التعريف إلى قصد الواضع دلالة اللفظ على شيءٍ مُعيَّن بحيث يُفهم منه عند الإطلاق.</p>
+
+        <p>كما أنَّ مدار التنكير على ما يُفهم من اللفظ أيضًا، فإن كان المفهوم منه عند الإطلاق غير معين؛ بأن يكون شائعًا لا يختص به واحد دون آخر بمقتضى وضع اللفظ، فهو النكرة. فَلْنَعْرِضْ ما هنا على ذلك الميزان، فهل نفهم من قولنا: <span class="ex">«مسألة»</span> أو <span class="ex">«باب»</span> أو <span class="ex">«فائدة»</span> مسألة مخصوصة أو بابًا مخصوصًا أو فائدةً مُعيَّنةً أم يجوز<a href="#fn-38" id="fnref-38" class="fn-ref" title="عرض الهامش (٣٨)">(٣٨)</a> بعد سماعنا ذلك أن يكون المراد أي شيءٍ مِمَّا يُسمَّى مسألةً وبابًا وفائدةً من غير أن يُعارِضنا الوضع في ذلك، بخلاف ما إذا سَمِعْنَا <span class="ex">«جمع الجوامع»</span> – مثلًا – فإِنَّنا لا نفهمُ إِلَّا شَيئًا مُعيَّنًا لا يجوز لنا الانصراف عنه بمقتضى الوضع؟</p>
+
+        <p>وأيضًا لو قال المُؤلِّفُ: <span class="ex">«فائدتان»</span> – مثلًا – ولم يَذْكُرْ إِلَّا فائدةً واحدةً؛ اعترضنا عليه، حيث أخل بمعنى التثنية، فهل إذا سمعت رجلًا يقول: <span class="ex">رأيتُ حسنين</span> – مثلًا – مريدًا لعلم، أفتعترضه بأنه لم يُوجد إِلَّا شخص واحد، وليتَ شِعْرِي.. ما الفرق بين <span class="ex">«فائدتان»</span> و<span class="ex">«رجلان»</span>؟</p>
+
+        <p>وأيضًا تراه يقول: <span class="ex">«فائدة أخرى»</span> فيصفها بالنكرة، ويقول: <span class="ex">«الفائدة الثانية»</span> فيدخل عليها «أل» العهديَّة؛ إحساسًا منه بسبق العهد في قوله: <span class="ex">«فائدتان»</span> ولحظه لمعنى تلك التثنية. كما يُلْحَظ معنى الجمعيَّة إذا قال: <span class="ex">«فوائد»</span> أو <span class="ex">«مسائل»</span> إلى غير ذلك من الأدلة التي تنقدح في نفسك إذا رجعت إلى ذوقك ووجدانك.</p>
+
+        <p>وبهذا تعلم أنَّ الكلام في تنوين <span class="ex">«مسألة»</span> مع كونها عَلَمًا مُؤنَّثًا كَلَامُ مَن يتقيد بالظواهر ولا يستطيع أن يخرج من قيد تقليد الأكابر.</p>
+
+        <h3 class="matn-subsection" id="f-4" data-section="الفوائد ← الرابعة: المعارف والنكرات">الفائدة الرابعة</h3>
+
+        <p>المعارف منها ما وُضِعَ للخارجي قطعًا كعلم الشخص واسم الإشارة.</p>
+
+        <p>ومنها ما وضع للذهني قطعًا كعلم الجنس والمُعرف بـ لام الحقيقة التي يراد بمدخولها الجنس من حيث هو.</p>
+
+        <p>وأما النكرة التي لا وجود لمعناها في الخارج كـ <span class="ex">عنقاء وغُول</span>، فهي موضوعة للذهني، فإن كانت أفرادها موجودة في الخارج ففيها خلاف بين العلماء على ثلاثة أقوال:</p>
+        <ul class="sub-bullets">
+            <li><span class="matn-lead">قيل:</span> إنها موضوعة للمعنى الخارجي.</li>
+            <li><span class="matn-lead">وقيل:</span> إنَّها موضوعة للمعنى الذهني.</li>
+            <li><span class="matn-lead">وقيل:</span> موضوعة للأعم منهما.</li>
+        </ul>
+
+        <h3 class="matn-subsection" id="f-5" data-section="الفوائد ← الخامسة: السعد والسيد">الفائدة الخامسة</h3>
+
+        <p>الألفاظ عند السعد موضوعة لمعانيها قصدًا ولأنفسها تبعًا، وهي صالحة لأن يُحكَمَ عليها وبها متى قُصِدَ لفظها؛ لأنها حينئذ من الأسماء، ولو كانت أفعالًا أو حروفًا بحسب الأصل، نحو: <span class="ex">«ضرب»</span> فعل ماض و<span class="ex">«من»</span> حرف جرّ، ولا يلزم على هذا أن تكون الألفاظ كلها مشتركة؛ لأن الوضع الأول قصدي والثاني تبعي.</p>
+
+        <p>ورده السيد بأنه يلزم عليه أنَّ المُهملات موضوعةٌ <span class="ex">«كجسق وديز»</span><a href="#fn-39" id="fnref-39" class="fn-ref" title="عرض الهامش (٣٩)">(٣٩)</a>، وهو ما لا يقول به أحد، وأيضًا وضع الألفاظ لأنفسها إنما يكون تابعًا للوضع الأصلي، ولا وضع في المُهملات، وبأن دعوى الوضع في الألفاظ كلها لم يقم عليه دليل عقلي ولا نقلي، واختار أنها تحضر بأنفسها لا بدوالها حتى تحتاج إلى وضع.</p>
+
+        <p><span class="matn-lead">وأجاب عن شُبهة الحكم عليها:</span> بأنَّ الألفاظ كلها متساوية الأقدام في جواز الحكم عليها وبها متى قُصد لفظها، ولا تكون بذلك اسمًا، والمبتدأ – مثلًا – لا يجب أن يكون اسمًا حقيقةً؛ بل يكفيه أن يكون في حكم الاسم، ومذهب السيد هو المرجح عند المحققين.</p>
+
+        <h3 class="matn-subsection" id="f-6" data-section="الفوائد ← السادسة: الواضع للغات">الفائدة السادسة</h3>
+
+        <p>الواضع لِلغات قيل: هو الله سُبْحَانَهُ وَتَعَالَى. وقيل: البشر، على خلاف طويل في ذلك.</p>
+
+        <p>والذي نريد أن نُنَبِّهَكَ عليه هو أنْ نُعرِّفَكَ موضوع الخلاف، وما هو الحق الذي يتبادر إلى الأذهان.</p>
+
+        <p>فاعْلَمْ أَنَّ ذلك الخلاف إنما هو في أسماء الأجناس <span class="ex">«كرجل وامرأة» «وأسد وذئب»</span> لا في أعلام الأشخاص <span class="ex">«كزيد وعمرو» «ومصر وبغداد»</span>؛ فإنَّ ذلك مِن وَضْع البشر اتفاقًا.</p>
+
+        <p>وأن الذي نفهمه ولا نكاد نعقل سواه؛ أنَّ الإنسان قد أُلْهِمَ فِي بَدْءِ أمره بعض الأسماء لبعض الأشياء أو أُوحي إليه بها على حسب ضروراته وحاجاته، ثم أخذ بعد ذلك يضع لها ما يختاره من الألفاظ ممَّا يُناسِبُ لُغَتَهُ وترقيه؛ ولذلك ترى الموضوعات تتسع يومًا فيومًا على حَسَب رقي العمران وتقدم الصنائع والمخترعات؛ ولذلك لا نجد لكثير من الأشياء الآن أسماء عربية ونَجِد لها أسماءً وَضَعها بإزائها الأمم الأخرى عندما تقدمت فيها الصناعة وظهرت بها المكتشفات والمخترعات<a href="#fn-40" id="fnref-40" class="fn-ref" title="عرض الهامش (٤٠)">(٤٠)</a>.</p>
+
+        <div class="matn-closing">
+            <p>وهذا آخر ما أرَدْنَاهُ، والحمد لله أولًا وآخرًا، وظاهرًا وباطنًا، وصلَّى الله على سيدنا محمَّدٍ المَظْهَرِ الأجلى للتجلي الأعلى، وعلى آله وصحبه وسلَّم.</p>
+        </div>
+
+        <div class="matn-colophon">
+            <svg class="ornament-svg" style="margin-bottom: 0.45rem;" width="160" height="12" viewBox="0 0 160 12" aria-hidden="true">
+                <line x1="0" y1="6" x2="66" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                <path d="M80 2 L84 6 L80 10 L76 6 Z" fill="none" stroke="currentColor" stroke-width="1.1"/>
+                <line x1="94" y1="6" x2="160" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+            </svg>
+            تم بحمد الله تعالى
+        </div>
+
+        <section class="footnotes-section" id="footnotes" data-section="الهوامش والتعليقات" aria-label="الهوامش والتعليقات">
+            <h2 class="footnotes-title">الهوامش والتعليقات</h2>
+            <ol class="footnotes-list">
+                <li id="fn-1"><span class="fn-num">(١)</span> كوضع الحديث وضعًا: إذا اختلقه من عند نفسه. <a href="#fnref-1" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-2"><span class="fn-num">(٢)</span> ولا علاقة لعلم الوضع ببيان الحقائق والمجازات ولا بمعرفة المعاني التي وضعت لها الألفاظ، فإن ذلك بحث لغوي، فلا ينبغي أن يجعل من فائدة علم الوضع خلافًا لبعضهم. <a href="#fnref-2" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-3"><span class="fn-num">(٣)</span> أي سواء كان ذلك المعنى جزئيًّا كمعنى زيد، أم كليًّا كمعنى إنسان. <a href="#fnref-3" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-4"><span class="fn-num">(٤)</span> اقتصر على ذلك؛ لأنه الأصل والغالب. <a href="#fnref-4" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-5"><span class="fn-num">(٥)</span> وبعضهم يرى أن وضع علم الجنس من قبيل الوضع العام للموضوع له العام؛ نظرًا إلى أن معناه كلي صادق على كثيرين، ويجب في الوضع الخاص لخاص أن يكون فيه المعنى مشخصًا لا كليًّا، وهو وجيه. <a href="#fnref-5" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-6"><span class="fn-num">(٦)</span> أي فتكون مجازات لا حقائق لها، وفي ذلك خلافٌ، وإن كان الراجح ثبوت تلك المجازات، على أن عبد الحكيم قد أجاب عن ذلك بأن استعمال الكلي في الجزئيات من حيث تحققه فيها من باب الحقيقة لا من باب المجاز، ولكن ليس يخفى عليك أنه تعسف، مع أنَّ ذلك لا يكاد يُلحظه المستعمل. <a href="#fnref-6" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-7"><span class="fn-num">(٧)</span> أي: والحرف لا يصح استعماله في الكلي بوجه من الوجوه، وغيره لا يكاد يُستعمل في غير الجزئي؛ فإنها لا تُستعمل إلا في الجزئيات باتفاق من السعد والسيد. <a href="#fnref-7" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-8"><span class="fn-num">(٨)</span> المركب الخبري هو: الذي يحتمل الصدق والكذب لذاته، مثل: محمد مسافر؛ وجاء علي. والمركب الإنشائي هو: الذي لا يحتمل الصدق والكذب لذاته، مثل الاستفهام: أمحمد أخوك، والطلب، نحو: اجتهد. <a href="#fnref-8" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-9"><span class="fn-num">(٩)</span> وأما القسم الرابع الذي تقتضيه القسمة العقلية، وهو الوضع الخاص لموضوع له عام، فلا وجود له؛ لأنَّ الخاص من حيثُ خصوصه لا يكون مرآة للعام من حيث عمومه، أو تقول: لأنه لا يُمكن أن تجتمع ملاحظة الخصوص الذي يجعل الوضع خاصًّا والعموم الذي يكون في الموضوع له. <a href="#fnref-9" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-10"><span class="fn-num">(١٠)</span> تعلم من هذا المقام أنَّ الكلي يُطلق على اللفظ وعلى المدلول، فكلاهما يتصف بالكلية والجزئية في عبارات العلماء، وإن كانت الكلية والجزئية حقيقة للمدلول لا للدال. <a href="#fnref-10" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-11"><span class="fn-num">(١١)</span> ما يدل على الحدث هو المصدر، وما يدلُّ على الذات هو اسم الجنس، والمركب منهما؛ أي من المصدر واسم الذات، ومثال ذلك المشتق من الأسماء كاسم الفاعل، نحو: محمد قائم، والفعل، نحو جاء محمد، هو المشتق من الأسماء، وما يلتحق به هو الفعل. <a href="#fnref-11" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-12"><span class="fn-num">(١٢)</span> قد سبق لك أنَّ الوضع يكون عامًّا بأحد أمرين؛ الأول: عموم الموضوع له، كما في الوضع للكليات الملحوظة من جهة كونها كليَّةً، والثاني: كون آلة الوضع عامةً؛ بأن يكون الموضوع له هو الجزئيات المشخصة، ولكن استحضرت عند الواضع بقانون كلي، كما في أسماء الإشارة والموصولات والضمائر على ما سبق لك. <a href="#fnref-12" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-13"><span class="fn-num">(١٣)</span> وأما ما يُقال من كونها من الوضع العام للموضوع له الخاص بلحظ أنها موضوعة لجزئيات الحدث الواقع من الفاعلين، فمما لا وجه له؛ لأنَّ التعين لا يتعلق به غرض، فليس كاسم الإشارة والضمير مثلًا على أنَّ هذا الاحتمال يُمكن جريانه في كل ما هو موضوع كلي، فينسد باب الوضع العام للموضوع له العام مع كون المتقدمين لا يعرفون خلافه. <a href="#fnref-13" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-14"><span class="fn-num">(١٤)</span> اسم الجنس يُطلق بإطلاقات عديدة، فيُطلق مقابلًا لعلم الجنس والنكرة، ويُعرف بأنه ما دل على الماهية بقطع النظر عن تعينها الذهني، ويُطلق مرادفًا للنكرة، ويُعرف في الشائع بأنه ما دل على فرد شائع أو بأنه ما قبل «أل» أو يقع موقع ما يقبلها، وهو أولى؛ ليشمل نحو ذكرى ورجعى مما دل على الماهية، ويُطلق مقابلًا للمصدر وللمشتق كما هنا، كما يُطلق بمعنى الاسم الجامد الصادق على المصدر، كما تعرفُ ذلك في مبحث الاستعارة الأصلية والتبعية، وكلها إطلاقات لعلماء العربية، وإن اشتهر البعض عند البعض. <a href="#fnref-14" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-15"><span class="fn-num">(١٥)</span> إيضاح هذا بعبارة أخرى هو أنه ليس بلازم أن يتتبع الواضع أفراد المُشتقات ويضع كل واحد منها على حدته حتى يكون هناك أوضاع بعدد المشتقات، بل يكفيها كلها وضع واحد، وإنما الذي يحتاج لتلك الأوضاع الكثيرة هو مصادرها، فكل مصدر موضوعٌ بلفظه الخاص لمدلوله، ولا يتأتى فيه الوضع النوعي كما سبق، ولا تحتاج المشتقات بعد وضع مصادرها لأكثر من أن يقول الواضع مرَّةً واحدةً: وضعتها لتدل على مبدأ اشتقاقها. <a href="#fnref-15" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-16"><span class="fn-num">(١٦)</span> بهذا تعرف أنه لا وجه لما قيل من أن وضعها شخصي؛ فإنه ارتكاب لعناء كثير لا داعي إليه. <a href="#fnref-16" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-17"><span class="fn-num">(١٧)</span> قيد بذلك؛ لأنَّ الهيئة في (ضرب) مثلًا لا تدلُّ على الزمان والنسبة إلا بشرط المادة المخصوصة، وإلا فقد توجد في الأسماء، على أنَّ الهيئة ليست لفظًا مستقلًّا حتى تنسب الدلالة فيها. <a href="#fnref-17" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-18"><span class="fn-num">(١٨)</span> هذا هو القسم الرابع الذي قلنا: إنه يلتحق بالمُركَّب من الذات والحدث فيما تقدم. <a href="#fnref-18" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-19"><span class="fn-num">(١٩)</span> قد عرفت أنَّ المراد بالذات هناك ما يشمل الزمان والمكان، وإنما لم يجعل الفعل مركبًا منهما وإن كان مُشتقًا حتى يكونَ كَاسْم الزمان الذي أدخلناه في المشتق؛ لأنَّ النسبة التي هناك إنما يُقصد بها ربط أحد جزئي المدلول بالآخر، أعني ربط الحدث بالذات اللذين هما مدلولان جميعًا للمشتق، وأما النسبة في الفعل فلم يُقصد بها ربط حدثه بزمانه، وإنما المقصود بها ربط الحدث بذات خارجة عن مدلول الفعل، وهي ذات الفاعل؛ ولذلك جعلناه قسمًا رابعًا ملحقًا بما تركب من الذات والحدث من المشتقات. <a href="#fnref-19" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-20"><span class="fn-num">(٢٠)</span> أي: ويقول: وضعتُ كل ما كان على هيئة (يفعل) للدلالة على كل جزئي من جزئيات الزمان المستقبل، وكلّ جزئي من جزئيات النسبة، ووضعت كل ما كان على هيئة (الأمر) ليدل على تلك الجزئيات مع الدلالة على الطلب، فإنه يجب إدخاله أيضًا في معنى الأمر، والمُتبصر لا يخفى عليه أمثال هذا. <a href="#fnref-20" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-21"><span class="fn-num">(٢١)</span> تلك الجزئيات هي جزئيات أزمان أحداثها التي تدل عليها بمادتها، فإنَّ الزمان المدلول للفعل زمان حدثه الذي وقع فيه لا غير، وكذلك النسبة، هذا غاية ما يُوجه به معنى تلك الجزئيات الذي يصعب فهمه ويعسر ذوقه. <a href="#fnref-21" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-22"><span class="fn-num">(٢٢)</span> ويُفرق بينهما أيضًا بأنَّ الفعل غير مستقل بالمفهومية؛ لدخول النسبة التي لم يدخل طرفاها في معناه، وأما نسبة المشتق فطرفاها مدلولان جميعًا للمشتق. <a href="#fnref-22" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-23"><span class="fn-num">(٢٣)</span> هذه الأربعة هي التي ذكرها العضد في رسالته التي ألفها في تحقيق معنى اسم الإشارة والموصول والضمير والحرف، ولكن لهم أشياء أخرى يُثبتون فيها قسم الوضع العام للموضوع له الخاص بجعله جزئيَّاتٍ كثيرةً مُستحضرةً بقانون كليّ، غير أنَّ ما ذكروه يسلم بعضه ويمنع بعضه، وقد سبق لك في الفعل أنه موضوع كذلك على رأي المتأخرين، وسيمر بك أشياء كثيرة من هذا القبيل، وسنناقشهم في كثير منها. <a href="#fnref-23" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-24"><span class="fn-num">(٢٤)</span> وأما قرينة الحرف الموضوع للجزئيات الكثيرة فهي ذكر ما يتعلق به معناه، وسيأتي الكلام على الحرف وبيان معنى جزئية معناه في مبحث مستقل. <a href="#fnref-24" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-25"><span class="fn-num">(٢٥)</span> الأول: هو مدخول اللام العهديَّة، والثاني: هو مدخول اللام الاستغراقية، والثالث: هو مدخول لام الحقيقة من حيث هي. <a href="#fnref-25" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-26"><span class="fn-num">(٢٦)</span> هذا ما قالوه، ولا بأس أن تجعله من قبيل الوضع العام لموضوع له خاص بجعل الموضوع له هو جزئيات مطلق التقييد، وترتكب التوزيع على ما ستسمع في الجمع، بل هو الأوجه عندي؛ إذ لا فرق بينهما، وقد صرح بعض المحققين بأنَّ المركبات الإسناديَّة موضوعة لجزئيات مطلق الثبوت، فأي فرق بينها وبين ما نحن فيه! <a href="#fnref-26" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-27"><span class="fn-num">(٢٧)</span> النكرة تُطلق ويُراد منها ما قابل المعرفة، فتشمل أسماء الأجناس التي وضعت للماهيات، وتطلق مقابلةً للمعرفة واسم الجنس، فيُفرّق بينهما بأنَّ النكرة ما وضعت للفرد الشائع، واسم الجنس ما وُضع للماهية غير المُعينة، وتكون القسمة ثنائية على الأول، ثلاثية على الثاني. <a href="#fnref-27" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-28"><span class="fn-num">(٢٨)</span> وأما ما يُقال من أنه من قبيل الوضع العام لموضوع له خاص بأن يقول الواضع: وضعتُ لفظ (رَجُل) لِيَدُلَّ على كلِّ جزئي من جزئيات الذكر البالغ من بني آدم، فمما لا وجه له؛ لما سبق لك مرارًا من أنَّ التعين غير مقصود، وأنَّ الذي دعاهم إلى القول بذلك في اسم الإشارة هو أمور كثيرة لا وجود لها هنا، على أنه لا وجه للتنكير مع القول بالوضع للجزئيات، وليتَ شِعري إذا كانت النكرة من قبيل الوضع العام للخاص فأين يتحقق وضع العام للعام، (فلا تكن أسير ابن قاسم في آياته؛ فالحق أحق أنْ يُتَّبَع). (ح): ابن قاسم: هو أحمد بن قاسم الصباغ العبادي ثم المصري الشافعي الأزهري، شهاب الدين (ت: ٩٩٢ هـ = ١٥٨٤م): فاضل من أهل مصر. له حاشية على شرح جمع الجوامع في أصول الفقه سماها (الآيات البينات – ط) مجلدان. ينظر: الأعلام للزركلي ١/ ١٩٨. <a href="#fnref-28" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-29"><span class="fn-num">(٢٩)</span> أي على جزئيات ذلك المفهوم الكلي. <a href="#fnref-29" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-30"><span class="fn-num">(٣٠)</span> ولك أن تجعلها موضوعة للمفهوم الكلي، فتكون من قبيل الوضع العام للموضوع له العام، بل قولهم: إنَّ المُصغَر والمنسوب مُلحقان بالمشتق؛ ولذلك كانت الاستعارة فيهما تبعية، وصح النعتُ بهما - يُرجّح هذا، ولكنهم مشغوفون بوضع العام للخاص؛ ولعل ذلك لغرابته. <a href="#fnref-30" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-31"><span class="fn-num">(٣١)</span> أنَّث السكين؛ لغرابة التذكير في المألوف، وإلا فهو يُذكر ويُؤنَّث، والتذكير أفصح، كما في قوله: إذا اعوج سكين فعوج قرابه. <a href="#fnref-31" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-32"><span class="fn-num">(٣٢)</span> أي: فيكون للظرفية معنى، كما أنَّ للسببية في المشهور معنى. <a href="#fnref-32" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-33"><span class="fn-num">(٣٣)</span> أي: بخلاف الابتداء الاسمي المدلول لكلية ابتداء مثلًا؛ فإنه مقصود لذاته لا لغيره؛ ولذلك صح الحكم عليه وبه، نحو: ابتداء زيد حسن، والقبيح ابتداء غيره. <a href="#fnref-33" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-34"><span class="fn-num">(٣٤)</span> فإن أجيب عن هذا بأنه من باب استعمال الكلي في الجزئي من حيث تحققه فيه قلنا: لا حاجة إلى هذا التعسف، على أنَّ ذلك لا يكاد يخطر بالبال. <a href="#fnref-34" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-35"><span class="fn-num">(٣٥)</span> هذا هو المشهور في معنى جزئيات الحروف، وقيل: إن معنى جزئيتها أنها غير مستقلة بالمفهومية، وكثيرًا ما تجد هذا مرادًا لهم في كثير من المقامات، فاعرف ذلك؛ لئلا يشتبه عليك الحال. <a href="#fnref-35" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-36"><span class="fn-num">(٣٦)</span> اتفق السعد والسيد على أنَّ الاستعمال لا يكون إلا في الجزئيات، فهذا هو محل الوفاق، واختلفا بعد ذلك في الموضوع له؛ فعند السيد أن الموضوع له هو تلك الجزئيات المستعمل فيها، فهي جزئيات وضعًا واستعمالًا عنده، وأما السعد فيقول: إنَّ الموضوع له هو الأمر الكلي الذي تندرج تحته تلك الجزئيات كلها، فهي عنده كليات وضعًا جزئيات استعمالًا، وقد سبق لك ذلك بما لا مزيد عليه. <a href="#fnref-36" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-37"><span class="fn-num">(٣٧)</span> يَحسُنُ بنا في هذه الخلاصة أنْ نُعِيدَ لكَ ما علمته باختصار؛ من أن شخصية الوضع ترجع إلى تعيين اللفظ الموضوع، ونوعيته ترجع إلى عمومه، وأنَّ خصوص الوضع يرجع إلى لحظ المعنى من حيثُ تشخصه، وعمومه يرجع إلى أحد أمرين: عموم المعنى الموضوع له كما في (إنسان)، وعموم آلة الوضع كما في (اسم الإشارة)، وأنَّ كونه تحقيقيًّا يرجع إلى كون اللفظ دالًّا بنفسه، وكونه تأويليًّا يرجع إلى كونه دالًّا بالقرينة على ما مر بيانه وتفصيله. <a href="#fnref-37" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-38"><span class="fn-num">(٣٨)</span> أم هنا منقطعة، نظير ما قالوه في أمثاله، أو يُقال: إنه جرى على رأي ابن مالك الذي يُجوز ذلك، فلا يعترض بأنَّ «هل» لا يُؤتى لها بمعادل. <a href="#fnref-38" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-39"><span class="fn-num">(٣٩)</span> من الكلمات المهملة التي ليس لها معنى. <a href="#fnref-39" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+                <li id="fn-40"><span class="fn-num">(٤٠)</span> وأَمَّا تعليم آدمَ عَلَيْهِ السَّلَامُ الأسماء كلها فينبغي أن يكون المراد به – كما قال بعضُ المحققين - هو الإفاضة عليه من أسمائه سُبْحَانَهُ وَتَعَالَى كلها، بخلاف الملائكة؛ فإنها مظاهر لبعض الأسماء فقط، ويبعد كل البعد أن يُراد أسماء هذه الأشياء التي وجدت وتوجد في الطبيعيات والمخترعات إلى يوم القيامة؛ فإنَّ ذلك خارج عن قوة البشر من جهة، ومن جهة أخرى هو عبث لا تترتب عليه فائدة لآدَمَ عَلَيْهِ السَّلَامُ ولا لغيره. <a href="#fnref-40" class="fn-back" title="العودة إلى الموضع في النص">↩</a></li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <span>خلاصة علم الوضع — نصّ محقّق ومنسّق ومشروح الهوامش</span>
+        <button type="button" class="btn no-print" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى ↑</button>
+    </footer>
+</div>
+
+<!-- بطاقة معاينة الهامش الفورية -->
+<aside class="fn-popover no-print" id="fnPopover" role="dialog" aria-label="معاينة الهامش">
+    <div class="fn-popover-header">
+        <span class="fn-popover-label" id="fnPopoverLabel">هامش</span>
+        <div class="fn-popover-actions">
+            <a href="#footnotes" class="fn-popover-link" id="fnPopoverJump">الانتقال للهامش ↓</a>
+            <button type="button" class="fn-popover-close" onclick="closeFootnote()" title="إغلاق">✕</button>
+        </div>
+    </div>
+    <div class="fn-popover-body" id="fnPopoverBody"></div>
+</aside>
+
+<script>
+    // الفهرس التفاعلي
+    function toggleToc() {
+        const panel = document.getElementById('tocPanel');
+        const btn = document.getElementById('btnToc');
+        const isOpen = panel.classList.toggle('open');
+        btn.classList.toggle('active', isOpen);
+    }
+
+    function closeTocOnSelect() {
+        document.getElementById('tocPanel').classList.remove('open');
+        document.getElementById('btnToc').classList.remove('active');
+    }
+
+    // أوضاع القراءة الثلاثة (نهاري / ورقي / ليلي)
+    function setTheme(theme) {
+        const html = document.documentElement;
+        if (theme === 'light') {
+            html.removeAttribute('data-theme');
+        } else {
+            html.setAttribute('data-theme', theme);
+        }
+        document.querySelectorAll('.theme-btn').forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.themeChoice === theme);
+        });
+        try { localStorage.setItem('wad_theme', theme); } catch (e) {}
+    }
+
+    // حجم الخط
+    let currentFontSize = 20;
+    function changeFontSize(delta) {
+        currentFontSize = Math.min(28, Math.max(15, currentFontSize + delta));
+        document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+        try { localStorage.setItem('wad_fontSize', currentFontSize); } catch (e) {}
+    }
+
+    // تباعد الأسطر
+    const lineHeights = [
+        { val: '1.95', label: 'التباعد: معتدل' },
+        { val: '2.15', label: 'التباعد: مريح' },
+        { val: '2.45', label: 'التباعد: واسع' }
+    ];
+    let lhIdx = 1;
+    function applyLineHeight(idx) {
+        lhIdx = idx;
+        document.documentElement.style.setProperty('--line-height-base', lineHeights[lhIdx].val);
+        document.getElementById('btnLineHeight').textContent = lineHeights[lhIdx].label;
+    }
+    function cycleLineHeight() {
+        applyLineHeight((lhIdx + 1) % lineHeights.length);
+        try { localStorage.setItem('wad_lhIdx', lhIdx); } catch (e) {}
+    }
+
+    // عرض عمود القراءة
+    const colWidths = [
+        { val: '44.5rem', label: 'العرض: قياسي' },
+        { val: '54rem', label: 'العرض: عريض' }
+    ];
+    let widthIdx = 0;
+    function applyWidth(idx) {
+        widthIdx = idx;
+        document.documentElement.style.setProperty('--main-max-width', colWidths[widthIdx].val);
+        document.getElementById('btnWidth').textContent = colWidths[widthIdx].label;
+    }
+    function cycleWidth() {
+        applyWidth((widthIdx + 1) % colWidths.length);
+        try { localStorage.setItem('wad_widthIdx', widthIdx); } catch (e) {}
+    }
+
+    // تتبّع الموضع الحالي وتحديث الفهرس + حفظ موضع القراءة
+    const sections = Array.from(document.querySelectorAll('[data-section]'));
+    const tocLinks = Array.from(document.querySelectorAll('.toc-tree a'));
+    const currentLocationLabel = document.getElementById('currentLocationLabel');
+    const stickyBar = document.querySelector('.sticky-bar');
+    const tocPanel = document.getElementById('tocPanel');
+    const mainContent = document.getElementById('mainContent');
+    const mainBlocks = Array.from(document.querySelectorAll('#mainContent > p, #mainContent > h3, #mainContent > h4, #mainContent > .section-head-wrap, #mainContent > .matn-qa-q, #mainContent > .matn-qa-a, #mainContent > .summary-list, #mainContent > .matn-list, #mainContent > .matn-soft-note, #mainContent > .principle-item, #mainContent > section.footnotes-section'));
+
+    let saveTimer = null;
+    let lastScrollY = window.scrollY || 0;
+
+    function updateReadingState() {
+        // شريط التقدم
+        const winScroll = Math.max(0, window.scrollY || document.documentElement.scrollTop || document.body.scrollTop);
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+        document.getElementById('progressBar').style.width = scrolled + '%';
+
+        // إخفاء شريط الأدوات عند التمرير لأسفل داخل المتن وإظهاره عند التمرير لأعلى
+        const isTocOpen = tocPanel && tocPanel.classList.contains('open');
+        const mainTop = mainContent ? mainContent.getBoundingClientRect().top : 0;
+        if (mainTop <= 40 && !isTocOpen) {
+            if (winScroll > lastScrollY + 4) {
+                stickyBar.classList.add('hidden');
+            } else if (winScroll < lastScrollY - 4) {
+                stickyBar.classList.remove('hidden');
+            }
+        } else {
+            stickyBar.classList.remove('hidden');
+        }
+        lastScrollY = winScroll;
+
+        // القسم الحالي
+        let activeSec = null;
+        const threshold = 135;
+        for (const sec of sections) {
+            const rect = sec.getBoundingClientRect();
+            if (rect.top <= threshold) {
+                activeSec = sec;
+            }
+        }
+
+        const label = activeSec ? activeSec.getAttribute('data-section') : 'مُستهلّ الرسالة';
+        currentLocationLabel.textContent = label;
+
+        tocLinks.forEach(a => {
+            const hrefId = a.getAttribute('href').slice(1);
+            a.classList.toggle('active-toc', activeSec && activeSec.id === hrefId);
+        });
+
+        // حفظ موضع الفقرة تلقائيًا
+        clearTimeout(saveTimer);
+        saveTimer = setTimeout(() => {
+            if (winScroll < 160) return;
+            let topIdx = mainBlocks.length - 1;
+            for (let i = 0; i < mainBlocks.length; i++) {
+                if (mainBlocks[i].getBoundingClientRect().top >= 85) {
+                    topIdx = i;
+                    break;
+                }
+            }
+            if (topIdx > 1) {
+                try {
+                    localStorage.setItem('wad_bookmark', JSON.stringify({ idx: topIdx, label: label }));
+                } catch (e) {}
+            }
+        }, 350);
+    }
+
+    window.addEventListener('scroll', updateReadingState, { passive: true });
+
+    let savedBookmark = null;
+    function resumeReading() {
+        if (savedBookmark && mainBlocks[savedBookmark.idx]) {
+            const el = mainBlocks[savedBookmark.idx];
+            const y = el.getBoundingClientRect().top + window.scrollY - 115;
+            window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+        }
+        dismissResume();
+    }
+    function dismissResume() {
+        document.getElementById('resumeBanner').classList.remove('show');
+    }
+
+    // معاينة الهوامش فور النقر دون فقدان موضع القراءة
+    const fnPopover = document.getElementById('fnPopover');
+    const fnPopoverLabel = document.getElementById('fnPopoverLabel');
+    const fnPopoverBody = document.getElementById('fnPopoverBody');
+    const fnPopoverJump = document.getElementById('fnPopoverJump');
+
+    function closeFootnote() {
+        fnPopover.classList.remove('visible');
+    }
+
+    document.querySelectorAll('a.fn-ref').forEach(link => {
+        link.addEventListener('click', (e) => {
+            const targetId = link.getAttribute('href');
+            const fnEl = document.querySelector(targetId);
+            if (!fnEl) return;
+            e.preventDefault();
+
+            const clone = fnEl.cloneNode(true);
+            const backLink = clone.querySelector('a.fn-back');
+            if (backLink) backLink.remove();
+            const numSpan = clone.querySelector('.fn-num');
+            const numText = numSpan ? numSpan.textContent.trim() : '';
+            if (numSpan) numSpan.remove();
+
+            fnPopoverLabel.textContent = 'هامش ' + numText;
+            fnPopoverBody.textContent = clone.textContent.trim();
+            fnPopoverJump.setAttribute('href', targetId);
+            fnPopover.classList.add('visible');
+        });
+    });
+
+    fnPopoverJump.addEventListener('click', () => {
+        closeFootnote();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeFootnote();
+    });
+
+    document.addEventListener('click', (e) => {
+        if (fnPopover.classList.contains('visible') &&
+            !fnPopover.contains(e.target) &&
+            !e.target.closest('a.fn-ref')) {
+            closeFootnote();
+        }
+    });
+
+    // استعادة التفضيلات وموضع القراءة عند التحميل
+    (function initPreferences() {
+        try {
+            const savedTheme = localStorage.getItem('wad_theme');
+            if (savedTheme === 'light' || savedTheme === 'sepia' || savedTheme === 'dark') {
+                setTheme(savedTheme);
+            } else {
+                setTheme('sepia');
+            }
+            const savedSize = parseInt(localStorage.getItem('wad_fontSize'), 10);
+            if (savedSize >= 15 && savedSize <= 28) {
+                currentFontSize = savedSize;
+                document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+            }
+            const savedLh = parseInt(localStorage.getItem('wad_lhIdx'), 10);
+            if (savedLh >= 0 && savedLh < lineHeights.length) {
+                applyLineHeight(savedLh);
+            }
+            const savedW = parseInt(localStorage.getItem('wad_widthIdx'), 10);
+            if (savedW >= 0 && savedW < colWidths.length) {
+                applyWidth(savedW);
+            }
+            const rawBm = localStorage.getItem('wad_bookmark');
+            if (rawBm) {
+                const parsed = JSON.parse(rawBm);
+                if (parsed && parsed.idx > 2 && mainBlocks[parsed.idx]) {
+                    savedBookmark = parsed;
+                    document.getElementById('resumeLabel').textContent = parsed.label || 'موضع سابق';
+                    document.getElementById('resumeBanner').classList.add('show');
+                }
+            }
+        } catch (e) {}
+        updateReadingState();
+    })();
+</script>
+</body>
+</html>
