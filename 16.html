@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس السادس عشر: أسماء العلوم وتكييفها الوضعي | شرح الخلاصة الوضعية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-paper: #FAF7F0; --bg-card: #FFFFFF; --bg-soft: #FCFBF7;
+            --bg-callout-navy: #EFF3F8; --bg-callout-gold: #F6F0E3; --bg-callout-sheikh: #EEF6F5;
+            --navy-deep: #1B365D; --navy-medium: #2C4C7E;
+            --gold-muted: #B89342; --gold-light: #DFC994;
+            --teal-sheikh: #1F5E5B; --border-sheikh: #BBD8D5;
+            --green-quran: #184A35; --bg-quran: #F2F7F4; --border-quran: #D5E6DC;
+            --brown-ex: #7D4E1D; --bg-ex: #FDF8EE; --border-ex: #EDE0C4;
+            --red-bad: #8E2828; --bg-bad: #FDF3F3; --border-bad: #ECCACA;
+            --bg-matn: #F8F5EC; --bg-sharh: #F4F7FB; --border-sharh: #CFDCEB;
+            --text-main: #2A2A2A; --text-muted: #5A5A5A;
+            --border-subtle: #E2D9C5; --bg-footer: #F4EFE4;
+            --shadow-soft: 0 4px 20px rgba(27, 54, 93, 0.06);
+            --font-size-base: 19px;
+        }
+        [data-theme="dark"] {
+            --bg-paper: #12151C; --bg-card: #1A1F29; --bg-soft: #212734;
+            --bg-callout-navy: #1E2838; --bg-callout-gold: #2A251B; --bg-callout-sheikh: #192A2A;
+            --navy-deep: #90B4E8; --navy-medium: #7EA5DC;
+            --gold-muted: #D4AE5C; --gold-light: #6E592C;
+            --teal-sheikh: #66C2BD; --border-sheikh: #2C4A49;
+            --green-quran: #7BD9AC; --bg-quran: #172B23; --border-quran: #284C3D;
+            --brown-ex: #F0BC7B; --bg-ex: #2B241A; --border-ex: #4E402B;
+            --red-bad: #F28B8B; --bg-bad: #2E1D1E; --border-bad: #573133;
+            --bg-matn: #242119; --bg-sharh: #1D2532; --border-sharh: #2E3D54;
+            --text-main: #E5E2DA; --text-muted: #A4A9B4;
+            --border-subtle: #2F3746; --bg-footer: #151922;
+            --shadow-soft: 0 6px 24px rgba(0, 0, 0, 0.45);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            background-color: var(--bg-paper); color: var(--text-main);
+            font-family: 'Noto Naskh Arabic', 'Traditional Arabic', 'Geeza Pro', 'Arial', serif;
+            font-size: var(--font-size-base); line-height: 1.9; padding: 2rem 1rem;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .progress-container { position: fixed; top: 0; left: 0; width: 100%; height: 4px; background: transparent; z-index: 1000; }
+        .progress-bar { height: 100%; width: 0%; background: linear-gradient(to left, var(--gold-muted), #E5C77B); transition: width 0.1s ease-out; }
+        .container { max-width: 940px; margin: 0 auto; background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px; box-shadow: var(--shadow-soft); overflow: hidden; }
+        header.lesson-header { background: linear-gradient(135deg, #1B365D 0%, #10213A 100%); color: #FFFFFF; padding: 2.5rem 2.5rem 2rem; text-align: center; border-bottom: 4px solid var(--gold-muted); }
+        .series-badge { display: inline-block; background-color: rgba(184, 147, 66, 0.2); border: 1px solid var(--gold-muted); color: #DFC994; padding: 0.25rem 1rem; border-radius: 20px; font-size: 0.9rem; margin-bottom: 1rem; font-family: 'Amiri', 'Traditional Arabic', serif; }
+        header.lesson-header h1 { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 2.1rem; font-weight: 700; line-height: 1.45; margin-bottom: 0.75rem; color: #FFFFFF; }
+        .lesson-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; font-size: 0.96rem; color: #E0E6ED; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.15); }
+        .lesson-meta span strong { color: #DFC994; font-weight: 600; }
+        .toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.75rem 2.5rem; background-color: var(--bg-soft); border-bottom: 1px solid var(--border-subtle); position: sticky; top: 0; z-index: 50; }
+        .toolbar-group { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+        .btn { background-color: var(--bg-card); color: var(--navy-deep); border: 1px solid var(--border-subtle); padding: 0.32rem 0.85rem; border-radius: 6px; font-family: inherit; font-size: 0.86rem; cursor: pointer; transition: all 0.2s ease; display: inline-flex; align-items: center; gap: 0.35rem; }
+        .btn:hover, .btn.active { background-color: #1B365D; color: #FFFFFF; border-color: #1B365D; }
+        [data-theme="dark"] .btn:hover, [data-theme="dark"] .btn.active { background-color: var(--gold-muted); color: #12151C; border-color: var(--gold-muted); }
+        body.core-only-mode .sheikh-layer { display: none; }
+        main { padding: 2.5rem; }
+        nav.toc { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-right: 4px solid var(--navy-deep); border-radius: 8px; padding: 1.5rem 2rem; margin-bottom: 2.5rem; }
+        nav.toc h2 { font-family: 'Amiri', 'Traditional Arabic', serif; color: var(--navy-deep); font-size: 1.45rem; margin-bottom: 0.85rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.5rem; }
+        nav.toc ul { list-style: none; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0.5rem 1.5rem; }
+        nav.toc li { font-size: 0.96rem; }
+        nav.toc a { color: var(--navy-medium); text-decoration: none; transition: color 0.2s ease; }
+        nav.toc a:hover { color: var(--gold-muted); text-decoration: underline; }
+        section { margin-bottom: 2.6rem; scroll-margin-top: 68px; }
+        h2.section-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.65rem; color: var(--navy-deep); border-bottom: 2px solid var(--gold-light); padding-bottom: 0.45rem; margin-bottom: 1.25rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        h3.subsection-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.32rem; color: var(--navy-medium); margin: 1.5rem 0 0.75rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+        .time-badge { font-family: 'Noto Naskh Arabic', sans-serif; font-size: 0.76rem; font-weight: 600; color: var(--text-muted); background-color: var(--bg-soft); border: 1px solid var(--border-subtle); padding: 0.08rem 0.55rem; border-radius: 12px; direction: ltr; display: inline-block; }
+        p { margin-bottom: 1.05rem; text-align: justify; }
+        ul.content-list, ol.content-list { margin: 0.65rem 1.8rem 1.25rem 0; }
+        ul.content-list li, ol.content-list li { margin-bottom: 0.65rem; }
+        ul.content-list ul, ol.content-list ul { margin: 0.5rem 1.5rem 0.5rem 0; }
+        .quran { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.18em; color: var(--green-quran); font-weight: 700; background-color: var(--bg-quran); padding: 0.05rem 0.45rem; border-radius: 4px; border: 1px solid var(--border-quran); }
+        .quran-ref { font-size: 0.85em; color: var(--text-muted); font-weight: 500; }
+        .verse { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.12em; color: var(--navy-deep); font-weight: 700; }
+        .term { color: var(--navy-deep); font-weight: 700; }
+        .example { color: var(--brown-ex); font-weight: 600; background-color: var(--bg-ex); padding: 0.04rem 0.38rem; border-radius: 4px; border: 1px solid var(--border-ex); }
+        .example-bad { color: var(--red-bad); font-weight: 600; background-color: var(--bg-bad); padding: 0.04rem 0.38rem; border-radius: 4px; border: 1px solid var(--border-bad); }
+        blockquote.quote-matn, blockquote.quote-sharh { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.16em; font-weight: 700; padding: 0.85rem 1.25rem; margin: 1rem 0 1.25rem; border-radius: 6px; }
+        blockquote.quote-matn { color: var(--navy-deep); background-color: var(--bg-matn); border: 1px solid var(--gold-light); border-right: 4px solid var(--gold-muted); }
+        blockquote.quote-sharh { color: var(--navy-deep); background-color: var(--bg-sharh); border: 1px solid var(--border-sharh); border-right: 4px solid var(--navy-deep); }
+        .quote-label { display: inline-block; font-size: 0.78em; font-family: 'Noto Naskh Arabic', sans-serif; padding: 0.05rem 0.55rem; border-radius: 4px; margin-left: 0.5rem; vertical-align: middle; }
+        blockquote.quote-matn .quote-label { background-color: var(--gold-muted); color: #FFFFFF; }
+        blockquote.quote-sharh .quote-label { background-color: #1B365D; color: #FFFFFF; }
+        .callout { border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+        .callout-navy { background-color: var(--bg-callout-navy); border: 1px solid var(--border-sharh); border-right: 5px solid var(--navy-deep); }
+        .callout-gold { background-color: var(--bg-callout-gold); border: 1px solid var(--gold-light); border-right: 5px solid var(--gold-muted); }
+        .callout-sheikh { background-color: var(--bg-callout-sheikh); border: 1px solid var(--border-sheikh); border-right: 5px solid var(--teal-sheikh); }
+        .callout-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.22rem; font-weight: 700; margin-bottom: 0.55rem; display: block; }
+        .callout-navy .callout-title { color: var(--navy-deep); }
+        .callout-gold .callout-title { color: var(--brown-ex); }
+        .callout-sheikh .callout-title { color: var(--teal-sheikh); }
+        .paradigm-group-label { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.12rem; font-weight: 700; color: var(--navy-deep); margin: 1rem 0 0.5rem; }
+        .paradigm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 0.75rem; margin: 0.65rem 0 1.25rem; }
+        .paradigm-card { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 0.75rem 0.9rem; text-align: center; }
+        .paradigm-card .word { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.24rem; font-weight: 700; color: var(--navy-deep); display: block; margin-bottom: 0.2rem; }
+        .paradigm-card .desc { font-size: 0.86rem; color: var(--text-muted); }
+        .derivation-box { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 1.15rem 1.25rem; margin: 1.1rem 0 1.45rem; }
+        .derivation-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; color: var(--navy-deep); margin-bottom: 0.85rem; font-size: 1.16rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        .derivation-chain { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.45rem; }
+        .step-node { background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 0.45rem 0.8rem; text-align: center; min-width: 112px; }
+        .step-node.final-node { border-color: var(--gold-muted); background-color: var(--bg-ex); }
+        .step-word { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.24rem; font-weight: 700; color: var(--navy-deep); display: block; line-height: 1.4; }
+        .step-note { font-size: 0.78rem; color: var(--text-muted); display: block; line-height: 1.38; }
+        .step-arrow { color: var(--gold-muted); font-weight: 700; font-size: 1.2rem; padding: 0 0.15rem; }
+        .derivation-comment { font-size: 0.9rem; color: var(--text-main); margin-top: 0.85rem; padding-top: 0.75rem; border-top: 1px dashed var(--border-subtle); }
+        .hl-drop { color: var(--red-bad); text-decoration: underline wavy; }
+        .hl-keep { color: var(--green-quran); }
+        .flowchart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 1.25rem 0; }
+        .flow-branch { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-top: 4px solid var(--navy-deep); border-radius: 8px; padding: 1rem 1.15rem; }
+        .flow-branch.branch-gold { border-top-color: var(--gold-muted); }
+        .flow-branch.branch-teal { border-top-color: var(--teal-sheikh); }
+        .flow-head { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 1.15rem; color: var(--navy-deep); margin-bottom: 0.5rem; display: block; }
+        details.quiz-item { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 0.85rem 1.25rem; margin-bottom: 0.85rem; }
+        details.quiz-item summary { cursor: pointer; font-weight: 700; color: var(--navy-deep); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+        details.quiz-item summary::after { content: "عرض الإجابة ▾"; font-size: 0.82rem; color: var(--gold-muted); font-weight: 600; white-space: nowrap; }
+        details.quiz-item[open] summary::after { content: "إخفاء الإجابة ▴"; }
+        .quiz-answer { margin-top: 0.8rem; padding-top: 0.8rem; border-top: 1px dashed var(--border-subtle); font-size: 0.95rem; }
+        .table-wrapper { overflow-x: auto; margin: 1.5rem 0; border-radius: 8px; border: 1px solid var(--border-subtle); }
+        table.summary-table { width: 100%; border-collapse: collapse; text-align: right; font-size: 0.94rem; }
+        table.summary-table thead { background-color: #1B365D; color: #FFFFFF; font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.1rem; }
+        table.summary-table th, table.summary-table td { padding: 0.9rem 1rem; border-bottom: 1px solid var(--border-subtle); vertical-align: top; line-height: 1.8; }
+        table.summary-table tbody tr:nth-child(even) { background-color: var(--bg-soft); }
+        .closing-box { background: linear-gradient(to bottom, var(--bg-soft), var(--bg-callout-gold)); border: 1px solid var(--gold-muted); border-radius: 8px; padding: 1.75rem 2rem; text-align: center; margin-top: 1.5rem; font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.22rem; color: var(--navy-deep); }
+        .closing-box p { text-align: center; margin-bottom: 0.6rem; }
+        .closing-box p:last-child { margin-bottom: 0; }
+        .lesson-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-subtle); }
+        .lesson-nav a { text-decoration: none; color: var(--navy-deep); background-color: var(--bg-soft); border: 1px solid var(--border-subtle); padding: 0.5rem 1.1rem; border-radius: 6px; font-size: 0.92rem; font-weight: 600; transition: all 0.2s ease; }
+        .lesson-nav a:hover { border-color: var(--gold-muted); background-color: var(--bg-ex); }
+        footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem 2.5rem; font-size: 0.88rem; color: var(--text-muted); background-color: var(--bg-footer); border-top: 1px solid var(--border-subtle); }
+        @media (max-width: 768px) {
+            body { padding: 0.75rem 0.5rem; }
+            header.lesson-header { padding: 1.75rem 1.25rem; }
+            header.lesson-header h1 { font-size: 1.6rem; }
+            .toolbar { padding: 0.65rem 1.25rem; position: static; }
+            main { padding: 1.5rem 1.25rem; }
+            nav.toc { padding: 1.25rem; }
+            footer { padding: 1rem 1.25rem; justify-content: center; text-align: center; }
+        }
+        @media print {
+            body, [data-theme="dark"] { background-color: #FFFFFF !important; color: #000000 !important; padding: 0; font-size: 12pt; line-height: 1.6; }
+            .container { box-shadow: none; border: none; max-width: 100%; }
+            .toolbar, .progress-container, .no-print, .lesson-nav { display: none !important; }
+            header.lesson-header { background: #FFFFFF !important; color: #000000 !important; border-bottom: 2px solid #000000; padding: 1rem 0; }
+            header.lesson-header h1, .lesson-meta, .lesson-meta span strong, .series-badge { color: #000000 !important; border-color: #000000 !important; }
+            body.core-only-mode .sheikh-layer { display: block; }
+            .callout, blockquote, .closing-box, .table-wrapper, .derivation-box, .flowchart-grid { break-inside: avoid; }
+            a { text-decoration: none; color: #000000; }
+        }
+    </style>
+</head>
+<body>
+<div class="progress-container no-print"><div class="progress-bar" id="progressBar"></div></div>
+<div class="container" id="top">
+    <header class="lesson-header">
+        <div class="series-badge">دروس شرح كتاب «الخلاصة الوضعية» • علم الوضع</div>
+        <h1>الدرس السادس عشر: أسماء العلوم وتكييفها الوضعي (الفائدة الأولى)</h1>
+        <div class="lesson-meta">
+            <span><strong>الكتاب:</strong> الخلاصة الوضعية للعلامة يوسف الدجوي</span>
+            <span><strong>الدرس:</strong> السادس عشر (أسماء العلوم وتكييفها الوضعي)</span>
+        </div>
+    </header>
+    <div class="toolbar no-print">
+        <div class="toolbar-group">
+            <button type="button" class="btn" id="btnFilter" onclick="toggleCoreMode()" title="إبقاء المتن والشرح العلمي فقط وإخفاء الاستطرادات المنهجية">المتن والشرح فقط</button>
+            <button type="button" class="btn" id="btnTheme" onclick="toggleTheme()">الوضع الليلي ☾</button>
+        </div>
+        <div class="toolbar-group">
+            <button type="button" class="btn" onclick="changeFontSize(-1)" title="تصغير الخط">A-</button>
+            <button type="button" class="btn" onclick="changeFontSize(1)" title="تكبير الخط">A+</button>
+            <button type="button" class="btn" onclick="window.print()">طباعة / PDF</button>
+        </div>
+    </div>
+    <main>
+        <nav class="toc" aria-label="فهرس المحتويات">
+            <h2>فهرس محتويات الدرس</h2>
+            <ul>
+                <li><a href="#sec-1">أولاً: تمهيد في الغاية التطبيقية من الفوائد وتحديد محل النزاع</a></li>
+                <li><a href="#sec-2">ثانياً: الأقوال الثلاثة في التكييف الوضعي لأسماء العلوم</a></li>
+                <li><a href="#sec-3">ثالثاً: الشبهة الأولى في تزايد مسائل العلوم والجواب عنها</a></li>
+                <li><a href="#sec-4">رابعاً: الشبهة الثانية في تعدد الإدراكات والجواب عنها</a></li>
+                <li><a href="#sec-5">خامساً: تحقيق المذهب المختار وخلاصة المسالك البرهانية</a></li>
+                <li><a href="#sec-6">سادساً: الجدول التلخيصي الشامل</a></li>
+                <li><a href="#sec-7">سابعاً: اختبر فهمك (تدريبات مراجعة مجابة)</a></li>
+                <li><a href="#sec-8">ثامناً: ختام الدرس والوصل بالدرس الآتي</a></li>
+            </ul>
+        </nav>
+
+        <section id="sec-1">
+            <h2 class="section-title">أولاً: تمهيد في الغاية التطبيقية من الفوائد وتحديد محل النزاع <span class="time-badge">00:15</span></h2>
+            <p>بسم الله الرحمن الرحيم، الحمد لله رب العالمين، وأفضل الصلاة وأتم التسليم على سيدنا ومولانا محمد وعلى آله وأصحابه أجمعين. اللهم علمنا ما ينفعنا وانفعنا بما علمتنا وزدنا اللهم علماً نافعاً.</p>
+            <p>هذا هو الدرس السادس عشر من دروس شرح كتاب «الخلاصة الوضعية» للعلامة يوسف الدجوي رحمه الله تعالى رحمة واسعة. وكنا في الدرس الماضي قد انتهينا تقريباً من مباحث علم الوضع وتقسيماته، ثم تناولنا بعد ذلك تفصيلاً حول وضع كل نوع من أنواع الكلمات في اللغة العربية؛ مروراً بالمعارف والنكرات والأفعال والحروف والمثنى والمجموع والمصغر والمنسوب، فلم يبقَ نوع من أنواع الكلمات العربية إلا وتناولنا وضعه.</p>
+
+            <h3 class="subsection-title">١. ما السبب لتناول هذه الفوائد؟ <span class="time-badge">01:23</span></h3>
+            <p>ينشأ هنا سؤال: ما السبب لتناول هذه الفائدة وما سماها المصنف بالفوائد بعد الفراغ من تقسيمات الوضع وأحكام الكلمات؟ والجواب أن المراد بها نوع من التدريب، ونوع من التطبيق العملي. فكأن العلامة الدجوي أراد أن يقدم بعض هذه الفوائد التي سوف يذكرها في ختام الكتاب على أنها أمثلة تطبيقية مما جرى فيه خلاف العلماء.</p>
+            <p>وتأمل في تحديد محل النزاع في هذه المسألة: فليس هناك خلاف بين العلماء في القواعد الأساسية للوضع؛ إذ لا خلاف في أن <span class="term">اسم الجنس</span> موضوع للماهية من حيث هي هي، ولا في أن <span class="term">علم الجنس</span> موضوع للماهية بقيد تعينها في الذهن وتحددها وكأنها متشخصة فيه، ولا في أن <span class="term">علم الشخص</span> موضوع لمعين موجود أفراده في الخارج حقيقةً أو تقديراً. وإنما وقع الخلاف في <span class="term">التكييف الوضعي</span> والتطبيق على الجزئيات: هل أسماء العلوم التي سيتكلم عنها — مثل <span class="example">علم النحو</span> و<span class="example">علم الصرف</span> و<span class="example">علم البلاغة</span> — من قبيل وضع أسماء الأجناس، أم من قبيل وضع أعلام الأجناس، أم من قبيل أعلام الأشخاص؟</p>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «الفائدة الأولى...»</blockquote>
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">تنبيه المحاضر حول النسخة المطبوعة وموضع المسألة المنهجي <span class="time-badge">03:11</span></span>
+                <p>وردت في مطلع الفائدة الأولى في النسخة المطبوعة ملاحظة نصها: «سترى شيئاً من التكرار لسهو اقتضى ذلك ولم ينتبه له إلا بعد تمام الطبع... وقد تداركناه حسب الاستطاعة». ولربما كان هذا التنبيه من كلام الناشر أو من كلام العلامة الدجوي نفسه؛ وموطن التكرار هو أنه تكلم هنا عن أسماء العلوم ثم يعود بعد ذلك في الفائدة الثانية ويدرج أسماء العلوم، وليس الخطب في ذلك كبيراً.</p>
+                <p>ومما يُنبَّه عليه منهجياً أن محل بحث الخلاف في تسمية كل علم هو في مبادئ ذلك العلم نفسه — ففي علم النحو يُذكر الخلاف في تسميته: هل هو علم جنس أم علم شخص أم اسم جنس — غير أن العلامة الدجوي سحب هذه المسألة من مبادئ العلوم وأوردها هنا في علم الوضع وناقشها مناقشة دقيقة ليمرّن الطالب ويدربه على كيفية التكييف الوضعي وإلحاق المسميات بأقسام الوضع إذا واجهه إشكال من هذا القبيل.</p>
+            </div>
+        </section>
+
+        <section id="sec-2">
+            <h2 class="section-title">ثانياً: الأقوال الثلاثة في التكييف الوضعي لأسماء العلوم <span class="time-badge">03:47</span></h2>
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «وقع الخلاف في أسماء العلوم: نحو، صرف، بلاغة... فقيل إنها من قبيل أسماء الأجناس، وقيل إنها من قبيل أعلام الأجناس...»</blockquote>
+            <p>تتناول هذه الفائدة طائفةً كبيرة من أسماء العلوم: <span class="example">نحو</span>، <span class="example">صرف</span>، <span class="example">بلاغة</span>، <span class="example">فقه</span>، <span class="example">تفسير</span>، <span class="example">حديث</span>، <span class="example">أدب</span>، <span class="example">إملاء</span>، ونحوها من العلوم الشرعية والعربية، وكذلك العلوم الكونية والتجريبية كـ<span class="example">الفيزياء</span> و<span class="example">الكيمياء</span> و<span class="example">الرياضيات</span> و<span class="example">الإحصاء</span> و<span class="example">الهندسة</span> وسائر أسماء العلوم. وقد ذهب العلماء في تكييفها الوضعي إلى أقوال ثلاثة:</p>
+
+            <h3 class="subsection-title">١. القول الأول: أسماء العلوم من قبيل أسماء الأجناس <span class="time-badge">05:12</span></h3>
+            <p>ذهب قوم إلى أن أسماء العلوم من قبيل <span class="term">أسماء الأجناس</span>. وقد مر غير مرة أن اسم الجنس هو ما وضع للماهية من حيث هي هي؛ أي لإرادة الحقيقة نفسها بقطع النظر عن تعينها وتميزها عما عداها في الأذهان، وبقطع النظر عن تحققها في فرد معين أو غير معين. وعلى هذا التكييف يكون وضع أسماء العلوم من قبيل <span class="term">الوضع العام لموضوع له عام</span>.</p>
+            <p>فكلمة <span class="example">النحو</span> — على هذا القول — موضوعة لهذه الماهية التي هي: «علم بأصول تعرف به أحوال أواخر الكلم»؛ فإذا قلت: <span class="example">درستُ النحو</span>، فكأنك قلت: درست علماً بأصول تعرف به أحوال أواخر الكلم. وإذا قلت: <span class="example">درستُ الصرف</span>، فكأنك قلت: درست علماً بأصول تعرف به أحوال أبنية الكلم من حيث الإعلال والإبدال والإدغام والقلب والاشتقاق ونحو ذلك. وهكذا الحال في البلاغة والفيزياء والرياضيات. فيكون <span class="example">النحو</span> نظير <span class="example">أسد</span> و<span class="example">كتاب</span>؛ فكما أن لفظ «كتاب» اسم جنس موضوع للماهية من حيث هي هي بوضع عام لعام، فكذلك «النحو» عند أصحاب هذا القول.</p>
+
+            <h3 class="subsection-title">٢. القول الثاني: أسماء العلوم من قبيل أعلام الأجناس <span class="time-badge">06:58</span></h3>
+            <p>وقيل إن أسماء العلوم من قبيل <span class="term">أعلام الأجناس</span>. وعلم الجنس هو ذلك العلم الموضوع للماهية في الذهن بقيد تعينها وتحددها وتميزها عما عداها؛ ولأجل هذا الفارق فرقت العرب بين <span class="example">أسد</span> و<span class="example">أسامة</span>: فـ<span class="example">أسد</span> اسم جنس يُعامل معاملة النكرة فلا يُبتدأ به غالباً، بينما <span class="example">أسامة</span> علم جنس يُعامل معاملة المعرفة فيُبتدأ به. وقد أشار ابن مالك إلى ذلك بقوله:</p>
+            <p><span class="verse">ووضعوا لبعض الأجناس عَلم × كعلم الأشخاص لفظاً وهو عم</span></p>
+            <p>ومعلوم أن في علم الجنس خلافاً سابقاً: هل هو من قبيل الوضع العام لموضوع له عام، أم من قبيل الوضع الخاص لموضوع له خاص؟ وهذه الفائدة في كلام العلامة الدجوي مبنية على أنه من قبيل <span class="term">الوضع العام لموضوع له عام</span>، وهو المذهب الذي يتبناه المصنف في أن علم الجنس كاسم الجنس وضع عام لعام.</p>
+            <p>فعلى هذا القول الثاني يكون لفظ <span class="example">النحو</span> بالضبط مثل <span class="example">أسامة</span>: موضوعاً لتلك الماهية — أي المسائل التي تتناول الكلمة من حيث الإعراب والبناء — بقيد تعينها في الذهن وتميزها عما عداها، بحيث إذا أطلق لفظ «نحو» انصرف ذهنك مباشرة إلى النحو لا إلى الصرف، وإذا أطلق لفظ «بلاغة» انصرف ذهنك إلى البلاغة لا إلى الفقه، وهكذا.</p>
+
+            <h3 class="subsection-title">٣. القول الثالث: أسماء العلوم من قبيل الأعلام الشخصية (وهو الصحيح) <span class="time-badge">09:15</span></h3>
+            <p>بقي قول ثالث لم يصرح به المصنف في مطلع الفائدة وإنما يظهر من تضاعيف جوابه وتقريره الآتي؛ وكأنه أراد أن يقول: والصحيح أن أسماء العلوم ليست من قبيل أسماء الأجناس ولا من قبيل أعلام الأجناس حتى تكون من الوضع العام لموضوع له عام، بل الصحيح أنها من قبيل <span class="term">الأعلام الشخصية</span>.</p>
+            <p>ومعنى ذلك أن إطلاق كلمة <span class="example">النحو</span> كإطلاق كلمة <span class="example">زيد</span>؛ فكما أن «زيداً» علم شخص موضوع بـ<span class="term">الوضع الشخصي</span> الذي هو <span class="term">وضع خاص لموضوع له خاص</span> — بأن لاحظ الواضع لفظ زيد بخصوصه ووضعه بإزاء ذات متعينة تعقلها بخصوصها — فكذلك كلمة «نحو» وُضعت لمسائل مخصوصة لوحظت بخصوصها بتعينها، فكان وضعها وضعاً شخصياً خاصاً لخاص.</p>
+
+            <div class="paradigm-group-label">مقارنة تكييف كلمة «النحو» على الأقوال الثلاثة</div>
+            <div class="paradigm-grid">
+                <div class="paradigm-card">
+                    <span class="word">النحو = كتاب / أسد</span>
+                    <span class="desc">اسم جنس: موضوع للماهية المطلقة (وضع عام لعام)</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">النحو = أسامة</span>
+                    <span class="desc">علم جنس: موضوع للماهية المتعينة في الذهن (عام لعام على المختار هنا)</span>
+                </div>
+                <div class="paradigm-card">
+                    <span class="word">النحو = زيد</span>
+                    <span class="desc">علم شخص: موضوع لمعين مشخص (وضع خاص لخاص) — الراجح</span>
+                </div>
+            </div>
+
+            <div class="flowchart-grid">
+                <div class="flow-branch">
+                    <span class="flow-head">مذهب اسم الجنس</span>
+                    <p>يرى أن أسماء العلوم موضوعة لحقيقة العلم ومفهومه الكلي من غير قيد التعين، كألفاظ الأجناس النكرة.</p>
+                </div>
+                <div class="flow-branch branch-gold">
+                    <span class="flow-head">مذهب علم الجنس</span>
+                    <p>يرى أنها موضوعة للماهية الذهنية بقيد حضورها وتميزها عما عداها، فتُعامل معاملة المعرفة مع عموم وضعها.</p>
+                </div>
+                <div class="flow-branch branch-teal">
+                    <span class="flow-head">مذهب علم الشخص (المختار)</span>
+                    <p>يرى أن أسماء العلوم أعلام شخصية؛ لأن مسماها متعين بجهة وحدة الموضوع أو الغاية، وهذا قول المصنف ورأي العصام.</p>
+                </div>
+            </div>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">تنبيه المحاضر على سبك العبارة في المتن <span class="time-badge">10:45</span></span>
+                <p>يُلحظ أن عبارة العلامة الدجوي رحمه الله في صدر هذه الفائدة لم تذكر القول الثالث صراحة في التعداد الأول، بل أرجأت بيانه إلى سياق الرد على الشبهات، ولذلك تبدو العبارة محتاجة إلى شيء من التنقيح والتهذيب في الترتيب، غير أن المراد واضح جلي من سياق الكلام كله.</p>
+            </div>
+        </section>
+
+        <section id="sec-3">
+            <h2 class="section-title">ثالثاً: الشبهة الأولى في تزايد مسائل العلوم والجواب عنها <span class="time-badge">11:26</span></h2>
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «لشبه يذكرونها، وأكبر شبههم في ذلك شبهتان: الأولى أن مسميات العلوم غير موجودة في الخارج، فإنها لا تزال تتزايد ما بقيت الأيام، فكيف تكون أعلاماً شخصية مع كون مسماها غير متحقق في الوجود ولا معلوماً للواضع عند الوضع؟»</blockquote>
+            <p>لقد سمّى المصنف مستندات القائلين بأن أسماء العلوم أسماء أجناس أو أعلام أجناس <span class="term">شُبَهاً</span> — أي أوهاماً اشتبه فيها الأمر عليهم — ليرشدنا إلى منهج التمييز بين ما هو شبهة عارضة وما هو دليل حقيقي. وأكبر شبههم في رد القول بالعلمية الشخصية شبهتان:</p>
+
+            <h3 class="subsection-title">١. تقرير الشبهة الأولى ووجه الإشكال فيها <span class="time-badge">12:14</span></h3>
+            <p>يستشكل المعترض على القائلين بالعلمية الشخصية قائلاً: كيف تسوّون بين <span class="example">النحو</span> وبين <span class="example">زيد</span>؟ وكيف يكون <span class="example">الصرف</span> مثل <span class="example">عمرو</span>؟ فإن «زيداً» موضوع بإزاء شخص معين موجود في الخارج، محدد في بدايته ونهايته، معلوم طوله ولونه وشكله وملحوظ بخصوصه عند التسمية. أما مسميات العلوم — أي مدلولاتها التي تصدق عليها — فليست موجودة بكمالها في الخارج عند الوضع، ولا هي معلومة للواضع على وجه التفصيل؛ لأن مسائل العلوم لا تزال تتزايد وتتجدد وتتشعب ما بقيت الأيام.</p>
+            <p>فقد بدأ النحو — على ما تروي كتب النحو — صغيراً جداً في زمن واضعه الإمام علي كرم الله وجهه في صحيفة واحدة تشتمل على تقسيم الكلم وبعض باب الفاعل والمفعول وبعض مباحث إن وأخواتها، ثم صارت الصحيفة صحفاً، والصحف كتباً، والكتب مكتبات ضخمة، وما زال العلماء يضيفون المسائل والفصول قرناً بعد قرن (كبَاب الحال والتمييز والتوابع وغيرها). فمدار الشبهة إذن على افتراض شرطين في العلم الشخصي: أن يكون مسماه متحققاً في الوجود الخارجي بكماله عند الوضع، وأن يكون معلوماً للواضع بتفصيله غير قابل للتبدل والتزايد.</p>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">لطيفة المحاضر: قصة نشأة النحو وتطور التخصص العلمي <span class="time-badge">13:44</span></span>
+                <p>مما ترويه كتب النحو في سبب تسمية علم النحو بهذا الاسم أن أبا الأسود الدؤلي — وكان قاضياً على البصرة — لما فشا اللحن حتى دخل بيته، فقالت له ابنته يوماً: <span class="example-bad">ما أحسنُ السماءِ</span>؟ — تريد التعجب فرفعت «أحسن» وجرت «السماء» — فقال لها مجيباً عن استفهامها: نجومها! فقالت: ما أردت هذا وإنما أردت التعجب؛ فقال لها: قولي إذن: <span class="example">ما أحسنَ السماءَ</span> وافتحي فاكِ.</p>
+                <p>فلجأ أبو الأسود إلى أمير المؤمنين الإمام علي كرم الله وجهه، فأمهله أياماً ثم ألقى إليه صحيفةً كتب فيها: «الكلام كله اسم وفعل وحرف جاء لمعنى؛ فالاسم ما أنبأ عن المسمى، والفعل ما أنبأ عن حركة المسمى، والحرف ما ليس له معنى في نفسه»، وكتب له شيئاً من باب الفاعل والمفعول، وقال له: «يا أبا الأسود انحُ هذا النحو»، فقيل إن تسميته بـ«النحو» جاءت من هذه الكلمة الشريفة.</p>
+                <p>وقد كان العالم في العصور المتقدمة يجمع العلوم المتعددة — من طب وفلك ونحو وفقه وحديث وتفسير — بل كان في زمن سيبويه يطلق النحو والصرف معاً؛ ولذلك اشتمل «كتاب سيبويه» على مباحث النحو والصرف جميعاً، ثم لما تشعبت المسائل وكثرت انفصل الصرف عن النحو في التأليف في زمن ابن السراج والزجاجي، وصار التخصص العلمي أمراً لازماً.</p>
+            </div>
+
+            <h3 class="subsection-title">٢. الجواب عن الشبهة الأولى <span class="time-badge">19:18</span></h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «والجواب عن تلك الشبهة: إن العلم الإجمالي كافٍ في وضع الأعلام الشخصية، كما في وضع الرجل علماً لابنه الذي سيولد. وهنا تعين الموضوع له عند الواضع بالجهة التي تضبطه بحيث لا يخرج عنها شيء من مسائله التي وجدت والتي ستوجد، وهي وحدة الموضوع ووحدة الغاية؛ بل التشخص ها هنا بمقتضى تلك الجهة أتم من التشخص الذي يلاحظ في مثل زيد وعمرو بمقتضى تلك المشخصات الحسية، فإنها تتبدل وتتغير عند الطوارئ التي تطرأ عليه من الأمراض والحوادث بخلاف مشخصات العلوم فإنها لا تتبدل ولا تتغير.»</blockquote>
+            <p>يتألف الجواب المحقق عن هذه الشبهة من ثلاثة ركائز علمية متماسكة:</p>
+            <ol class="content-list">
+                <li><strong>كفاية العلم الإجمالي في وضع الأعلام الشخصية:</strong> لا يُشترط لتحقق مناط العلم الشخصي أن يكون المسمى حاضراً في الخارج بكماله ولا معلوماً للواضع علماً تفصيلياً؛ فإن ذلك يصدق على بعض الأعلام الشخصية (كمن يولد له ابن فيسميه وهو ينظر إليه)، لكنه ليس شرطاً مطرداً. بل <span class="term">العلم الإجمالي</span> بالمسمى كافٍ تماماً إذا تعين الموضوع له بوجه ما، ومثاله الصريح: وضع الرجل علماً شخصياً لابنه الذي سيولد قبل مجيئه إلى الدنيا؛ فإنه يقدر مشخصاته ويتصوره بوجه إجمالي ثم يضع الاسم بإزائه، ويكون علماً شخصياً من قبيل الوضع الخاص لخاص.</li>
+                <li><strong>انطباق هذا الضابط على العلوم بجهة الوحدة:</strong> تعين الموضوع له في العلوم عند الواضع بالجهة التي تضبط مسائله الكثيرة وتجمع شتاتها بحيث لا يخرج عنها شيء مما وُجد من المسائل أو ما سيوجد منها بعد قرون. وهذه الجهة الضابطة هي أمران:
+                    <ul>
+                        <li><span class="term">وحدة الموضوع (جهة الوحدة الذاتية):</span> وهو المركز الذي تدور حوله جميع مسائل العلم؛ ففي النحو هو «الكلمة من حيث الإعراب والبناء»، وفي الصرف هو «الكلمة من حيث الإعلال والإبدال والإدغام والقلب والحذف والاشتقاق ونحوها»، وفي البلاغة هو «الكلمة من حيث مطابقتها لمقتضى الحال». فكل مسألة نحوية — كقولنا «المفعول منصوب» — ترجع إلى هذا المركز؛ إذ المفعول كلمة والنصب حال من أحوال الإعراب. ومهما أضافت العصور القادمة من مسائل في النحو أو في الفيزياء مثلاً، فإنها تندرج تحت هذه الجهة وتُعد حاضرة عند الوضع إجمالاً وتقديراً.</li>
+                        <li><span class="term">وحدة الغاية (جهة الوحدة العرضية):</span> وهو الثمرة التي يُطلب العلم لأجلها؛ فغاية النحو «عصمة اللسان عن الخطأ في الكلام»؛ فكل مسألة يُلتزم بها لعصمة اللسان من جهة الإعراب والبناء تدخل في النحو بهذه الجهة.</li>
+                    </ul>
+                </li>
+                <li><strong>الترقي والإضراب في الجواب (تشخص العلوم أتم):</strong> لم يقتصر المصنف على مجرد تصحيح العلمية الشخصية للعلوم، بل ارتقى فأثبت أن التشخص في أسماء العلوم بمقتضى جهة وحدة الموضوع ووحدة الغاية <span class="term">أقوى وأتم</span> من التشخص الملاحظ في الأعلام البشرية مثل <span class="example">زيد</span> و<span class="example">عمرو</span>؛ لأن مشخصات الإنسان الحسية (من لون وشكل وخلايا وأعراض بدنية) تتبدل وتتغير مع مرور السنين (من المهد إلى الأربعين أو الخمسين) وبما يطرأ عليه من الأمراض والحوادث، حتى كأنه لم يبقَ على حاله الأول، بخلاف مشخصات العلوم المتمثلة في وحدة موضوعها وغايتها فإنها ثابتة لا تتبدل ولا تتغير بتبدل الزمان.</li>
+            </ol>
+
+            <div class="derivation-box">
+                <div class="derivation-title">
+                    <span>سلسلة التحليل الوضعي: تفكيك الشبهة الأولى وإثبات العلمية الشخصية</span>
+                    <span class="time-badge">33:29</span>
+                </div>
+                <div class="derivation-chain">
+                    <div class="step-node">
+                        <span class="step-word">مسائل العلم تتزايد</span>
+                        <span class="step-note">واقع مشاهد عبر العصور</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node">
+                        <span class="step-word hl-drop">اشتراط العلم التفصيلي</span>
+                        <span class="step-note">مقدمة باطلة بنى عليها المعترض</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node">
+                        <span class="step-word hl-keep">كفاية العلم الإجمالي</span>
+                        <span class="step-note">بوحدة الموضوع ووحدة الغاية</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node final-node">
+                        <span class="step-word">ثبوت العلمية الشخصية</span>
+                        <span class="step-note">بل تشخص العلوم أتم من زيد</span>
+                    </div>
+                </div>
+                <div class="derivation-comment">
+                    <strong>خلاصة التفكيك:</strong> مناط العلمية الشخصية هو «التعين» مطلقاً — سواء أكان بالمشاهدة التفصيلية أم بالتصور الإجمالي عبر جهة ضابطة — وليس عدم قابلية التزايد في الأفراد أو المسائل، لا سيما أن وحدة الموضوع تضم ما وُجد وما سيُضاف لاحقاً.
+                </div>
+            </div>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">فائدة منهجية للمحاضر: لماذا تبدأ العلوم بتعريفاتها ومبادئها؟ <span class="time-badge">39:11</span></span>
+                <p>هذا المعنى من التصور الإجمالي للعلم عبر موضوعه وغايته هو السر في افتتاح العلماء لكل فن بتعريفه وبيان موضوعه وغايته؛ وكما يقرر العلامة الفناري في «شرح إيساغوجي»: لا بد للطالب قبل الشروع في العلم أن يتصوره بوجه ما ليكون على بصيرة في طلبه، وأن يتصور غايته ليزداد جداً ونشاطاً ولا يكون سعيه عبثاً ولا ضلالاً. فإذا علم المبتدئ أن النحو يبحث عن الكلمة من حيث الإعراب والبناء وأن غايته عصمة اللسان، اندمج فيه وأقبل عليه؛ وهذا القدر من التصور الإجمالي هو بعينه ما يكفي في الوضع الشخصي لاسم العلم.</p>
+            </div>
+        </section>
+
+        <section id="sec-4">
+            <h2 class="section-title">رابعاً: الشبهة الثانية في تعدد الإدراكات والجواب عنها <span class="time-badge">41:22</span></h2>
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «الشبهة الثانية: هو أن العلم يكون مدركاً لأشخاص كثيرة في وقت واحد، وبالضرورة ما أدركه زيد غير ما أدركه عمرو؛ لأن الواحد بالشخص لا يقوم بمحلين في آن واحد، فلا بد أن يكون أسماء العلوم من قبيل أعلام الأجناس أو أسماء الأجناس، للقطع بإطلاقها على كل واحد من تلك المتعددة الفائتة الحصر.»</blockquote>
+
+            <h3 class="subsection-title">١. تقرير الشبهة الثانية وبناؤها الفلسفي <span class="time-badge">41:22</span></h3>
+            <p>تنبني الشبهة الثانية على النظر إلى العلم من جهة قيامه في أذهان المدركين: فـ<span class="example">النحو</span> — على سبيل المثال — يكون مدركاً لأشخاص كثيرين في وقت واحد (كسِيبويه وابن السراج والزجاجي والزمخشري، أو كزيد وعمرو وبكر). وبالضرورة العقلية القطعية فإن ما أدركه زيد من النحو غير ما أدركه عمرو؛ لماذا؟ استناداً إلى القاعدة الحكَمية: <span class="term">إن الواحد بالشخص لا يقوم بمحلين في آن واحد</span>.</p>
+            <p>فالصورة الذهنية للنحو هي كيف من الكيفيات القائمة بالذهن؛ فإذا قامت صورة في ذهن زيد وصورة في ذهن عمرو، استحال أن تكون الصورتان شيئاً واحداً بالشخص؛ تماماً كما أن <span class="example">البياض بالشخص</span> القائم في زيد غير البياض القائم في عمرو، وكما يستحيل وجود الذات الجسمية الواحدة في مكانين مختلفين في آن واحد. وبما أن لفظ <span class="example">النحو</span> يُطلق قطعاً على كل واحدة من هذه الإدراكات المتعددة الفائتة الحصر (بمن أدرك ثمانين في المئة أو ستين في المئة ونحو ذلك)، فلا يصح — في زعم أصحاب الشبهة — أن يكون موضوعاً بالوضع الخاص لخاص، بل لا بد أن يكون موضوعاً وضعاً عاماً لموضوع له عام؛ أي من قبيل <span class="term">أسماء الأجناس</span> أو <span class="term">أعلام الأجناس</span>.</p>
+
+            <h3 class="subsection-title">٢. الأجوبة الثلاثة عن الشبهة الثانية <span class="time-badge">50:11</span></h3>
+            <blockquote class="quote-matn"><span class="quote-label">متن الخلاصة الوضعية</span> «والجواب عن تلك الشبهة: هو أن الواضع للعلوم لم يلاحظ عند الوضع تعلق الإدراكات بها، ولا اعتبر جهة تعددها من حيث تلك الإدراكات، وإنما لاحظ شيئاً معيناً هو تلك المسائل المضبوطة... ولا شك أن مسمى العلوم معين في نفسه بقطع النظر عن تعلق تلك الإدراكات به، والوضع لم يكن إلا من حيث ذلك التعين؛ على أن تعلق تلك الإدراكات بشيء لو أوجب أن لا يكون داله علماً شخصياً لوجب أن لا يكون زيد وعمرو من الأعلام الشخصية أيضاً، فإنهما متعلقان لما لا يحصى من الإدراكات، ولا قائل بذلك. ومعلوم أن قيام العلوم بالنفوس ليس كقيام الأعراض الحسية بمعروضاتها...»</blockquote>
+
+            <p>دُفعت هذه الشبهة بثلاثة مسالك برهانية متدرجة (مسلك المنع، ومسلك النقض، ومسلك التسليم الجدلي ومنع المساواة):</p>
+
+            <div class="flowchart-grid">
+                <div class="flow-branch">
+                    <span class="flow-head">المسلك الأول: الحل والمنع المباشر</span>
+                    <p>الواضع للعلوم لم يلاحظ عند الوضع قيام العلم في أذهان الناس ولا تعدد الإدراكات، بل لاحظ المسائل المضبوطة بجهة الوحدة فقط، ووضع الاسم لها بقطع النظر عن تعلق الإدراكات بها.</p>
+                </div>
+                <div class="flow-branch branch-gold">
+                    <span class="flow-head">المسلك الثاني: النقض الإلزامي</span>
+                    <p>لو كان تعدد الإدراكات المتعلقة بالشيء مانعاً من العلمية الشخصية، لبطلت علمية <span class="example">زيد</span> و<span class="example">عمرو</span> أيضاً؛ لأنهما متعلقان لما لا يُحصى من صور أذهان الناس، ولا قائل بذلك.</p>
+                </div>
+                <div class="flow-branch branch-teal">
+                    <span class="flow-head">المسلك الثالث: التمييز الحكَمي</span>
+                    <p>على فرض التسليم بملاحظة الإدراكات، فإن قيام العلوم — وهي كيفيات نفسانية — بالنفوس الناطقة ليس كقيام الأعراض الحسية (كالبياض) بمعروضاتها، ولا كقيام الأجسام بمحالها.</p>
+                </div>
+            </div>
+
+            <ul class="content-list">
+                <li><strong>أولاً — مسلك الحل والمنع (عدم ملاحظة الإدراكات):</strong> من اكتشف علماً وأراد تسميته — كأن يسمي مسائل الإعراب والبناء «نحواً» — لا يلتفت عند التسمية إلى عقول المستفيدين وتفاوت أفهامهم وإدراكاتهم؛ لأن تعلق الإدراكات أمر خارج عن المسمى، وإنما يلاحظ الواضع شيئاً معيناً في نفسه وهو تلك المسائل المنضبطة بوحدة الموضوع أو الغاية، ثم يضع الاسم بإزاء ذلك المعين الملحوظ بخصوصه، وهذا عين الوضع الخاص لموضوع له خاص.</li>
+                <li><strong>ثانياً — مسلك النقض الإلزامي (الطرد على الأعلام الشخصية):</strong> لو تنزلنا وسألنا: هل مجرد تعلق الإدراكات المتعددة بالشيء يوجب سلب العلمية الشخصية عن داله؟ فالجواب بالنقض القاطع: لو أوجب ذلك لوجب ألا يكون <span class="example">زيد</span> و<span class="example">عمرو</span> من الأعلام الشخصية أيضاً! فإن «زيداً» إذا عُرف بين أهله وجيرانه وأصدقائه في المدرسة والطرقات والمساجد قامت له في أذهانهم صور ذهنية متعددة لا تُحصى، وكل صورة غير الأخرى بالضرورة؛ فلو كان تعدد إدراكات الناس مخرجاً عن العلمية الشخصية لما بقي في الدنيا علم شخصي أصلاً، وهذا باطل لم يقل به أحد.</li>
+                <li><strong>ثالثاً — مسلك التسليم الجدلي والمنع لحكم الكيفيات النفسانية <span class="time-badge">01:01:21</span>:</strong> لو سلّمنا جدلاً أن الواضع لاحظ تعلق الإدراكات عند الوضع، فإننا نمنع انطباق قاعدة استحالة قيام الواحد بالشخص بمحلين على قيام العلوم بالنفوس. وذلك لأن <span class="term">العلوم</span> من <span class="term">الكيفيات النفسانية</span> (كالقدرة والإرادة والعلم)، وقيامها بالنفس الناطقة أو بالقوة المدركة يختلف عن قيام <span class="term">الأعراض الحسية</span> بمعروضاتها (كقيام البياض أو السواد أو الطول بالجسم المحسوس)، كما يختلف عن قيام <span class="term">الأجسام والجواهر</span> في المحال والأمكنة (التي يستحيل فيها وجود جسم واحد في مكانين في آن واحد)؛ كما هو مقرر ومبين في علم الحكمة. وعليه فممكن ألا تتعدد هذه الحقائق المعنوية بمجرد تعدد القوى المدركة لها، فتسقط الشبهة من أصلها.</li>
+            </ul>
+
+            <div class="derivation-box">
+                <div class="derivation-title">
+                    <span>مسار دفع الشبهة الثانية في تعدد الإدراكات</span>
+                    <span class="time-badge">54:12</span>
+                </div>
+                <div class="derivation-chain">
+                    <div class="step-node">
+                        <span class="step-word">إدراكات الناس متعددة</span>
+                        <span class="step-note">صورة ذهنية في كل مدرك</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node">
+                        <span class="step-word hl-drop">دعوى: الوضع عام لعام</span>
+                        <span class="step-note">لتعدد الصور القائمة بالمحال</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node">
+                        <span class="step-word hl-keep">١. لم تُلاحظ الإدراكات</span>
+                        <span class="step-note">٢. يلزم نقضه بزيد وعمرو</span>
+                    </div>
+                    <span class="step-arrow">←</span>
+                    <div class="step-node final-node">
+                        <span class="step-word">٣. الكيف النفساني يفارق الحسي</span>
+                        <span class="step-note">فثبت أنها أعلام شخصية</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="callout callout-sheikh sheikh-layer">
+                <span class="callout-title">تنبيه المحاضر على الإحالة إلى علم الحكمة <span class="time-badge">01:01:40</span></span>
+                <p>تفصيل الفرق بين الكيفيات النفسانية والكيفيات الحسية وقيام الجواهر والأجسام في محالها مقرر في علم الحكمة (وسيمر تفصيله إن شاء الله في كتاب الحكمة للشيخ عبد الكريم المدرس رحمة الله عليه). كما أن ملاحظة طريقة المصنف في هذه المسألة تدرب طالب العلم على تفكيك الشبهات المعاصرة والاعتراضات الفكرية؛ إذ مدار كثير من الشبهات على ادعاء ملازمة باطلة أو تسبب موهوم («إذا كان كذا لزم كذا»)، فيُكشف زيفها بنقض الطرد أو بمنع المساواة أو ببيان خروج القيد عن محل البحث.</p>
+            </div>
+        </section>
+
+        <section id="sec-5">
+            <h2 class="section-title">خامساً: تحقيق المذهب المختار وخلاصة المسالك البرهانية <span class="time-badge">01:08:51</span></h2>
+            <p>يخلص من مجموع ما تقرر في هذه الفائدة الأولى أن كل ما نسمعه من أسماء العلوم — سواء العلوم الشرعية واللغوية كالنحو والصرف والبلاغة والفقه والتفسير والحديث، أم العلوم العقلية والتجريبية كالفيزياء والكيمياء والهندسة والرياضيات والطب — هو من قبيل <span class="term">الأعلام الشخصية</span> لا من أسماء الأجناس ولا من أعلام الأجناس.</p>
+
+            <div class="callout callout-navy">
+                <span class="callout-title">تحقيق المذهب: موافقة العلامة الدجوي لرأي العصام <span class="time-badge">01:01:00</span></span>
+                <p>إن هذا المذهب الذي قرره العلامة يوسف الدجوي هنا ودافع عنه بتفكيك الشبهتين هو بعينه رأي العلامة <span class="term">عصام الدين الإسفراييني</span> (محشي الجامي على الكافية)؛ إذ ذهب العصام إلى أن أسماء العلوم من قبيل الأعلام الشخصية.</p>
+            </div>
+
+            <div class="callout callout-gold">
+                <span class="callout-title">المقصد التدريبي من الفائدة الأولى <span class="time-badge">01:09:15</span></span>
+                <p>رغم أن المصنف أشار إلى أن أكبر شبههم شبهتان — مما يوحي بوجود شبهة أخرى لم تُفصل هنا — إلا أن المقصود الأعظم من بسط هذا الجدل العلمي هو أن يكون درساً تطبيقياً وتمرينياً يعلمنا كيف نُكيّف ما يُعرض على النظرية الوضعية، وأين نُدرجه في الخانات الوضعية الثلاث: أفي أسماء الأجناس، أم في أعلام الأجناس، أم في أعلام الأشخاص.</p>
+            </div>
+        </section>
+
+        <section id="sec-6">
+            <h2 class="section-title">سادساً: الجدول التلخيصي الشامل</h2>
+            <div class="table-wrapper">
+                <table class="summary-table">
+                    <thead>
+                        <tr>
+                            <th>المحور العلمي</th>
+                            <th>وجه التقرير / الشبهة</th>
+                            <th>التحقيق الوضعي والجواب المختار</th>
+                            <th>التمثيل والتطبيق</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>القول الأول: اسم جنس</strong></td>
+                            <td>الموضوع هو الحقيقة والماهية المطلقة من حيث هي هي.</td>
+                            <td>وضع عام لموضوع له عام (مرجوح في أسماء العلوم).</td>
+                            <td><span class="example">النحو</span> مثل <span class="example">أسد</span> و<span class="example">كتاب</span>.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>القول الثاني: علم جنس</strong></td>
+                            <td>الموضوع هو الماهية بقيد التعين والتميز الذهني عما عداها.</td>
+                            <td>وضع عام لموضوع له عام على المختار في المتن (مرجوح في أسماء العلوم).</td>
+                            <td><span class="example">النحو</span> مثل <span class="example">أسامة</span>.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>القول الثالث: علم شخص</strong></td>
+                            <td>الموضوع مسائل مخصوصة لوحظت بتعينها ووحدتها الذاتية والعرضية.</td>
+                            <td>وضع شخصي خاص لموضوع له خاص (<strong>المذهب الصحيح</strong> عند الدجوي والعصام).</td>
+                            <td><span class="example">النحو</span> و<span class="example">الفيزياء</span> مثل <span class="example">زيد</span>.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الشبهة الأولى (التزايد)</strong></td>
+                            <td>مسائل العلوم غير موجودة بكمالها عند الوضع وتتزايد مع الأيام فلا تُعلم تفصيلاً.</td>
+                            <td>١. يكفي العلم الإجمالي في العلم الشخصي.<br>٢. يتعين العلم بوحدة الموضوع ووحدة الغاية.<br>٣. تشخص العلوم أتم من تشخص زيد لثباته.</td>
+                            <td>تسمية الابن قبل ولادته، وتطور النحو من صحيفة واحدة إلى مكتبات دون تغير موضوعه.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الشبهة الثانية (الإدراكات)</strong></td>
+                            <td>العلم يدركه أشخاص كثيرون في آن واحد، والواحد بالشخص لا يقوم بمحلين في آن واحد.</td>
+                            <td>١. لم يلاحظ الواضع تعلق الإدراكات.<br>٢. ينتقض بـ<span class="example">زيد</span> و<span class="example">عمرو</span>.<br>٣. قيام الكيف النفساني بالنفس يفارق قيام العرض الحسي والجسم.</td>
+                            <td>إدراك سيبويه والزجاجي للنحو، وإدراك الناس لزيد، وبياض الجسم مقابل العلم النفساني.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="sec-7">
+            <h2 class="section-title">سابعاً: اختبر فهمك (تدريبات مراجعة مجابة)</h2>
+
+            <details class="quiz-item">
+                <summary>١. ما هو محل النزاع الحقيقي في مسألة «أسماء العلوم»؟ هل الخلاف في أصول الوضع أم في التكييف والتطبيق؟</summary>
+                <div class="quiz-answer">
+                    <strong>الإجابة:</strong> لا خلاف في قواعد الوضع نفسه (أن اسم الجنس للماهية المطلقة، وعلم الجنس للماهية المتعينة ذهنياً، وعلم الشخص للمعين بخصوصه)، وإنما الخلاف في <strong>التكييف والتطبيق</strong>: أيُّ هذه الأقسام الثلاثة ينطبق على أسماء العلوم مثل النحو والصرف والبلاغة والفيزياء.
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٢. ما الفارق التطبيقي بين القول بأن «النحو» اسم جنس، والقول بأنه علم جنس، والقول بأنه علم شخص؟</summary>
+                <div class="quiz-answer">
+                    <strong>الإجابة:</strong> على القول بأنه <strong>اسم جنس</strong> يكون نظير <span class="example">كتاب</span> (وضع عام لعام للماهية المطلقة)، وعلى القول بأنه <strong>علم جنس</strong> يكون نظير <span class="example">أسامة</span> (وضع عام لعام للماهية المتعينة في الذهن)، أما على القول المختار بأنه <strong>علم شخص</strong> فيكون نظير <span class="example">زيد</span> (وضع شخصي خاص لموضوع له خاص).
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٣. كيف أجاب العلامة الدجوي عن شبهة تزايد مسائل العلوم وعدم وجودها بكمالها عند الواضع؟</summary>
+                <div class="quiz-answer">
+                    <strong>الإجابة:</strong> أجاب بأن <strong>العلم الإجمالي</strong> كافٍ في وضع الأعلام الشخصية (كوضع الرجل اسماً لابنه الذي سيولد)، وأن مسمى العلم تعين عند الواضع بالجهة التي تضبط مسائله التي وُجدت والتي ستوجد، وهي <strong>وحدة الموضوع</strong> و<strong>وحدة الغاية</strong>؛ بل ارتقى فبيّن أن تشخص العلوم بهذه الجهة أتم من تشخص الأشخاص الحسي لتعرض الأبدان للتبدل والأمراض والحوادث بخلاف مشخصات العلوم.
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٤. اذكر المسالك الثلاثة التي دُفعت بها الشبهة الثانية (تعدد الإدراكات القائمة بأذهان المدركين).</summary>
+                <div class="quiz-answer">
+                    <strong>الإجابة:</strong><br>
+                    ١. <strong>المنع والحل المباشر:</strong> أن الواضع لم يلاحظ عند الوضع تعلق الإدراكات بالعلم ولا تعددها، بل لاحظ المسائل المضبوطة بجهة الوحدة فقط.<br>
+                    ٢. <strong>النقض الإلزامي:</strong> لو أوجب تعلق الإدراكات المتعددة سلب العلمية الشخصية، لبطلت علمية <span class="example">زيد</span> و<span class="example">عمرو</span> أيضاً لتعلق ما لا يُحصى من الإدراكات بهما، ولا قائل بذلك.<br>
+                    ٣. <strong>التمييز الحكَمي:</strong> قيام العلوم — وهي كيفيات نفسانية — بالنفوس الناطقة ليس كقيام الأعراض الحسية بمعروضاتها ولا كقيام الأجسام بمحالها، فلا يلزم فيها التعدد بالطريقة الحسية.
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٥. مَن من المحققين وافق المصنفَ في القول بأن أسماء العلوم أعلام شخصية؟</summary>
+                <div class="quiz-answer">
+                    <strong>الإجابة:</strong> وافق العلامة الدجوي في ذلك رأي العلامة <strong>عصام الدين الإسفراييني</strong> (محشي الجامي على الكافية)، الذي ذهب إلى أن أسماء العلوم من قبيل الأعلام الشخصية.
+                </div>
+            </details>
+        </section>
+
+        <section id="sec-8">
+            <h2 class="section-title">ثامناً: ختام الدرس والوصل بالدرس الآتي <span class="time-badge">01:09:58</span></h2>
+            <p>نكتفي بهذا القدر في تحقيق الفائدة الأولى، ونكمل بإذن الله تعالى الفوائد الأخرى في الدرس القادم.</p>
+            <div class="closing-box">
+                <p>هذا وآخر دعوانا أن الحمد لله رب العالمين، وصلى الله وسلم على سيدنا محمد الأمين وعلى آله وأصحابه أجمعين.</p>
+                <p>والسلام عليكم ورحمة الله تعالى وبركاته.</p>
+            </div>
+            <nav class="lesson-nav no-print" aria-label="التنقل بين الدروس">
+                <a href="15.html">→ الدرس السابق (الخامس عشر)</a>
+                <a href="#top">العودة لأعلى الدرس</a>
+                <a href="17.html">الدرس التالي (السابع عشر) ←</a>
+            </nav>
+        </section>
+    </main>
+    <footer>
+        <span>تفريغ علمي للدرس السادس عشر من شرح كتاب «الخلاصة الوضعية»</span>
+        <button type="button" class="btn no-print" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى</button>
+    </footer>
+</div>
+<script>
+    window.addEventListener('scroll', () => {
+        const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+        document.getElementById('progressBar').style.width = scrolled + '%';
+    });
+    function toggleTheme() {
+        const html = document.documentElement;
+        const btn = document.getElementById('btnTheme');
+        if (html.getAttribute('data-theme') === 'dark') {
+            html.removeAttribute('data-theme'); btn.textContent = 'الوضع الليلي ☾'; btn.classList.remove('active');
+        } else {
+            html.setAttribute('data-theme', 'dark'); btn.textContent = 'الوضع النهاري ☀'; btn.classList.add('active');
+        }
+    }
+    let currentFontSize = 19;
+    function changeFontSize(delta) {
+        currentFontSize = Math.min(26, Math.max(15, currentFontSize + delta));
+        document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+    }
+    function toggleCoreMode() {
+        const body = document.body;
+        const btn = document.getElementById('btnFilter');
+        body.classList.toggle('core-only-mode');
+        if (body.classList.contains('core-only-mode')) {
+            btn.classList.add('active'); btn.textContent = 'إظهار الدرس كاملاً';
+        } else {
+            btn.classList.remove('active'); btn.textContent = 'المتن والشرح فقط';
+        }
+    }
+</script>
+</body>
+</html>
